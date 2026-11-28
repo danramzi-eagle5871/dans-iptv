@@ -42,7 +42,7 @@ input { flex: 1; min-width: 0; background: transparent; border: 0; outline: 0; c
   <div class="check">Check code on your TV: <b id="chk"></b></div>
   <div class="tabs"><button type="button" id="tX" class="on">Xtream login</button><button type="button" id="tM">M3U link</button></div>
   <div id="xBox">
-    <label for="s">Server</label><div class="field"><input id="s" type="url" inputmode="url" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="http://host:port"></div>
+    <label for="s">Server</label><div class="field"><input id="s" type="text" inputmode="url" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="http://host:port"></div>
     <label for="u">Username</label><div class="field"><input id="u" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="Username"></div>
     <label for="p">Password</label><div class="field"><input id="p" type="password" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="Password"><button type="button" class="show" id="eye">Show</button></div>
   </div>
@@ -99,6 +99,21 @@ input { flex: 1; min-width: 0; background: transparent; border: 0; outline: 0; c
   $('tM').onclick = function () { setMode('m'); };
   $('eye').onclick = function () { var p = $('p'); var show = p.type === 'password'; p.type = show ? 'text' : 'password'; this.textContent = show ? 'Hide' : 'Show'; };
 
+  // v234: a pasted link is kept WHOLE (some phones cut a pasted address in a "url" box at the first slash). A pasted provider link
+  // such as http://host:port/get.php?username=U&password=P&type=m3u_plus fills Server, Username and Password by itself.
+  function splitLink(t) {
+    try { var u = new URL(t); var us = u.searchParams.get('username'), pw = u.searchParams.get('password'); if (us && pw) return { s: u.origin, u: us, p: pw }; } catch (e) { }
+    return null;
+  }
+  function fillFromLink(r) { $('s').value = r.s; $('u').value = r.u; $('p').value = r.p; say('Filled in the server, username and password from your link.', 'ok'); }
+  $('s').addEventListener('paste', function (ev) {
+    var t = ((ev.clipboardData || window.clipboardData).getData('text') || '').trim();
+    if (!t) return;
+    ev.preventDefault();
+    var r = splitLink(t);
+    if (r) { fillFromLink(r); return; }
+    var el = ev.target; el.setRangeText(t, el.selectionStart, el.selectionEnd, 'end');
+  });
   function say(t, cls) { var m = $('msg'); m.textContent = t; m.className = 'msg ' + (cls || ''); }
   function b64(bytes) { var s = ''; for (var i = 0; i < bytes.length; i++) s += String.fromCharCode(bytes[i]); return btoa(s); }
 
@@ -109,6 +124,7 @@ input { flex: 1; min-width: 0; background: transparent; border: 0; outline: 0; c
       if (!/^https?:\/\//i.test(o.m)) { say('The playlist link should start with http:// or https://', 'err'); return }
     } else if (mode === 'x') {
       o.s = $('s').value.trim(); o.u = $('u').value.trim(); o.p = $('p').value;
+      var lk = splitLink(/^https?:/i.test(o.s) ? o.s : 'http://' + o.s); if (lk && !$('u').value.trim() && !$('p').value) { o.s = lk.s; o.u = lk.u; o.p = lk.p; }
       if (!o.s || !o.u || !o.p) { say('Please fill in the server, username and password.', 'err'); return; }
       if (!/^https?:\/\//i.test(o.s)) o.s = 'http://' + o.s;
     } else {

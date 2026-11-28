@@ -1,10 +1,10 @@
 {
   "updated": "Nov 28, 2026",
   "android": {
-    "version": 227,
-    "updated": "Nov 25, 2026",
-    "notes": "New name: Cinema Premiere IPTV Player. Faster Prime-style search on Android TV, search on phones, and a darker side menu.",
-    "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/DansIPTV-Share.apk"
+    "version": 234,
+    "updated": "Nov 28, 2026",
+    "notes": "Memory guard for small TVs, Live TV guide and grid fixes, and phone screens that always fit.",
+    "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
     "version": "1.56.0",

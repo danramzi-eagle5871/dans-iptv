@@ -1,6 +1,94 @@
 {
   "android": [
     {
+      "v": "234",
+      "date": "Nov 28, 2026",
+      "title": "Live TV and phone fixes",
+      "tags": [
+        "fix"
+      ],
+      "items": [
+        "Android TV: with the TV guide on, Back from a channel returns to that channel (not the category)",
+        "Android TV: the Live TV grid no longer stutters or jumps back when you scroll down with the TV guide on",
+        "Phone: the movie title in \"Choose a version\" is readable; the live time and Follow buttons always fit",
+        "Phone sign-in page: a pasted link is kept whole, and a provider link fills server, username and password"
+      ]
+    },
+    {
+      "v": "233",
+      "date": "Nov 28, 2026",
+      "title": "Memory guard for small TVs",
+      "tags": [
+        "fast"
+      ],
+      "items": [
+        "Android TV: the top bar on an actor or director page no longer shows the IMDb score",
+        "The download file is now named Cinema-Premiere-IPTV.apk",
+        "Android TV: the app now watches its own memory; when it runs high on a small TV like the Fire TV Stick it frees pictures and pauses background lookups until things calm down"
+      ]
+    },
+    {
+      "v": "232",
+      "date": "Nov 28, 2026",
+      "title": "Smooth Up and Down again",
+      "tags": [
+        "fix"
+      ],
+      "items": [
+        "Android TV: pressing Down on some rows (like Top 10) moved sideways instead of to the next row - fixed",
+        "Holding Up or Down scrolls steadily and stops as soon as you let go",
+        "Lighter on memory, so slower TVs like the Fire TV Stick stay smooth"
+      ]
+    },
+    {
+      "v": "231",
+      "date": "Nov 25, 2026",
+      "title": "Clearer outline, easier-to-read clock, more actors",
+      "tags": [
+        "fix"
+      ],
+      "items": [
+        "Android TV: the outline on the chosen poster flashes more clearly and no longer covers titles or buttons",
+        "Android TV: the weather, time and date have a dark edge so they are easy to read on dark pictures",
+        "Actors and Directors now lists everyone found in your library, not only the first 120"
+      ]
+    },
+    {
+      "v": "230",
+      "date": "Nov 25, 2026",
+      "title": "A glowing outline on the chosen poster",
+      "tags": [
+        "look"
+      ],
+      "items": [
+        "Android TV: the chosen poster in Cinema Premiere has a soft glowing outline with a small gap, gently brightening and dimming",
+        "Genre pages: pressing Right on Series no longer jumps down to the posters"
+      ]
+    },
+    {
+      "v": "229",
+      "date": "Nov 25, 2026",
+      "title": "Reload channels in Settings",
+      "tags": [
+        "new"
+      ],
+      "items": [
+        "Android TV: Settings > My TV services has a Reload channels button to get the newest channels, movies and series"
+      ]
+    },
+    {
+      "v": "228",
+      "date": "Nov 25, 2026",
+      "title": "Search finds every title, and a Check for updates button",
+      "tags": [
+        "fix"
+      ],
+      "items": [
+        "Cinema Premiere search shows titles with the same name from different years (for example Hercules 1997 and 2014)",
+        "Android TV: Settings > Help & about has a Check for updates button"
+      ]
+    },
+    {
       "v": "227",
       "date": "Nov 25, 2026",
       "title": "New name on the phone start-up",
@@ -1449,6 +1537,27 @@
     }
   ],
   "windows": [
+    {
+      "v": "1.58.0",
+      "date": "Nov 28, 2026",
+      "title": "The Backspace key now always works as Back, like Esc, on …",
+      "tags": [],
+      "items": [
+        "The Backspace key now always works as Back, like Esc, on every screen (it still deletes letters when you type in a box).",
+        "Arabic: the lengths are written with a space after the word for \"and\", so it no longer looks like a \"g\" next to the number."
+      ]
+    },
+    {
+      "v": "1.57.0",
+      "date": "Nov 28, 2026",
+      "title": "Arabic: the background pictures are no longer turned arou…",
+      "tags": [],
+      "items": [
+        "Arabic: the background pictures are no longer turned around, so Arabic writing inside a picture reads correctly.",
+        "Series that the provider lists with the season number first (for example \"3 العاصوف\") now find their TMDB page: sharp background, cast, score and story.",
+        "The episode rows of a series are a little darker so they are easy to read."
+      ]
+    },
     {
       "v": "1.56.0",
       "date": "Nov 28, 2026",
