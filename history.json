@@ -1450,6 +1450,36 @@
   ],
   "windows": [
     {
+      "v": "1.51.0",
+      "date": "Nov 28, 2026",
+      "title": "A series that has a movie with the same name (for example…",
+      "tags": [],
+      "items": [
+        "A series that has a movie with the same name (for example Al Hayba) now shows its own series pictures and logo, not the movie's.",
+        "The Movies and Series detail page shows the same poster you saw in search, and the sharp full-size background even when the details arrive a little late.",
+        "Arabic: the IMDb badge no longer touches the year."
+      ]
+    },
+    {
+      "v": "1.50.0",
+      "date": "Nov 28, 2026",
+      "title": "Arabic: the scroll bar of the Home page, the More info pa…",
+      "tags": [],
+      "items": [
+        "Arabic: the scroll bar of the Home page, the More info page and the Sports pages is now on the right side, like in English."
+      ]
+    },
+    {
+      "v": "1.49.0",
+      "date": "Nov 28, 2026",
+      "title": "The big background picture on the More info page (and on …",
+      "tags": [],
+      "items": [
+        "The big background picture on the More info page (and on the Movies / Series detail page) now always fills the whole screen, on any monitor shape, so nothing is cut off and there is no black strip at the side.",
+        "More info shows the same picture you saw on the featured banner or the card you clicked."
+      ]
+    },
+    {
       "v": "1.48.0",
       "date": "Nov 28, 2026",
       "title": "Full-page Home banner",
