@@ -1450,6 +1450,53 @@
   ],
   "windows": [
     {
+      "v": "1.56.0",
+      "date": "Nov 28, 2026",
+      "title": "Faster posters: the app now keeps many more pictures on y…",
+      "tags": [],
+      "items": [
+        "Faster posters: the app now keeps many more pictures on your PC (so movie and series posters do not have to be downloaded again), loads four at a time instead of two, and the Home banner stops its slow zoom while you scroll down to the rows."
+      ]
+    },
+    {
+      "v": "1.55.0",
+      "date": "Nov 28, 2026",
+      "title": "Faster Home page: the featured banner now shows a light p…",
+      "tags": [],
+      "items": [
+        "Faster Home page: the featured banner now shows a light picture at once and loads the sharp one quietly in the background, so the movie posters load first. On a slow PC the banner switches itself to a lighter mode.",
+        "The mouse wheel over the Continue watching and Recently watched rows scrolls them fast."
+      ]
+    },
+    {
+      "v": "1.54.0",
+      "date": "Nov 28, 2026",
+      "title": "Other themes: the Continue watching and Recently watched …",
+      "tags": [],
+      "items": [
+        "Other themes: the Continue watching and Recently watched rows now slide in smoothly when you scroll down (and out when you scroll up), and the icons lift a little.",
+        "The mouse wheel over one of these rows scrolls that row sideways."
+      ]
+    },
+    {
+      "v": "1.53.0",
+      "date": "Nov 28, 2026",
+      "title": "Live TV: the buttons for your accounts and playlists are …",
+      "tags": [],
+      "items": [
+        "Live TV: the buttons for your accounts and playlists are now one drop-down menu, like in Movies and Series."
+      ]
+    },
+    {
+      "v": "1.52.0",
+      "date": "Nov 28, 2026",
+      "title": "The Reload now button and the account name in Settings sh…",
+      "tags": [],
+      "items": [
+        "The Reload now button and the account name in Settings show words only, without small icons."
+      ]
+    },
+    {
       "v": "1.51.0",
       "date": "Nov 28, 2026",
       "title": "Series keep their own artwork",
