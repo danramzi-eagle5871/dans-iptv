@@ -547,14 +547,14 @@ fetch("https://api.github.com/repos/danramzi-eagle5871/dans-iptv/releases?per_pa
   counts={w:w,a:a};renderCounts();
 }).catch(function(){});
 
-/* visits: free counter service; counts a visitor once per day, footer button shows today + all time */
+/* visits: our own Firebase counter; counts a visitor once per day, footer button shows today + all time */
 (function(){
-  var B="https://abacus.jasoncameron.dev/",NS="cinema-premiere-iptv-site",d=new Date().toISOString().slice(0,10),seen=false;
+  var B="https://dans-iptv-public-default-rtdb.firebaseio.com/visits/",d=new Date().toISOString().slice(0,10),seen=false;
   try{seen=localStorage.getItem("visitDay")===d}catch(e){}
-  function call(k,hit){return fetch(B+(hit?"hit/":"get/")+NS+"/"+k).then(function(r){return r.ok?r.json():{value:0}}).then(function(j){return j.value||0}).catch(function(){return null})}
+  function call(k,hit){var u=B+k+".json";return fetch(u,hit?{method:"PUT",body:JSON.stringify({".sv":{increment:1}})}:{}).then(function(r){return r.ok?r.json():null}).then(function(j){return typeof j==="number"?j:(hit?null:0)}).catch(function(){return null})}
   function show(id,v){document.getElementById(id).textContent=v==null?"-":nf(v)}
   call("total",!seen).then(function(v){show("vis-all",v)});
-  call("d-"+d,!seen).then(function(v){show("vis-d",v)});
+  call("days/"+d,!seen).then(function(v){show("vis-d",v)});
   if(!seen){try{localStorage.setItem("visitDay",d)}catch(e){}}
   var b=document.getElementById("vis-b"),p=document.getElementById("vis-p");
   b.onclick=function(e){e.stopPropagation();p.hidden=!p.hidden};
