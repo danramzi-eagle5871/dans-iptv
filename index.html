@@ -212,8 +212,6 @@ mark{background:color-mix(in srgb,var(--gold) 35%,transparent);color:inherit;bor
 .cc b{display:block}.cc span{color:var(--muted);font-size:14px;word-break:break-word}
 footer{border-top:1px solid var(--line);padding-block:30px;color:var(--faint);font-size:14px}
 .foot{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
-.vis{position:relative}.vis button{font:inherit;font-size:13px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer}.vis button:hover{border-color:var(--gold)}
-.vis .pop{position:absolute;bottom:calc(100% + 8px);inset-inline-start:0;min-width:190px;padding:12px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.25);color:var(--text);font-size:14px;z-index:5}.vis .pop[hidden]{display:none}.vis .pop div{display:flex;justify-content:space-between;gap:18px;padding:3px 0}.vis .pop b{color:var(--gold)}
 
 /* reveal */
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
@@ -406,7 +404,7 @@ footer{border-top:1px solid var(--line);padding-block:30px;color:var(--faint);fo
 </section>
 </main>
 
-<footer><div class="container foot"><span>© Cinema Premiere IPTV Player</span><span class="vis"><button id="vis-b" type="button" data-i18n="vis">Visits</button><span class="pop" id="vis-p" hidden><div><span data-i18n="vis_t">Today</span><b id="vis-d">…</b></div><div><span data-i18n="vis_a">All time</span><b id="vis-all">…</b></div></span></span><span data-i18n="foot">Technical support: cinemapremiereiptv@gmail.com</span></div></footer>
+<footer><div class="container foot"><span>© Cinema Premiere IPTV Player</span><span data-i18n="foot">Technical support: cinemapremiereiptv@gmail.com</span></div></footer>
 
 <script>
 (function(){
@@ -427,7 +425,7 @@ h_eye:"How it works",h_h:"Up and running in three steps",s1t:"Install the app",s
 u_eye:"Updates",u_h:"What's new",u_latest:"Latest update",u_note:"If the app tells you a new version is available, download and install it directly from the update notification inside the app.",
 hist_t:"📜 Update history",
 sp_eye:"Support",sp_h:"We're here to help",imp:"Important:",imp_t:"Cinema Premiere IPTV Player is an IPTV player only. It does not provide channels, movies, TV shows, free content, or IPTV subscriptions. You must have an active subscription from a compatible third-party IPTV provider to log in and access content.",
-c_mail:"Email",c_tg:"Chat with support",c_fb:"Our page",c_gh:"Project page",foot:"Technical support: cinemapremiereiptv@gmail.com",vis:"Visits",vis_t:"Today",vis_a:"All time",
+c_mail:"Email",c_tg:"Chat with support",c_fb:"Our page",c_gh:"Project page",foot:"Technical support: cinemapremiereiptv@gmail.com",
 loading:"Loading…",upd_android:"Android version",upd_windows:"Windows version",updated:"Updated",upd_fallback:"Updated regularly. Check this page for the newest version.",
 h_newest:"The newest update. Earlier updates are below.",h_all:"{n} updates - newest first. Click one to see what changed.",h_match:"{n} update(s) match",h_none:"Nothing found. Try another word.",h_fail:"The update history could not be loaded right now.",
 more:"Show earlier updates ({n}) ▾",less:"Show less ▴",earlier:"Earlier versions",
@@ -448,7 +446,7 @@ h_eye:"Cómo funciona",h_h:"Listo en tres pasos",s1t:"Instala la app",s1p:"Desc�
 u_eye:"Novedades",u_h:"Qué hay de nuevo",u_latest:"Última actualización",u_note:"Si la app te avisa de una nueva versión, descárgala e instálala directamente desde la notificación de actualización dentro de la app.",
 hist_t:"📜 Historial de actualizaciones",
 sp_eye:"Soporte",sp_h:"Estamos aquí para ayudarte",imp:"Importante:",imp_t:"Cinema Premiere IPTV Player es solo un reproductor IPTV. No ofrece canales, películas, series, contenido gratuito ni suscripciones IPTV. Necesitas una suscripción activa de un proveedor IPTV de terceros compatible para iniciar sesión y acceder al contenido.",
-c_mail:"Correo",c_tg:"Habla con soporte",c_fb:"Nuestra página",c_gh:"Página del proyecto",foot:"Soporte técnico: cinemapremiereiptv@gmail.com",vis:"Visitas",vis_t:"Hoy",vis_a:"Total",
+c_mail:"Correo",c_tg:"Habla con soporte",c_fb:"Nuestra página",c_gh:"Página del proyecto",foot:"Soporte técnico: cinemapremiereiptv@gmail.com",
 loading:"Cargando…",upd_android:"Versión de Android",upd_windows:"Versión de Windows",updated:"Actualizado",upd_fallback:"Se actualiza con regularidad. Consulta esta página para la versión más reciente.",
 h_newest:"La actualización más reciente. Las anteriores están debajo.",h_all:"{n} actualizaciones, de la más nueva a la más antigua. Toca una para ver los cambios.",h_match:"{n} actualización(es) coinciden",h_none:"No se encontró nada. Prueba otra palabra.",h_fail:"No se pudo cargar el historial de actualizaciones ahora.",
 more:"Mostrar actualizaciones anteriores ({n}) ▾",less:"Mostrar menos ▴",earlier:"Versiones anteriores",
@@ -469,7 +467,7 @@ h_eye:"كيف يعمل",h_h:"جاهز في ثلاث خطوات",s1t:"ثبّت ا
 u_eye:"التحديثات",u_h:"ما الجديد",u_latest:"آخر تحديث",u_note:"إذا أخبرك التطبيق بوجود إصدار جديد، حمّله وثبّته مباشرة من إشعار التحديث داخل التطبيق.",
 hist_t:"📜 سجل التحديثات",
 sp_eye:"الدعم",sp_h:"نحن هنا لمساعدتك",imp:"مهم:",imp_t:"Cinema Premiere IPTV Player مجرد مشغّل IPTV. لا يوفّر قنوات أو أفلامًا أو مسلسلات أو محتوى مجانيًا أو اشتراكات IPTV. يجب أن يكون لديك اشتراك فعّال من مزوّد IPTV خارجي متوافق لتسجيل الدخول والوصول إلى المحتوى.",
-c_mail:"البريد الإلكتروني",c_tg:"تحدّث مع الدعم",c_fb:"صفحتنا",c_gh:"صفحة المشروع",foot:"الدعم الفني: cinemapremiereiptv@gmail.com",vis:"الزيارات",vis_t:"اليوم",vis_a:"الإجمالي",
+c_mail:"البريد الإلكتروني",c_tg:"تحدّث مع الدعم",c_fb:"صفحتنا",c_gh:"صفحة المشروع",foot:"الدعم الفني: cinemapremiereiptv@gmail.com",
 loading:"جارٍ التحميل…",upd_android:"إصدار أندرويد",upd_windows:"إصدار ويندوز",updated:"تم التحديث",upd_fallback:"يتم التحديث بانتظام. تابع هذه الصفحة لأحدث إصدار.",
 h_newest:"أحدث تحديث. التحديثات السابقة أدناه.",h_all:"{n} تحديثًا من الأحدث إلى الأقدم. اضغط على أي تحديث لرؤية التغييرات.",h_match:"{n} تحديث مطابق",h_none:"لم يتم العثور على شيء. جرّب كلمة أخرى.",h_fail:"تعذّر تحميل سجل التحديثات الآن.",
 more:"عرض التحديثات السابقة ({n}) ▾",less:"عرض أقل ▴",earlier:"إصدارات سابقة",
@@ -546,20 +544,6 @@ fetch("https://api.github.com/repos/danramzi-eagle5871/dans-iptv/releases?per_pa
   try{localStorage.setItem("dlCount",JSON.stringify({at:Date.now(),w:w,a:a}))}catch(e){}
   counts={w:w,a:a};renderCounts();
 }).catch(function(){});
-
-/* visits: free counter service; counts a visitor once per day, footer button shows today + all time */
-(function(){
-  var B="https://abacus.jasoncameron.dev/",NS="cinema-premiere-iptv-site",d=new Date().toISOString().slice(0,10),seen=false;
-  try{seen=localStorage.getItem("visitDay")===d}catch(e){}
-  function call(k,hit){return fetch(B+(hit?"hit/":"get/")+NS+"/"+k).then(function(r){return r.ok?r.json():{value:0}}).then(function(j){return j.value||0}).catch(function(){return null})}
-  function show(id,v){document.getElementById(id).textContent=v==null?"-":nf(v)}
-  call("total",!seen).then(function(v){show("vis-all",v)});
-  call("d-"+d,!seen).then(function(v){show("vis-d",v)});
-  if(!seen){try{localStorage.setItem("visitDay",d)}catch(e){}}
-  var b=document.getElementById("vis-b"),p=document.getElementById("vis-p");
-  b.onclick=function(e){e.stopPropagation();p.hidden=!p.hidden};
-  document.addEventListener("click",function(){p.hidden=true});
-})();
 
 /* language, theme, menu, copy */
 applyLang("en");
