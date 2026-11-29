@@ -1585,6 +1585,34 @@
   ],
   "windows": [
     {
+      "v": "1.59.6",
+      "date": "Nov 29, 2026",
+      "title": "Parental control: if you forget your PIN and saved no rec…",
+      "tags": [],
+      "items": [
+        "Parental control: if you forget your PIN and saved no recovery e-mail, the message now says the PIN can only be removed by uninstalling the app and installing it again.",
+        "A new PIN must be exactly 6 digits, and the PIN window always shows 6 dots."
+      ]
+    },
+    {
+      "v": "1.59.5",
+      "date": "Nov 29, 2026",
+      "title": "Settings > Parental control: when protection is off there…",
+      "tags": [],
+      "items": [
+        "Settings > Parental control: when protection is off there is no PIN. You see \"Turn on\" only, and it asks you to choose a NEW PIN. Turning protection off asks for your PIN once, then removes it. \"Change PIN\" shows only while protection is on."
+      ]
+    },
+    {
+      "v": "1.59.4",
+      "date": "Nov 29, 2026",
+      "title": "Settings > Parental control: when protection is off, you …",
+      "tags": [],
+      "items": [
+        "Settings > Parental control: when protection is off, you see the big header and the four feature cards again. The settings list appears only while it is on."
+      ]
+    },
+    {
       "v": "1.59.3",
       "date": "Nov 28, 2026",
       "title": "Translated + neat buttons",
