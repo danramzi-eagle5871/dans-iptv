@@ -1,6 +1,53 @@
 {
   "android": [
     {
+      "v": "241",
+      "date": "Nov 28, 2026",
+      "title": "Smooth Live TV grid scrolling, new Search look, and fixes",
+      "tags": [],
+      "items": [
+        "Smooth Live TV grid scrolling, new Search look, and fixes."
+      ]
+    },
+    {
+      "v": "237",
+      "date": "Nov 28, 2026",
+      "title": "IMDb only where wanted",
+      "tags": [
+        "fix"
+      ],
+      "items": [
+        "Android TV: the IMDb score stays on the home banner and title pages"
+      ]
+    },
+    {
+      "v": "236",
+      "date": "Nov 28, 2026",
+      "title": "No IMDb badges, roomier search",
+      "tags": [
+        "look"
+      ],
+      "items": [
+        "Android TV: the top bar of genre, collection and actor pages no longer shows the IMDb score",
+        "Android TV search: the title's own backdrop sits small in the right half, the description keeps the left half",
+        "Android TV search: the keyboard has 6 letters per row (a-f first row) and takes less room, so the results are bigger"
+      ]
+    },
+    {
+      "v": "235",
+      "date": "Nov 28, 2026",
+      "title": "Tighter search keyboard and a smoother Live TV grid",
+      "tags": [
+        "look"
+      ],
+      "items": [
+        "Android TV: the search keyboard is much more compact (8 keys across), so a letter is never far away",
+        "Android TV: the highlighted title shows its poster small at the top right, with the description on the left and the rating always on the line",
+        "Android TV: holding Up or Down in the Live TV grid moves one row at a time and glides smoothly",
+        "Phone sign-in page: a pasted server address stays exactly as pasted"
+      ]
+    },
+    {
       "v": "234",
       "date": "Nov 28, 2026",
       "title": "Live TV and phone fixes",
@@ -1537,6 +1584,43 @@
     }
   ],
   "windows": [
+    {
+      "v": "1.59.3",
+      "date": "Nov 28, 2026",
+      "title": "The new \"Add playlist from this PC\" line is now translate…",
+      "tags": [],
+      "items": [
+        "The new \"Add playlist from this PC\" line is now translated in Arabic and Spanish.",
+        "Settings > Movie & Series info: the two TMDB buttons are now the same size and neatly stacked."
+      ]
+    },
+    {
+      "v": "1.59.2",
+      "date": "Nov 28, 2026",
+      "title": "Live TV: the categories and channel lists scroll again (t…",
+      "tags": [],
+      "items": [
+        "Live TV: the categories and channel lists scroll again (they could not scroll when you had the account drop-down with more than one list)."
+      ]
+    },
+    {
+      "v": "1.59.1",
+      "date": "Nov 28, 2026",
+      "title": "Adding a playlist from your PC (or a typed link) no longe…",
+      "tags": [],
+      "items": [
+        "Adding a playlist from your PC (or a typed link) no longer makes the Home rows reload from scratch, so the posters stay fast."
+      ]
+    },
+    {
+      "v": "1.59.0",
+      "date": "Nov 28, 2026",
+      "title": "Settings > Channel lists: new button \"Add playlist from t…",
+      "tags": [],
+      "items": [
+        "Settings > Channel lists: new button \"Add playlist from this PC\". Pick an M3U file and its channels are added as a channel list. The app keeps its own copy, so it still works after you delete the file."
+      ]
+    },
     {
       "v": "1.58.0",
       "date": "Nov 28, 2026",

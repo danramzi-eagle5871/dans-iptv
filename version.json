@@ -1,9 +1,9 @@
 {
   "updated": "Nov 28, 2026",
   "android": {
-    "version": 234,
+    "version": 241,
     "updated": "Nov 28, 2026",
-    "notes": "Memory guard for small TVs, Live TV guide and grid fixes, and phone screens that always fit.",
+    "notes": "Smooth Live TV grid scrolling, new Search look, and fixes.",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
