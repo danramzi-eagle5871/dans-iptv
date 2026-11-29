@@ -1585,6 +1585,60 @@
   ],
   "windows": [
     {
+      "v": "1.62.0",
+      "date": "Nov 29, 2026",
+      "title": "Sports: the mouse wheel over the For you banner or over a…",
+      "tags": [],
+      "items": [
+        "Sports: the mouse wheel over the For you banner or over a row moves it sideways (at its end, or with Shift, the wheel scrolls the page). New Search button at the top: find teams, sports and leagues; a result opens the team page or the sport."
+      ]
+    },
+    {
+      "v": "1.61.1",
+      "date": "Nov 29, 2026",
+      "title": "Sports > For you: the top banner now slides left and righ…",
+      "tags": [],
+      "items": [
+        "Sports > For you: the top banner now slides left and right through the teams you follow (one game per team), with arrows on both sides like the Home rows and small dots under it."
+      ]
+    },
+    {
+      "v": "1.61.0",
+      "date": "Nov 29, 2026",
+      "title": "French (Français) added: Settings > Language > Français t…",
+      "tags": [],
+      "items": [
+        "French (Français) added: Settings > Language > Français translates the whole app, like Arabic, Spanish and German. Movie and series stories also come in French."
+      ]
+    },
+    {
+      "v": "1.60.0",
+      "date": "Nov 29, 2026",
+      "title": "German (Deutsch) added: Settings > Language > Deutsch tra…",
+      "tags": [],
+      "items": [
+        "German (Deutsch) added: Settings > Language > Deutsch translates the whole app, like Arabic and Spanish. Movie and series stories also come in German."
+      ]
+    },
+    {
+      "v": "1.59.8",
+      "date": "Nov 29, 2026",
+      "title": "Arabic app: an English description now starts at the left…",
+      "tags": [],
+      "items": [
+        "Arabic app: an English description now starts at the left and an Arabic one at the right. On a series or movie page with an Arabic title, the IMDb rating, year and details sit at the right under the title (IMDb first)."
+      ]
+    },
+    {
+      "v": "1.59.7",
+      "date": "Nov 29, 2026",
+      "title": "Welcome screen: when Gallery is chosen, the picture cards…",
+      "tags": [],
+      "items": [
+        "Welcome screen: when Gallery is chosen, the picture cards now show all the wallpapers: Barça Night, Barça Wallpaper, Real Madrid, Real Madrid Legends and Eagle Lake."
+      ]
+    },
+    {
       "v": "1.59.6",
       "date": "Nov 29, 2026",
       "title": "Parental control: if you forget your PIN and saved no rec…",
