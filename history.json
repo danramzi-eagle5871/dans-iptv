@@ -1587,8 +1587,10 @@
     {
       "v": "1.68.1",
       "date": "Nov 29, 2026",
-      "title": "Sports: the team crests in the My teams capsule are now n…",
-      "tags": [],
+      "title": "Neater My teams capsule",
+      "tags": [
+        "Sports"
+      ],
       "items": [
         "Sports: the team crests in the My teams capsule are now neat round badges side by side (no overlap). In the My teams panel the league buttons scroll sideways with the mouse wheel and show a thin scroll bar, so every league can be reached."
       ]
@@ -1596,8 +1598,10 @@
     {
       "v": "1.68.0",
       "date": "Nov 29, 2026",
-      "title": "Sports: My teams is now ONE slim capsule in the top bar (…",
-      "tags": [],
+      "title": "My teams capsule in the top bar",
+      "tags": [
+        "Sports"
+      ],
       "items": [
         "Sports: My teams is now ONE slim capsule in the top bar (next to All sports) with your team crests stacked in it. It opens a panel to follow or unfollow teams (search or pick a league). The extra row above the big banner is gone, so the banner moves up. Works on every sports tab."
       ]
@@ -1605,8 +1609,10 @@
     {
       "v": "1.67.0",
       "date": "Nov 29, 2026",
-      "title": "Sports: the top buttons are now ONE clean line: For you, …",
-      "tags": [],
+      "title": "One-line Sports bar",
+      "tags": [
+        "Sports"
+      ],
       "items": [
         "Sports: the top buttons are now ONE clean line: For you, Live and an All sports drop-down (a tidy grid of every sport), with Search as a round magnifier button at the right end."
       ]
@@ -1614,8 +1620,10 @@
     {
       "v": "1.66.2",
       "date": "Nov 29, 2026",
-      "title": "Sports > For you: the My teams strip stays at the top (un…",
-      "tags": [],
+      "title": "My teams stays at the top",
+      "tags": [
+        "Sports"
+      ],
       "items": [
         "Sports > For you: the My teams strip stays at the top (under the sports buttons) while you scroll the page."
       ]
@@ -1623,8 +1631,10 @@
     {
       "v": "1.66.1",
       "date": "Nov 29, 2026",
-      "title": "Sports: the mouse wheel moves the game rows (Your teams, …",
-      "tags": [],
+      "title": "Faster Sports rows",
+      "tags": [
+        "Sports"
+      ],
       "items": [
         "Sports: the mouse wheel moves the game rows (Your teams, Results, Live now...) more than twice as fast."
       ]
@@ -1632,8 +1642,10 @@
     {
       "v": "1.66.0",
       "date": "Nov 29, 2026",
-      "title": "Sports > For you: My teams is now a slim strip with your …",
-      "tags": [],
+      "title": "My teams strip",
+      "tags": [
+        "Sports"
+      ],
       "items": [
         "Sports > For you: My teams is now a slim strip with your team crests and an Edit button. Edit slides down the panel to follow or unfollow teams (search or pick a league); the same club listed in several competitions now shows once, with its leagues written under the name. The little x and star are drawn icons, centred in their circles."
       ]
@@ -1641,8 +1653,10 @@
     {
       "v": "1.65.1",
       "date": "Nov 29, 2026",
-      "title": "A long movie or series name now fits in the title bar tha…",
-      "tags": [],
+      "title": "Long titles fit, Back button when scrolling",
+      "tags": [
+        "Design"
+      ],
       "items": [
         "A long movie or series name now fits in the title bar that stays at the top while you scroll (no more dots). The Back button also shows there on movie / series pages and on Search."
       ]
@@ -1650,8 +1664,11 @@
     {
       "v": "1.65.0",
       "date": "Nov 29, 2026",
-      "title": "Sports > For you: a new My teams banner on top",
-      "tags": [],
+      "title": "My teams, wider key boxes, About after Legal",
+      "tags": [
+        "Sports",
+        "Settings"
+      ],
       "items": [
         "Sports > For you: a new My teams banner on top. Press Add team, search a team or pick a league, and the team shows up instantly (and its next game in the banner right away); press x on a team to stop following it.",
         "Settings: the boxes for your own TMDB and OMDb keys are wider so the whole example text shows. About now comes after the Legal Disclaimer."
