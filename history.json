@@ -1587,8 +1587,10 @@
     {
       "v": "1.68.2",
       "date": "Nov 30, 2026",
-      "title": "The weather now always finds your place by itself: four l…",
-      "tags": [],
+      "title": "Weather finds your place reliably",
+      "tags": [
+        "Weather"
+      ],
       "items": [
         "The weather now always finds your place by itself: four location services are tried in turn, the last place found is remembered, and if the weather cannot be reached when the app opens (for example right after Windows starts) it asks again a few times and when the internet comes back."
       ]
