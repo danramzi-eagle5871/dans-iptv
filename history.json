@@ -1585,6 +1585,15 @@
   ],
   "windows": [
     {
+      "v": "1.68.2",
+      "date": "Nov 30, 2026",
+      "title": "The weather now always finds your place by itself: four l…",
+      "tags": [],
+      "items": [
+        "The weather now always finds your place by itself: four location services are tried in turn, the last place found is remembered, and if the weather cannot be reached when the app opens (for example right after Windows starts) it asks again a few times and when the internet comes back."
+      ]
+    },
+    {
       "v": "1.68.1",
       "date": "Nov 29, 2026",
       "title": "Neater My teams capsule",

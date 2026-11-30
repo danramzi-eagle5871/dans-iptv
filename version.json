@@ -1,5 +1,5 @@
 {
-  "updated": "Nov 29, 2026",
+  "updated": "Nov 30, 2026",
   "android": {
     "version": 241,
     "updated": "Nov 28, 2026",
@@ -7,8 +7,8 @@
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
-    "version": "1.68.1",
-    "updated": "Nov 29, 2026",
+    "version": "1.68.2",
+    "updated": "Nov 30, 2026",
     "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe"
   }
 }
