@@ -1585,6 +1585,109 @@
   ],
   "windows": [
     {
+      "v": "1.64.3",
+      "date": "Nov 29, 2026",
+      "title": "Switching between services (also from the Live TV list me…",
+      "tags": [],
+      "items": [
+        "Switching between services (also from the Live TV list menu) no longer repeats the loading: each service now keeps its OWN saved movies, series and channels, so switching back is instant. The setup screen shows only the first time a service is used. Removing a service also removes its saved lists.",
+        "Arabic: the Name boxes of the add-service forms are wider so the whole example shows, and the boxes for addresses, user names, passwords, keys and names start at the left and type left to right like English."
+      ]
+    },
+    {
+      "v": "1.64.2",
+      "date": "Nov 29, 2026",
+      "title": "Adding a second service, or switching back to a service y…",
+      "tags": [],
+      "items": [
+        "Adding a second service, or switching back to a service you used before, now also shows the same setup screen while its movies, series and channels are downloaded (the saved lists belong to one service at a time)."
+      ]
+    },
+    {
+      "v": "1.64.1",
+      "date": "Nov 29, 2026",
+      "title": "Settings > My TV services: when no account is in use yet …",
+      "tags": [],
+      "items": [
+        "Settings > My TV services: when no account is in use yet (for example right after Sign out and clear everything), \"Save only\" now also starts using the account you add and shows the first-time setup screen, instead of only saving it."
+      ]
+    },
+    {
+      "v": "1.64.0",
+      "date": "Nov 29, 2026",
+      "title": "First-time setup: when you add a service, a big centred s…",
+      "tags": [],
+      "items": [
+        "First-time setup: when you add a service, a big centred screen shows the percent while its movies, series and live channels are downloaded once (with a Skip button), then Home opens full and quick. Live TV is now saved on the PC like movies, and new titles / channels are added automatically (looked up again when the saved copy is older than 20 hours).",
+        "Settings > My TV services > Account: new \"Sign out and clear everything\" button for shared or public PCs - removes every account and password, saved lists and posters, history, favorites, keys and settings, then restarts like a fresh install."
+      ]
+    },
+    {
+      "v": "1.63.0",
+      "date": "Nov 29, 2026",
+      "title": "First-time download: when you add or switch to a service,…",
+      "tags": [],
+      "items": [
+        "First-time download: when you add or switch to a service, its movies and series are downloaded in the background, with a small note on every screen showing the percent until it reaches 100%. After that, sections and posters open at once.",
+        "A busy provider (HTTP 502 when opening a movie right after adding a service) is now asked again automatically a few times; if it is still busy you see a friendly message with a Try again button.",
+        "Movies / Series page: the chosen Cast & Crew picture is no longer cut off at the top."
+      ]
+    },
+    {
+      "v": "1.62.6",
+      "date": "Nov 29, 2026",
+      "title": "Back, Esc and Backspace now go back ONE step at a time th…",
+      "tags": [],
+      "items": [
+        "Back, Esc and Backspace now go back ONE step at a time through everything you do from Search, lists and titles: genre, movie, More like this, actor, their movies, and so on, until you are back at your search results."
+      ]
+    },
+    {
+      "v": "1.62.5",
+      "date": "Nov 29, 2026",
+      "title": "Search: the suggestions / recent searches row now runs al…",
+      "tags": [],
+      "items": [
+        "Search: the suggestions / recent searches row now runs all the way to the right edge of the page (it scrolls sideways when it is longer)."
+      ]
+    },
+    {
+      "v": "1.62.4",
+      "date": "Nov 29, 2026",
+      "title": "Search: all the genre tiles show in a grid under the box;…",
+      "tags": [],
+      "items": [
+        "Search: all the genre tiles show in a grid under the box; the suggestions / recent searches are one row that scrolls sideways when it is long; the top of the page is shorter so Actors and Directors and the Top results sit higher; Back from an actor or a genre returns to your typed search and results."
+      ]
+    },
+    {
+      "v": "1.62.3",
+      "date": "Nov 29, 2026",
+      "title": "Search: before you type anything, the page shows the Brow…",
+      "tags": [],
+      "items": [
+        "Search: before you type anything, the page shows the Browse by Genre cards from the Home page. Start typing and the normal search takes over; clear the box and the genre cards come back. Click a genre to open its list."
+      ]
+    },
+    {
+      "v": "1.62.2",
+      "date": "Nov 29, 2026",
+      "title": "My List: when a movie or series leaves My List, its star …",
+      "tags": [],
+      "items": [
+        "My List: when a movie or series leaves My List, its star clears on every poster everywhere (Top 10, rows, search, lists, pages behind). Adding from Top 10 no longer makes the page jump: the My List row updates in place and everything below it stays where it is."
+      ]
+    },
+    {
+      "v": "1.62.1",
+      "date": "Nov 29, 2026",
+      "title": "Sports: the mouse wheel over the For you banner or over a…",
+      "tags": [],
+      "items": [
+        "Sports: the mouse wheel over the For you banner or over a row now always stays on that banner or row, also at its end (it no longer jumps to the next row). The page scrolls when the pointer is off the rows or on the scroll bar."
+      ]
+    },
+    {
       "v": "1.62.0",
       "date": "Nov 29, 2026",
       "title": "Sports: the mouse wheel over the For you banner or over a…",
