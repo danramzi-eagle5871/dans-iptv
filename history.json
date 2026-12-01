@@ -1585,6 +1585,26 @@
   ],
   "windows": [
     {
+      "v": "1.69.1",
+      "date": "Nov 30, 2026",
+      "title": "Sports: the All sports menu now has an All sports button …",
+      "tags": [],
+      "items": [
+        "Sports: the All sports menu now has an All sports button at the top to go back to the main view. In the My teams panel a team shows its sport under its name (Soccer, Basketball...) instead of a list of competitions, so it always matches. The highlight around a team is no longer cut off."
+      ]
+    },
+    {
+      "v": "1.69.0",
+      "date": "Nov 30, 2026",
+      "title": "Sports > For you now shows ONLY games of the teams you fo…",
+      "tags": [],
+      "items": [
+        "Sports > For you now shows ONLY games of the teams you follow: no suggested team any more. With no team yet you see a \"Pick your team\" card with an Add team button.",
+        "Sports: slimmer top buttons, a checkered-flag icon for F1, a clearer name for the Premiership rugby button, and a tidier All sports menu.",
+        "Arabic: game cards no longer scramble names like ESPN+, the sports menu no longer overlaps, and My teams, the search box and the team panel are fully translated (also Spanish, German and French)."
+      ]
+    },
+    {
       "v": "1.68.2",
       "date": "Nov 30, 2026",
       "title": "Weather finds your place reliably",
