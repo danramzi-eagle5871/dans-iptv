@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "284",
+      "date": "Dec 1, 2026",
+      "title": "Arabic and German, new Search",
+      "tags": [],
+      "items": [
+        "Arabic and German languages, new Search, Stalker portals and fixes."
+      ]
+    },
+    {
       "v": "241",
       "date": "Nov 28, 2026",
       "title": "Smooth Live TV grid scrolling, new Search look, and fixes",
@@ -1584,6 +1593,24 @@
     }
   ],
   "windows": [
+    {
+      "v": "1.69.3",
+      "date": "Dec 1, 2026",
+      "title": "Microsoft Store version: the app icon inside the Store pa…",
+      "tags": [],
+      "items": [
+        "Microsoft Store version: the app icon inside the Store package is now the real Cinema Premiere icon."
+      ]
+    },
+    {
+      "v": "1.69.2",
+      "date": "Dec 1, 2026",
+      "title": "Microsoft Store version: Technical Support uses a new sup…",
+      "tags": [],
+      "items": [
+        "Microsoft Store version: Technical Support uses a new support e-mail address."
+      ]
+    },
     {
       "v": "1.69.1",
       "date": "Nov 30, 2026",

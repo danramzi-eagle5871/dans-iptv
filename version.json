@@ -1,9 +1,9 @@
 {
-  "updated": "Nov 30, 2026",
+  "updated": "Dec 1, 2026",
   "android": {
-    "version": 241,
-    "updated": "Nov 28, 2026",
-    "notes": "Smooth Live TV grid scrolling, new Search look, and fixes.",
+    "version": 284,
+    "updated": "Dec 1, 2026",
+    "notes": "Arabic and German languages, new Search, Stalker portals and fixes.",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
