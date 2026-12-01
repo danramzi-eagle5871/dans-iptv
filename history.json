@@ -1587,8 +1587,10 @@
     {
       "v": "1.69.1",
       "date": "Nov 30, 2026",
-      "title": "Sports: the All sports menu now has an All sports button …",
-      "tags": [],
+      "title": "All sports button, clearer team labels",
+      "tags": [
+        "Sports"
+      ],
       "items": [
         "Sports: the All sports menu now has an All sports button at the top to go back to the main view. In the My teams panel a team shows its sport under its name (Soccer, Basketball...) instead of a list of competitions, so it always matches. The highlight around a team is no longer cut off."
       ]
@@ -1596,8 +1598,11 @@
     {
       "v": "1.69.0",
       "date": "Nov 30, 2026",
-      "title": "Sports > For you now shows ONLY games of the teams you fo…",
-      "tags": [],
+      "title": "Sports and Arabic fixes",
+      "tags": [
+        "Sports",
+        "Arabic"
+      ],
       "items": [
         "Sports > For you now shows ONLY games of the teams you follow: no suggested team any more. With no team yet you see a \"Pick your team\" card with an Add team button.",
         "Sports: slimmer top buttons, a checkered-flag icon for F1, a clearer name for the Premiership rugby button, and a tidier All sports menu.",
