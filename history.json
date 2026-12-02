@@ -1596,8 +1596,10 @@
     {
       "v": "1.74.4",
       "date": "Dec 1, 2026",
-      "title": "Sports Hub in Arabic: the featured game at the top (team,…",
-      "tags": [],
+      "title": "Arabic Sports Hub: featured game aligned right",
+      "tags": [
+        "Sports"
+      ],
       "items": [
         "Sports Hub in Arabic: the featured game at the top (team, vs team, place and time) is now aligned to the right edge, above the Following and Match center buttons."
       ]
@@ -1605,8 +1607,10 @@
     {
       "v": "1.74.3",
       "date": "Dec 1, 2026",
-      "title": "Sports Hub: club names (Lakers, Real Madrid and all the o…",
-      "tags": [],
+      "title": "Club names stay in English in every language",
+      "tags": [
+        "Sports"
+      ],
       "items": [
         "Sports Hub: club names (Lakers, Real Madrid and all the others) now stay in English when the app is in Arabic, Spanish, German or French."
       ]
@@ -1614,8 +1618,10 @@
     {
       "v": "1.74.2",
       "date": "Dec 1, 2026",
-      "title": "Live TV, Movies and Series: the selected category now has…",
-      "tags": [],
+      "title": "Modern highlight for the selected category",
+      "tags": [
+        "Design"
+      ],
       "items": [
         "Live TV, Movies and Series: the selected category now has a modern accent highlight (soft gradient, light top edge and a glow) instead of a flat fill."
       ]
@@ -1623,8 +1629,10 @@
     {
       "v": "1.74.1",
       "date": "Dec 1, 2026",
-      "title": "Live TV: a long channel name no longer pushes the Hide li…",
-      "tags": [],
+      "title": "Live TV: play/pause on the picture, no wrapping title",
+      "tags": [
+        "Live TV"
+      ],
       "items": [
         "Live TV: a long channel name no longer pushes the Hide lists button to a second line (the name is cut with ...). Play / Pause is now a round button on the picture itself, bottom middle: it appears when you move the mouse over the picture and stays while the channel is paused."
       ]
@@ -1632,8 +1640,10 @@
     {
       "v": "1.74.0",
       "date": "Dec 1, 2026",
-      "title": "Live TV: the channel name, the picture size, a new Play /…",
-      "tags": [],
+      "title": "Live TV: one row of controls, picture fits the stream",
+      "tags": [
+        "Live TV"
+      ],
       "items": [
         "Live TV: the channel name, the picture size, a new Play / Pause button, TV guide and Channel check are all on ONE row, so the TV guide below has more room. The preview outline now fits the real picture (no black bars left and right). Space also pauses and plays the channel."
       ]
@@ -1641,8 +1651,11 @@
     {
       "v": "1.73.0",
       "date": "Dec 1, 2026",
-      "title": "Movies and Series: jumping to another place in a movie is…",
-      "tags": [],
+      "title": "Faster jumps in movies and series",
+      "tags": [
+        "Movies",
+        "Speed"
+      ],
       "items": [
         "Movies and Series: jumping to another place in a movie is about twice as fast, and going back up to a minute is instant. Dragging the time bar or fast-forwarding no longer waits for the provider to send the start of the file again."
       ]
@@ -1650,8 +1663,10 @@
     {
       "v": "1.72.0",
       "date": "Dec 1, 2026",
-      "title": "A richer \"A new version is available\" popup: a round badg…",
-      "tags": [],
+      "title": "Richer update popup with What's new",
+      "tags": [
+        "Updates"
+      ],
       "items": [
         "A richer \"A new version is available\" popup: a round badge, the version line, a short \"What's new\" list and a clean download button."
       ]
@@ -1659,8 +1674,11 @@
     {
       "v": "1.71.7",
       "date": "Dec 1, 2026",
-      "title": "Live TV: fixed the quick skip forward a few seconds after…",
-      "tags": [],
+      "title": "Live TV: no skip when a channel starts",
+      "tags": [
+        "Live TV",
+        "Fix"
+      ],
       "items": [
         "Live TV: fixed the quick skip forward a few seconds after you choose a channel. The picture no longer jumps; if it is a little behind live it catches up smoothly."
       ]
@@ -1668,8 +1686,10 @@
     {
       "v": "1.71.6",
       "date": "Dec 1, 2026",
-      "title": "Live TV: the channel list is narrower again (the gap befo…",
-      "tags": [],
+      "title": "Live TV: wider picture and guide",
+      "tags": [
+        "Live TV"
+      ],
       "items": [
         "Live TV: the channel list is narrower again (the gap before the picture is half of what it was); the picture and the TV guide are wider."
       ]
@@ -1677,8 +1697,10 @@
     {
       "v": "1.71.5",
       "date": "Dec 1, 2026",
-      "title": "Live TV: the channel list is narrower, so the empty space…",
-      "tags": [],
+      "title": "Live TV: tighter channel list",
+      "tags": [
+        "Live TV"
+      ],
       "items": [
         "Live TV: the channel list is narrower, so the empty space between it and the picture is about half; the picture and the TV guide use the room."
       ]
@@ -1686,8 +1708,11 @@
     {
       "v": "1.71.4",
       "date": "Dec 1, 2026",
-      "title": "Movies and Series: the section list scrolls again (1.71.3…",
-      "tags": [],
+      "title": "Movies and Series: section list scrolls again, fixed top three",
+      "tags": [
+        "Movies",
+        "Fix"
+      ],
       "items": [
         "Movies and Series: the section list scrolls again (1.71.3 stopped it), and Favorites, Recently watched and Recently added stay fixed at the top while the sections from All scroll under them."
       ]
@@ -1695,8 +1720,10 @@
     {
       "v": "1.71.3",
       "date": "Dec 1, 2026",
-      "title": "Live TV: All channels, Favorites and Recently watched sta…",
-      "tags": [],
+      "title": "Live TV: fixed top categories, number next to the name",
+      "tags": [
+        "Live TV"
+      ],
       "items": [
         "Live TV: All channels, Favorites and Recently watched stay fixed at the top of the category list (only the categories under them scroll), and the channel number now sits right next to the channel name."
       ]
@@ -1704,8 +1731,10 @@
     {
       "v": "1.71.2",
       "date": "Dec 1, 2026",
-      "title": "Settings > Theme: \"My background\" is now a tile of its ow…",
-      "tags": [],
+      "title": "My background is a Theme tile",
+      "tags": [
+        "Themes"
+      ],
       "items": [
         "Settings > Theme: \"My background\" is now a tile of its own at the end of the list (with a + until you choose a picture). Choosing any other theme shows that theme's own picture again; choosing \"My background\" brings your picture back."
       ]
@@ -1713,8 +1742,11 @@
     {
       "v": "1.71.1",
       "date": "Dec 1, 2026",
-      "title": "Live TV: the account drop-down now opens in front of the …",
-      "tags": [],
+      "title": "Live TV: drop-down in front, tighter rows, Arabic order",
+      "tags": [
+        "Live TV",
+        "Arabic"
+      ],
       "items": [
         "Live TV: the account drop-down now opens in front of the picture (it was hidden behind it); the category and channel rows are closer together; names sit next to their logo; in Arabic every category starts with its number on the right and the names are right-aligned."
       ]
@@ -1722,8 +1754,11 @@
     {
       "v": "1.71.0",
       "date": "Dec 1, 2026",
-      "title": "New Live TV for every theme: categories on the left, the …",
-      "tags": [],
+      "title": "New Live TV with TV guide and Hide lists mode",
+      "tags": [
+        "Live TV",
+        "New"
+      ],
       "items": [
         "New Live TV for every theme: categories on the left, the channels next to them, then the picture with the TV guide under it (the channels around the one you are on, each with Now / Next / Later). Click a channel to play it, double-click for full screen. Press Right on a channel (or the \"Hide lists\" button) to hide the two lists and see only the picture and the guide; press Left, Esc or \"Show lists\" to bring them back. In that mode Up / Down switch the channel."
       ]
@@ -1731,8 +1766,10 @@
     {
       "v": "1.70.1",
       "date": "Dec 1, 2026",
-      "title": "The \"Choose your own background\" button now sits in the b…",
-      "tags": [],
+      "title": "Choose your own background: new place and icon",
+      "tags": [
+        "Themes"
+      ],
       "items": [
         "The \"Choose your own background\" button now sits in the bottom corner opposite the version line (mirrored in Arabic), with a clearer icon."
       ]
@@ -1740,8 +1777,11 @@
     {
       "v": "1.70.0",
       "date": "Dec 1, 2026",
-      "title": "Your own Home background: on every theme except Cinema Pr…",
-      "tags": [],
+      "title": "Your own Home background picture",
+      "tags": [
+        "Themes",
+        "New"
+      ],
       "items": [
         "Your own Home background: on every theme except Cinema Premiere, a \"Choose your own background\" button (bottom corner of Home opposite the version, also in Settings > My own background) lets you choose a picture from your PC. Best size 1920 x 1080 (16:9), smallest 1280 x 720, JPG / PNG / WebP up to 15 MB. The app keeps its own shrunk copy and the colors of the app follow the picture. \"Back to the theme picture\" undoes it."
       ]
