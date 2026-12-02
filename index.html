@@ -580,6 +580,14 @@ function renderVersion(){
 
 /* history */
 function hi(s,q){s=esc(s);if(!q)return s;var i=s.toLowerCase().indexOf(esc(q).toLowerCase());return i<0?s:s.slice(0,i)+"<mark>"+s.slice(i,i+q.length)+"</mark>"+s.slice(i+q.length)}
+/* colored capsules: older notes use new/fix/fast/look; newer ones use topic words (Live TV, Sports...), so those are turned into the four colored capsules */
+var TMAP={new:"new",fix:"fix",fast:"fast",look:"look",speed:"fast",design:"look",themes:"look",posters:"look"};
+var TKEY=[["new",/\b(new|add|adds|added|now|introduc|choose|your own|richer|support|can)\b/i],["fix",/\b(fix|fixed|fixes|no longer|repair|wrong|crash|stuck|bug|reliabl|again|skip|stop|stops|missing|broken)/i],["fast",/\b(fast|faster|speed|smooth|smoother|quicker|instant|lag|hitch)/i],["look",/\b(look|design|icon|colou?r|theme|highlight|align|layout|wider|tighter|picture|background|badge|button|style)/i]];
+function ctags(e){
+  var out=[];(e.tags||[]).forEach(function(t){var m=TMAP[String(t).toLowerCase()];if(m&&out.indexOf(m)<0)out.push(m)});
+  if(!out.length){var s=(e.title||"")+" "+(e.items||[]).slice(0,2).join(" ");TKEY.forEach(function(k){if(out.length<2&&k[1].test(s))out.push(k[0])});if(!out.length)out.push("new")}
+  return out;
+}
 function drawHist(){
   var box=document.getElementById("hlist"),meta=document.getElementById("hmeta");
   if(hdata==="fail"){box.innerHTML="";meta.textContent=tr("h_fail");return}
@@ -588,7 +596,7 @@ function drawHist(){
   meta.textContent=(showAll?tr("h_all",{n:list.length}):tr("h_newest"))+(lang!=="en"?" "+tr("hist_note"):"");
   box.innerHTML=shown.map(function(e,i){
     var old=e.date==="Earlier";
-    return '<details class="ver'+(i===0?" first":"")+(old?" old":"")+'"'+(i===0?" open":"")+'><summary><span class="vb">'+(app==="android"&&!/^\d+\./.test(e.v)&&lang!=="ar"?"v":"")+esc(ad(e.v))+'</span><span class="vt"><b>'+esc(e.title)+(e.tags||[]).map(function(t){return'<span class="tag '+t+'">'+tr("t_"+t)+'</span>'}).join("")+'</b><small>'+(old?tr("earlier"):esc(fd(e.date)))+'</small></span><span class="chev">▼</span></summary><ul>'+e.items.map(function(it){return"<li>"+esc(it)+"</li>"}).join("")+'</ul></details>';
+    return '<details class="ver'+(i===0?" first":"")+(old?" old":"")+'"'+(i===0?" open":"")+'><summary><span class="vb">'+(app==="android"&&!/^\d+\./.test(e.v)&&lang!=="ar"?"v":"")+esc(ad(e.v))+'</span><span class="vt"><b>'+esc(e.title)+ctags(e).map(function(t){return'<span class="tag '+t+'">'+tr("t_"+t)+'</span>'}).join("")+'</b><small>'+(old?tr("earlier"):esc(fd(e.date)))+'</small></span><span class="chev">▼</span></summary><ul>'+e.items.map(function(it){return"<li>"+esc(it)+"</li>"}).join("")+'</ul></details>';
   }).join("");
   if(list.length>SHOW){var b=document.createElement("button");b.className="more";b.textContent=showAll?tr("less"):tr("more",{n:list.length-SHOW});b.onclick=function(){showAll=!showAll;drawHist();if(!showAll)document.getElementById("history").scrollIntoView({behavior:"smooth"})};box.appendChild(b)}
 }
