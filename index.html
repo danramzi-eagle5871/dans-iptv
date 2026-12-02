@@ -298,10 +298,6 @@ footer{border-top:1px solid var(--line);padding-block:30px;color:var(--faint);fo
         </a>
         <a class="btn btn-ghost" href="#features" data-i18n="cta_feat">See features</a>
       </div>
-      <div class="dl-pill" id="dl-total" hidden>
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span>
-        <span><small data-i18n="dl_total">Total downloads</small><b id="dl-n">0</b></span>
-      </div>
     </div>
 
     <aside class="panel rv" aria-label="Platforms">
@@ -601,7 +597,7 @@ fetch("history.json",{cache:"no-store"}).then(function(r){return r.json()}).then
 var counts=null;
 function renderCounts(){
   if(!counts||counts.w+counts.a<=0)return;
-  document.getElementById("dl-n").textContent=nf(counts.w+counts.a);document.getElementById("dl-total").hidden=false;
+
   document.getElementById("s-dl").textContent=nf(counts.w+counts.a);
   document.getElementById("s-wdl").textContent=nf(counts.w);document.getElementById("s-adl").textContent=nf(counts.a);
   var x=document.querySelector("#dl-win b");x.textContent=nf(counts.w);document.getElementById("dl-win").hidden=false;
