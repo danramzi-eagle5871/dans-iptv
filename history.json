@@ -1594,6 +1594,33 @@
   ],
   "windows": [
     {
+      "v": "1.74.7",
+      "date": "Dec 1, 2026",
+      "title": "Arabic: the Home row title is now القنوات التي تمت مُشاهد…",
+      "tags": [],
+      "items": [
+        "Arabic: the Home row title is now القنوات التي تمت مُشاهدتها مؤخراً."
+      ]
+    },
+    {
+      "v": "1.74.6",
+      "date": "Dec 1, 2026",
+      "title": "Settings: four more messages now follow the app language …",
+      "tags": [],
+      "items": [
+        "Settings: four more messages now follow the app language (Card N is hidden / shows on Home, Could not switch account, Could not sign in with these details)."
+      ]
+    },
+    {
+      "v": "1.74.5",
+      "date": "Dec 1, 2026",
+      "title": "Settings: the messages that mix words and names or number…",
+      "tags": [],
+      "items": [
+        "Settings: the messages that mix words and names or numbers (\"You have the newest version\", \"A new version is available\", \"Saved ...\", \"Removed ...\", \"Added ... \" and more) now follow the app language too. Sign out and clear everything: the red button is first and the explanation is under it, without the words \"On a shared or public PC\"."
+      ]
+    },
+    {
       "v": "1.74.4",
       "date": "Dec 1, 2026",
       "title": "Arabic Sports Hub: featured game aligned right",

@@ -7,22 +7,13 @@
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
-    "version": "1.74.4",
+    "version": "1.74.7",
     "updated": "Dec 1, 2026",
     "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe",
     "notes": [
-      "Sports Hub in Arabic: the featured game at the top (team, vs team, place and time) is now aligned to the right edge, above the…",
-      "Sports Hub: club names (Lakers, Real Madrid and all the others) now stay in English when the app is in Arabic, Spanish, German…",
-      "Live TV, Movies and Series: the selected category now has a modern accent highlight (soft gradient, light top edge and a glow)…",
-      "Live TV: a long channel name no longer pushes the Hide lists button to a second line (the name is cut with ...).",
-      "Live TV: the channel name, the picture size, a new Play / Pause button, TV guide and Channel check are all on ONE row, so the…",
-      "Movies and Series: jumping to another place in a movie is about twice as fast, and going back up to a minute is instant.",
-      "A richer \"A new version is available\" popup: a round badge, the version line, a short \"What's new\" list and a clean download…",
-      "Live TV: fixed the quick skip forward a few seconds after you choose a channel.",
-      "Live TV: the channel list is narrower again (the gap before the picture is half of what it was); the picture and the TV guide…",
-      "Live TV: the channel list is narrower, so the empty space between it and the picture is about half; the picture and the TV…",
-      "Movies and Series: the section list scrolls again (1.71.3 stopped it), and Favorites, Recently watched and Recently added stay…",
-      "Live TV: All channels, Favorites and Recently watched stay fixed at the top of the category list (only the categories under…"
+      "Arabic: the Home row title is now القنوات التي تمت مُشاهدتها مؤخراً.",
+      "Settings: four more messages now follow the app language (Card N is hidden / shows on Home, Could not switch account, Could…",
+      "Settings: the messages that mix words and names or numbers (\"You have the newest version\", \"A new version is available\",…"
     ]
   }
 }
