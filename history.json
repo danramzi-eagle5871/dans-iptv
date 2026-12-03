@@ -1594,6 +1594,85 @@
   ],
   "windows": [
     {
+      "v": "1.77.0",
+      "date": "Dec 3, 2026",
+      "title": "New \"Catch Up\" button in the side menu (and in the Cinema…",
+      "tags": [],
+      "items": [
+        "New \"Catch Up\" button in the side menu (and in the Cinema Premiere top bar): watch shows that already aired again. Pick a channel that keeps past shows, pick the day, press Watch. In the TV guide window a show that is on now also has \"Start over\".",
+        "Catch-up asks your provider in the ways IPTV providers support (Xtream timeshift, the other timeshift address, HLS, and the M3U catch-up tags) and uses the provider's own clock. It only works for channels and shows your provider keeps.",
+        "Record button for live channels (Live TV page and full screen): record until you stop it, for 30 minutes / 1 hour / 2 hours, or until the show ends. A red REC pill shows the time (click it to stop). Recordings are saved in Downloads \\ Cinema Premiere IPTV \\ Recordings and are listed in Catch Up > My recordings (Play, Delete, Open folder).",
+        "The recording is a copy of the channel you are watching (no second connection to your provider), so it ends if you change channel, play a movie or close the picture; the app asks first."
+      ]
+    },
+    {
+      "v": "1.76.0",
+      "date": "Dec 3, 2026",
+      "title": "Settings > Weather & clock: new switches to show or hide …",
+      "tags": [],
+      "items": [
+        "Settings > Weather & clock: new switches to show or hide the weather and the clock on Home. They work in every theme, including Cinema Premiere.",
+        "Settings > Backup & restore (under your account): Export backup saves your accounts, favorites, watch history and settings to one file; Restore backup brings them back, with Merge or Replace, also on another PC.",
+        "Live TV: the small corner player has a round play / pause button, like the movie mini player.",
+        "Search: the Actors and Directors row scrolls with the same side arrows as the Home actors row (mouse wheel and keyboard too)."
+      ]
+    },
+    {
+      "v": "1.75.4",
+      "date": "Dec 3, 2026",
+      "title": "Classic movie and series pages: Cast & Crew now wraps ont…",
+      "tags": [],
+      "items": [
+        "Classic movie and series pages: Cast & Crew now wraps onto a second line, so the last circle is never cut off at the edge.",
+        "Premiere movie and series pages: Cast & Crew is back to the scrolling row with the side arrows."
+      ]
+    },
+    {
+      "v": "1.75.3",
+      "date": "Dec 3, 2026",
+      "title": "Premiere movie and series pages: a first try at wrapping …",
+      "tags": [],
+      "items": [
+        "Premiere movie and series pages: a first try at wrapping Cast & Crew onto a second line. It was undone in 1.75.4: the row scrolls again with its side arrows."
+      ]
+    },
+    {
+      "v": "1.75.2",
+      "date": "Dec 3, 2026",
+      "title": "Sports: the strip behind the Overview, Stats, Table and H…",
+      "tags": [],
+      "items": [
+        "Sports: the strip behind the Overview, Stats, Table and Highlights buttons in a game page is gone. Only the round buttons stay, and Overview is no longer cut off at the left."
+      ]
+    },
+    {
+      "v": "1.75.1",
+      "date": "Dec 3, 2026",
+      "title": "The Microsoft Store notice now shows the four-pane Window…",
+      "tags": [],
+      "items": [
+        "The Microsoft Store notice now shows the four-pane Windows logo in gold."
+      ]
+    },
+    {
+      "v": "1.75.0",
+      "date": "Dec 3, 2026",
+      "title": "A friendly notice now tells you that Cinema Premiere is a…",
+      "tags": [],
+      "items": [
+        "A friendly notice now tells you that Cinema Premiere is also on the Microsoft Store, with a button that opens the Store page. It shows each time the app opens and you can close it with Not now. Nothing changes if you stay on this copy."
+      ]
+    },
+    {
+      "v": "1.74.8",
+      "date": "Dec 3, 2026",
+      "title": "Microsoft Store version: the first Welcome screen is fixed",
+      "tags": [],
+      "items": [
+        "Microsoft Store version: the first Welcome screen is fixed. The Gallery card now says Create your own background, the empty picture cards are gone and only Eagle Lake is offered. (The normal installer keeps its pictures.)"
+      ]
+    },
+    {
       "v": "1.74.7",
       "date": "Dec 1, 2026",
       "title": "Arabic: the Home row title is now القنوات التي تمت مُشاهد…",
