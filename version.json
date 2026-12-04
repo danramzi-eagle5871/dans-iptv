@@ -7,12 +7,14 @@
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
-    "version": "1.77.2",
+    "version": "1.79.0",
     "updated": "Dec 3, 2026",
     "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe",
     "notes": [
-      "Loading an M3U playlist does a little less work per channel (the catch-up tags are only read when a channel has them).",
-      "The \"Add from your provider\" QR code (Settings > My TV services) now opens a new, safer web address…"
+      "Stalker / MAG portals now have Movies and Series too (before, only the channel list worked).",
+      "The back-to-top button on Movies and Series moved into the top bar next to the title count, so it never covers a poster.",
+      "Movies and Series pages: a round gold up-arrow button appears at the bottom right after you scroll down.",
+      "The website button in Settings > Help & about (and the update window) now opens the new information website,…"
     ]
   }
 }

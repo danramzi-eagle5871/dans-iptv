@@ -1594,6 +1594,42 @@
   ],
   "windows": [
     {
+      "v": "1.79.0",
+      "date": "Dec 3, 2026",
+      "title": "Stalker / MAG portals now have Movies and Series too (bef…",
+      "tags": [],
+      "items": [
+        "Stalker / MAG portals now have Movies and Series too (before, only the channel list worked). Sign in with the portal address + MAC address, then open Movies or Series: sections, posters, details, seasons and episodes, play and download."
+      ]
+    },
+    {
+      "v": "1.78.1",
+      "date": "Dec 3, 2026",
+      "title": "The back-to-top button on Movies and Series moved into th…",
+      "tags": [],
+      "items": [
+        "The back-to-top button on Movies and Series moved into the top bar next to the title count, so it never covers a poster."
+      ]
+    },
+    {
+      "v": "1.78.0",
+      "date": "Dec 3, 2026",
+      "title": "Movies and Series pages: a round gold up-arrow button app…",
+      "tags": [],
+      "items": [
+        "Movies and Series pages: a round gold up-arrow button appears at the bottom right after you scroll down. One click jumps back to the first posters. It stays faint until the mouse comes near."
+      ]
+    },
+    {
+      "v": "1.77.3",
+      "date": "Dec 3, 2026",
+      "title": "The website button in Settings > Help & about (and the up…",
+      "tags": [],
+      "items": [
+        "The website button in Settings > Help & about (and the update window) now opens the new information website, cinema-premiere-iptv.pages.dev."
+      ]
+    },
+    {
       "v": "1.77.2",
       "date": "Dec 3, 2026",
       "title": "Loading an M3U playlist does a little less work per chann…",
