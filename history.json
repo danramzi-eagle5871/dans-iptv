@@ -1596,7 +1596,7 @@
     {
       "v": "1.81.3",
       "date": "Dec 4, 2026",
-      "title": "Settings > Add from your provider: a new note tells you y…",
+      "title": "Provider note: Xtream login or M3U link",
       "tags": [],
       "items": [
         "Settings > Add from your provider: a new note tells you your provider can add an Xtream login or an M3U link (both work), and what to do if they cannot scan the QR code."
@@ -1605,7 +1605,7 @@
     {
       "v": "1.81.2",
       "date": "Dec 4, 2026",
-      "title": "Settings > Channel lists: click the address (or \"Edit add…",
+      "title": "Edit the address of a playlist",
       "tags": [],
       "items": [
         "Settings > Channel lists: click the address (or \"Edit address\") to see and change the whole link, then \"Save address\"."
@@ -1614,7 +1614,7 @@
     {
       "v": "1.81.1",
       "date": "Dec 4, 2026",
-      "title": "Settings > Channel lists: a new \"Copy address\" button cop…",
+      "title": "Copy the address of a playlist",
       "tags": [],
       "items": [
         "Settings > Channel lists: a new \"Copy address\" button copies the whole playlist address (the row only shows the start of it)."
@@ -1623,7 +1623,7 @@
     {
       "v": "1.81.0",
       "date": "Dec 4, 2026",
-      "title": "A provider's \"M3U link\" that is really an Xtream login (g…",
+      "title": "Provider M3U link now gives Live TV, Movies and Series",
       "tags": [],
       "items": [
         "A provider's \"M3U link\" that is really an Xtream login (get.php?username=...&password=...) is now added as an Xtream account when it works, so Live TV, Movies and Series all work. This applies to \"Add from your provider\" and to Settings > Add playlist. A link that is not a working Xtream login is still added as a channel list, as before."
@@ -1632,7 +1632,7 @@
     {
       "v": "1.80.3",
       "date": "Dec 4, 2026",
-      "title": "Series: every episode tile now shows the series backgroun…",
+      "title": "Every episode tile shows the series picture",
       "tags": [],
       "items": [
         "Series: every episode tile now shows the series background picture (dimmed), in the Series page and in the Cinema Premiere series page, so all series look the same and none is left with an empty tile."
@@ -1641,7 +1641,7 @@
     {
       "v": "1.80.2",
       "date": "Dec 4, 2026",
-      "title": "Cinema Premiere Home: an episode with no picture from the…",
+      "title": "Episode pictures also on the Cinema Premiere series page",
       "tags": [],
       "items": [
         "Cinema Premiere Home: an episode with no picture from the provider also shows the dimmed series picture when you open a series from Home."
@@ -1650,7 +1650,7 @@
     {
       "v": "1.80.1",
       "date": "Dec 4, 2026",
-      "title": "Series: an episode that has no picture from the provider …",
+      "title": "Episode picture fallback",
       "tags": [],
       "items": [
         "Series: an episode that has no picture from the provider now shows the series picture (dimmed) instead of an empty dark box."
