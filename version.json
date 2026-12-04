@@ -7,14 +7,12 @@
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
-    "version": "1.79.0",
+    "version": "1.80.0",
     "updated": "Dec 3, 2026",
     "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe",
     "notes": [
-      "Stalker / MAG portals now have Movies and Series too (before, only the channel list worked).",
-      "The back-to-top button on Movies and Series moved into the top bar next to the title count, so it never covers a poster.",
-      "Movies and Series pages: a round gold up-arrow button appears at the bottom right after you scroll down.",
-      "The website button in Settings > Help & about (and the update window) now opens the new information website,…"
+      "A Stalker / MAG portal now switches like an Xtream account: it appears in the drop-down on Live TV, Movies and Series, and…",
+      "Settings > My TV services > Stalker / MAG portal: a new line explains that Movies and Series work when the portal is your main…"
     ]
   }
 }

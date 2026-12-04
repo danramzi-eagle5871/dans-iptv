@@ -1594,6 +1594,24 @@
   ],
   "windows": [
     {
+      "v": "1.80.0",
+      "date": "Dec 3, 2026",
+      "title": "A Stalker / MAG portal now switches like an Xtream accoun…",
+      "tags": [],
+      "items": [
+        "A Stalker / MAG portal now switches like an Xtream account: it appears in the drop-down on Live TV, Movies and Series, and choosing it makes Live TV, Movies and Series all come from that portal. Choosing an Xtream account switches back. Portals added in Settings > My TV services show up there too."
+      ]
+    },
+    {
+      "v": "1.79.1",
+      "date": "Dec 3, 2026",
+      "title": "Settings > My TV services > Stalker / MAG portal: a new l…",
+      "tags": [],
+      "items": [
+        "Settings > My TV services > Stalker / MAG portal: a new line explains that Movies and Series work when the portal is your main sign-in (an extra portal stays Live TV only)."
+      ]
+    },
+    {
       "v": "1.79.0",
       "date": "Dec 3, 2026",
       "title": "Movies and Series for Stalker / MAG portals",
