@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 3, 2026",
+  "updated": "Dec 4, 2026",
   "android": {
     "version": 284,
     "updated": "Dec 1, 2026",
@@ -7,12 +7,17 @@
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
-    "version": "1.80.0",
-    "updated": "Dec 3, 2026",
+    "version": "1.81.3",
+    "updated": "Dec 4, 2026",
     "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe",
     "notes": [
-      "A Stalker / MAG portal now switches like an Xtream account: it appears in the drop-down on Live TV, Movies and Series, and…",
-      "Settings > My TV services > Stalker / MAG portal: a new line explains that Movies and Series work when the portal is your main…"
+      "Settings > Add from your provider: a new note tells you your provider can add an Xtream login or an M3U link (both work), and…",
+      "Settings > Channel lists: click the address (or \"Edit address\") to see and change the whole link, then \"Save address\".",
+      "Settings > Channel lists: a new \"Copy address\" button copies the whole playlist address (the row only shows the start of it).",
+      "A provider's \"M3U link\" that is really an Xtream login (get.php?username=...&password=...) is now added as an Xtream account…",
+      "Series: every episode tile now shows the series background picture (dimmed), in the Series page and in the Cinema Premiere…",
+      "Cinema Premiere Home: an episode with no picture from the provider also shows the dimmed series picture when you open a series…",
+      "Series: an episode that has no picture from the provider now shows the series picture (dimmed) instead of an empty dark box."
     ]
   }
 }
