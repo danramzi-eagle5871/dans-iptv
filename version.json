@@ -7,22 +7,12 @@
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
-    "version": "1.77.0",
+    "version": "1.77.2",
     "updated": "Dec 3, 2026",
     "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe",
     "notes": [
-      "New \"Catch Up\" button in the side menu (and in the Cinema Premiere top bar): watch shows that already aired again.",
-      "Catch-up asks your provider in the ways IPTV providers support (Xtream timeshift, the other timeshift address, HLS, and the…",
-      "Record button for live channels (Live TV page and full screen): record until you stop it, for 30 minutes / 1 hour / 2 hours,…",
-      "The recording is a copy of the channel you are watching (no second connection to your provider), so it ends if you change…",
-      "Settings > Weather & clock: new switches to show or hide the weather and the clock on Home.",
-      "Settings > Backup & restore (under your account): Export backup saves your accounts, favorites, watch history and settings to…",
-      "Live TV: the small corner player has a round play / pause button, like the movie mini player.",
-      "Search: the Actors and Directors row scrolls with the same side arrows as the Home actors row (mouse wheel and keyboard too).",
-      "Classic movie and series pages: Cast & Crew now wraps onto a second line, so the last circle is never cut off at the edge.",
-      "Premiere movie and series pages: Cast & Crew is back to the scrolling row with the side arrows.",
-      "Premiere movie and series pages: a first try at wrapping Cast & Crew onto a second line.",
-      "Sports: the strip behind the Overview, Stats, Table and Highlights buttons in a game page is gone."
+      "Loading an M3U playlist does a little less work per channel (the catch-up tags are only read when a channel has them).",
+      "The \"Add from your provider\" QR code (Settings > My TV services) now opens a new, safer web address…"
     ]
   }
 }

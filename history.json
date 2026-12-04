@@ -1594,6 +1594,24 @@
   ],
   "windows": [
     {
+      "v": "1.77.2",
+      "date": "Dec 3, 2026",
+      "title": "Loading an M3U playlist does a little less work per chann…",
+      "tags": [],
+      "items": [
+        "Loading an M3U playlist does a little less work per channel (the catch-up tags are only read when a channel has them)."
+      ]
+    },
+    {
+      "v": "1.77.1",
+      "date": "Dec 3, 2026",
+      "title": "The \"Add from your provider\" QR code (Settings > My TV se…",
+      "tags": [],
+      "items": [
+        "The \"Add from your provider\" QR code (Settings > My TV services) now opens a new, safer web address (cinema-premiere-link.pages.dev). The MAC Address and Device Key work the same; old QR codes keep working."
+      ]
+    },
+    {
       "v": "1.77.0",
       "date": "Dec 3, 2026",
       "title": "Catch Up + recording live channels",
