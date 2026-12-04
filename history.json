@@ -1594,6 +1594,15 @@
   ],
   "windows": [
     {
+      "v": "1.81.4",
+      "date": "Dec 4, 2026",
+      "title": "Catch Up: when none of your channels offer catch-up, the …",
+      "tags": [],
+      "items": [
+        "Catch Up: when none of your channels offer catch-up, the empty drop-down and the search box are hidden instead of showing an empty white list."
+      ]
+    },
+    {
       "v": "1.81.3",
       "date": "Dec 4, 2026",
       "title": "Provider note: Xtream login or M3U link",
