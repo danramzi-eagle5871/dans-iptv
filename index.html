@@ -659,7 +659,7 @@ document.getElementById("cform").onsubmit=function(e){e.preventDefault();
   var last=0;try{last=+localStorage.getItem("cfLast")||0}catch(x){}
   if(Date.now()-last<60000){nt.textContent=X[2];return}
   btn.disabled=true;nt.textContent=X[0];
-  fetch("https://api.emailjs.com/api/v1.0/email/send",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({service_id:"service_9b7unbg",template_id:"6bx0pbj",user_id:"jojgzRQuWyWokmaOx",template_params:{name:n||"Website visitor",email:m||"no-reply@example.com",subject:sj||"Cinema Premiere IPTV",message:b,time:new Date().toISOString().slice(0,16).replace("T"," ")+" UTC"}})}).then(function(r){if(!r.ok)throw 0;try{localStorage.setItem("cfLast",String(Date.now()))}catch(x){}fm.reset();nt.textContent=X[1];btn.disabled=false}).catch(function(){nt.textContent=X[2];btn.disabled=false})};
+  fetch("https://api.emailjs.com/api/v1.0/email/send",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({service_id:"service_9b7unbg",template_id:"template_jblsj79",user_id:"jojgzRQuWyWokmaOx",template_params:{name:n||"Website visitor",email:m||"no-reply@example.com",subject:sj||"Cinema Premiere IPTV",message:b,time:new Date().toISOString().slice(0,16).replace("T"," ")+" UTC"}})}).then(function(r){if(!r.ok)throw 0;try{localStorage.setItem("cfLast",String(Date.now()))}catch(x){}fm.reset();nt.textContent=X[1];btn.disabled=false}).catch(function(){nt.textContent=X[2];btn.disabled=false})};
 applyLang("en");
 document.getElementById("lang").onchange=function(){applyLang(this.value)};
 
