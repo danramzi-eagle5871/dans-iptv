@@ -1623,8 +1623,10 @@
     {
       "v": "1.83.5",
       "date": "Dec 6, 2026",
-      "title": "Home big banner: a story your provider wrote in Arabic st…",
-      "tags": [],
+      "title": "Arabic story on the Home banner",
+      "tags": [
+        "Arabic"
+      ],
       "items": [
         "Home big banner: a story your provider wrote in Arabic stays Arabic, aligned right-to-left, in every app language (same as the More info page)."
       ]
@@ -1632,8 +1634,10 @@
     {
       "v": "1.83.4",
       "date": "Dec 6, 2026",
-      "title": "More info page: the Arabic story from your provider is no…",
-      "tags": [],
+      "title": "Arabic story reads right to left",
+      "tags": [
+        "Arabic"
+      ],
       "items": [
         "More info page: the Arabic story from your provider is now aligned right-to-left (right edge) in every app language."
       ]
@@ -1641,8 +1645,10 @@
     {
       "v": "1.83.3",
       "date": "Dec 6, 2026",
-      "title": "More info page: when your provider wrote the story in Ara…",
-      "tags": [],
+      "title": "Provider Arabic story stays Arabic",
+      "tags": [
+        "Arabic"
+      ],
       "items": [
         "More info page: when your provider wrote the story in Arabic, it stays Arabic in every app language (it no longer switches to the English one)."
       ]
@@ -1650,8 +1656,11 @@
     {
       "v": "1.83.2",
       "date": "Dec 6, 2026",
-      "title": "The Arabic font (Cairo) is now used for Arabic letters in…",
-      "tags": [],
+      "title": "Cairo font for Arabic in every language",
+      "tags": [
+        "Arabic",
+        "Font"
+      ],
       "items": [
         "The Arabic font (Cairo) is now used for Arabic letters in every app language, so Arabic search words, titles and descriptions look the same when the app is set to English."
       ]
@@ -1659,8 +1668,10 @@
     {
       "v": "1.83.1",
       "date": "Dec 6, 2026",
-      "title": "Sync my playlists: no e-mail is asked any more",
-      "tags": [],
+      "title": "Sync my playlists: no e-mail needed",
+      "tags": [
+        "Sync"
+      ],
       "items": [
         "Sync my playlists: no e-mail is asked any more. The Sync code is always shown in Settings, with a QR code and a Copy code button."
       ]
@@ -1668,8 +1679,11 @@
     {
       "v": "1.83.0",
       "date": "Dec 6, 2026",
-      "title": "Sync my playlists (Settings > My TV services): turn it on…",
-      "tags": [],
+      "title": "Sync my playlists",
+      "tags": [
+        "Sync",
+        "New"
+      ],
       "items": [
         "Sync my playlists (Settings > My TV services): turn it on once, get a personal Sync code, and your Xtream accounts, M3U links and portals appear on every device that uses the same code. Changes, edits and deletes follow your other devices. Your logins are scrambled on your device before they go to the cloud, so nobody else can read them."
       ]
@@ -1677,8 +1691,11 @@
     {
       "v": "1.82.4",
       "date": "Dec 6, 2026",
-      "title": "Search: when your provider wrote a movie or series story …",
-      "tags": [],
+      "title": "Search shows the provider Arabic story",
+      "tags": [
+        "Search",
+        "Arabic"
+      ],
       "items": [
         "Search: when your provider wrote a movie or series story in Arabic, Search now shows that Arabic story (like the details page) instead of the English one."
       ]
@@ -1686,8 +1703,11 @@
     {
       "v": "1.82.3",
       "date": "Dec 6, 2026",
-      "title": "Search in Arabic: the story under the title follows its o…",
-      "tags": [],
+      "title": "Search story follows its own language",
+      "tags": [
+        "Search",
+        "Arabic"
+      ],
       "items": [
         "Search in Arabic: the story under the title follows its own language - English reads left to right, Arabic right to left. Stories are never translated."
       ]
@@ -1695,8 +1715,10 @@
     {
       "v": "1.82.2",
       "date": "Dec 6, 2026",
-      "title": "Search in Arabic (and every language): the grey hint unde…",
-      "tags": [],
+      "title": "Search hint and card fixes",
+      "tags": [
+        "Search"
+      ],
       "items": [
         "Search in Arabic (and every language): the grey hint under the search box is no longer cut off, and the card you rest on no longer grows over the \"Top results\" line. Long titles always fit."
       ]
@@ -1704,8 +1726,10 @@
     {
       "v": "1.82.1",
       "date": "Dec 6, 2026",
-      "title": "Search: a movie or series that opened the plain page with…",
-      "tags": [],
+      "title": "Search opens the Premiere page",
+      "tags": [
+        "Search"
+      ],
       "items": [
         "Search: a movie or series that opened the plain page with the poster card now opens the same Premiere page as the others, and Back returns to your search results (not Home).",
         "Recently watched channels on Home: a channel logo with its own black square no longer shows a black box behind it."
