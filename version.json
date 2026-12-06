@@ -1,9 +1,9 @@
 {
-  "updated": "Dec 5, 2026",
+  "updated": "Dec 6, 2026",
   "android": {
-    "version": 310,
-    "updated": "Dec 5, 2026",
-    "notes": "Search keyboard window, My List and Search in the side menu, smoother posters, Stalker Movies and Series.",
+    "version": 318,
+    "updated": "Dec 6, 2026",
+    "notes": "Catch Up and recording, Backup and restore, weather and clock switches, 6-digit PIN, own keyboard for the recovery e-mail, translated cards and update texts, phone fixes, and editing My TV services no longer jumps to Language.",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {

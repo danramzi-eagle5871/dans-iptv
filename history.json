@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "318",
+      "date": "Dec 6, 2026",
+      "title": "Catch Up and recording, Backup and restore, weather and c…",
+      "tags": [],
+      "items": [
+        "Catch Up and recording, Backup and restore, weather and clock switches, 6-digit PIN, own keyboard for the recovery e-mail, translated cards and update texts, phone fixes, and editing My TV services no longer jumps to Language."
+      ]
+    },
+    {
       "v": "310",
       "date": "Dec 5, 2026",
       "title": "Search keyboard window, My List and Search in the side me…",
