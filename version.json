@@ -1,9 +1,9 @@
 {
-  "updated": "Dec 4, 2026",
+  "updated": "Dec 5, 2026",
   "android": {
-    "version": 284,
-    "updated": "Dec 1, 2026",
-    "notes": "Arabic and German languages, new Search, Stalker portals and fixes.",
+    "version": 310,
+    "updated": "Dec 5, 2026",
+    "notes": "Search keyboard window, My List and Search in the side menu, smoother posters, Stalker Movies and Series.",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {

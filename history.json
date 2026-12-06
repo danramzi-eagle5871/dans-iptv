@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "310",
+      "date": "Dec 5, 2026",
+      "title": "Search keyboard window, My List and Search in the side me…",
+      "tags": [],
+      "items": [
+        "Search keyboard window, My List and Search in the side menu, smoother posters, Stalker Movies and Series."
+      ]
+    },
+    {
       "v": "284",
       "date": "Dec 1, 2026",
       "title": "Arabic and German, new Search",
@@ -1593,6 +1602,60 @@
     }
   ],
   "windows": [
+    {
+      "v": "1.82.0",
+      "date": "Dec 5, 2026",
+      "title": "The clock now starts the way your own Windows is set (12-…",
+      "tags": [],
+      "items": [
+        "The clock now starts the way your own Windows is set (12-hour or 24-hour). If you never chose in Settings > Weather & clock, the app follows Windows; once you press On or Off your choice stays in every language."
+      ]
+    },
+    {
+      "v": "1.81.9",
+      "date": "Dec 5, 2026",
+      "title": "The 24-hour clock setting now stays the same in every lan…",
+      "tags": [],
+      "items": [
+        "The 24-hour clock setting now stays the same in every language: with it Off you always see 12-hour time (8:48 PM), also in German and French. Turn it On to get 24-hour time."
+      ]
+    },
+    {
+      "v": "1.81.8",
+      "date": "Dec 5, 2026",
+      "title": "Cinema Premiere top bar: the gold line between the weathe…",
+      "tags": [],
+      "items": [
+        "Cinema Premiere top bar: the gold line between the weather and the time is back, and the menu now also shrinks to fit in Arabic (and any other language)."
+      ]
+    },
+    {
+      "v": "1.81.7",
+      "date": "Dec 5, 2026",
+      "title": "Cinema Premiere top bar: the name, menu, weather and cloc…",
+      "tags": [],
+      "items": [
+        "Cinema Premiere top bar: the name, menu, weather and clock now always fit on one row in every language. The date never wraps, and when the bar gets long (German, Arabic...) the menu buttons shrink a little by themselves."
+      ]
+    },
+    {
+      "v": "1.81.6",
+      "date": "Dec 5, 2026",
+      "title": "Arabic: the time and date at the top of Cinema Premiere n…",
+      "tags": [],
+      "items": [
+        "Arabic: the time and date at the top of Cinema Premiere now sit like in English: the time, then the date on ONE line (it no longer breaks into three lines)."
+      ]
+    },
+    {
+      "v": "1.81.5",
+      "date": "Dec 5, 2026",
+      "title": "Classic Movies and Series pages: Cast & Crew is ONE row a…",
+      "tags": [],
+      "items": [
+        "Classic Movies and Series pages: Cast & Crew is ONE row again, scrolling sideways with arrows on both sides (like the Cinema Premiere pages); the mouse wheel moves it too."
+      ]
+    },
     {
       "v": "1.81.4",
       "date": "Dec 4, 2026",
