@@ -1,9 +1,9 @@
 {
   "updated": "Dec 6, 2026",
   "android": {
-    "version": 324,
+    "version": 327,
     "updated": "Dec 6, 2026",
-    "notes": "Top 10 rows: gold 3D rank numbers half on the poster, cards closer together. Phone: Hide categories page fixed, Hide a Home row and Add a row in Settings, Settings search, My List totals centred, Actors search icon beside its title. TV: Movies and Series sections slide away smoothly.",
+    "notes": "New: Sync my playlists on TV and phone (one Sync code for all your devices), new movie and series player controls, Top 10 numbers, settings fixes.",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {

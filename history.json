@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "327",
+      "date": "Dec 6, 2026",
+      "title": "Sync my playlists",
+      "tags": [],
+      "items": [
+        "New: Sync my playlists on TV and phone (one Sync code for all your devices), new movie and series player controls, Top 10 numbers, settings fixes."
+      ]
+    },
+    {
       "v": "324",
       "date": "Dec 6, 2026",
       "title": "Top 10 rows: gold 3D rank numbers half on the poster, car…",
@@ -1629,6 +1638,15 @@
     }
   ],
   "windows": [
+    {
+      "v": "1.84.1",
+      "date": "Dec 6, 2026",
+      "title": "Settings > Your own keys: the \"Create a free account\" and…",
+      "tags": [],
+      "items": [
+        "Settings > Your own keys: the \"Create a free account\" and \"I have an account\" buttons are slim one-line capsules that always fit."
+      ]
+    },
     {
       "v": "1.84.0",
       "date": "Dec 6, 2026",
