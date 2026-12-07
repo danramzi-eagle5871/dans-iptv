@@ -1,9 +1,9 @@
 {
   "updated": "Dec 6, 2026",
   "android": {
-    "version": 321,
+    "version": 324,
     "updated": "Dec 6, 2026",
-    "notes": "Phone: Live TV search capsule on the title line; My List totals beside the title (phone and TV); phone always uses its own keyboard; Actors search icon next to the title; Settings links without icons; TV Movies and Series: the sections list slides away smoothly when you press Right.",
+    "notes": "Top 10 rows: gold 3D rank numbers half on the poster, cards closer together. Phone: Hide categories page fixed, Hide a Home row and Add a row in Settings, Settings search, My List totals centred, Actors search icon beside its title. TV: Movies and Series sections slide away smoothly.",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
