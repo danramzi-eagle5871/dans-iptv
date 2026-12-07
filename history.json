@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "328",
+      "date": "Dec 7, 2026",
+      "title": "Phone player + Home row fixes",
+      "tags": [],
+      "items": [
+        "Phone player Close and Mini window fixed, smaller movie and series page text, Choose your service drop-down for Home rows, plus Sync my playlists."
+      ]
+    },
+    {
       "v": "327",
       "date": "Dec 6, 2026",
       "title": "Sync my playlists",
