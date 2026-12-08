@@ -1,9 +1,9 @@
 {
   "updated": "Dec 7, 2026",
   "android": {
-    "version": 335,
+    "version": 338,
     "updated": "Dec 7, 2026",
-    "notes": "Stalker / MAG portals no longer slow down or close the app (big channel lists are read in small pieces). Using a portal no longer reads your other services in the background. Phone Live player: Channels panel opens categories in the big searchable window.",
+    "notes": "The version line shows the build date. Live TV: starring a channel on a Stalker portal keeps the list. Faster Stalker portals, phone speed test gauge, one Restore backup button, nicer phone Settings pages.",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
