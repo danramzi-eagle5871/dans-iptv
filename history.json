@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "335",
+      "date": "Dec 7, 2026",
+      "title": "Android v335",
+      "tags": [],
+      "items": [
+        "Stalker / MAG portals no longer slow down or close the app (big channel lists are read in small pieces). Using a portal no longer reads your other services in the background. Phone Live player: Channels panel opens categories in the big searchable window."
+      ]
+    },
+    {
       "v": "334",
       "date": "Dec 7, 2026",
       "title": "Phone Settings in groups, Categories window, Cast fix and more",

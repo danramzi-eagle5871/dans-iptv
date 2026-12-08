@@ -1,9 +1,9 @@
 {
   "updated": "Dec 7, 2026",
   "android": {
-    "version": 334,
+    "version": 335,
     "updated": "Dec 7, 2026",
-    "notes": "Phone Settings are grouped like the TV (tap a group, Back returns). Live TV: Categories open in a big window with search; the Cast, Lock, Channels, Mini player and Picture size buttons sit bottom right. Cast list fix. Haptic vibration on every star and hold. Home no longer jumps when My List changes. Hide categories has a service drop-down. Adding a Home row takes you to Home. Stalker portals added on the TV show in the list.",
+    "notes": "Stalker / MAG portals no longer slow down or close the app (big channel lists are read in small pieces). Using a portal no longer reads your other services in the background. Phone Live player: Channels panel opens categories in the big searchable window.",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
