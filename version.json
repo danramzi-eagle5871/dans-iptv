@@ -1,9 +1,9 @@
 {
   "updated": "Dec 7, 2026",
   "android": {
-    "version": 328,
+    "version": 331,
     "updated": "Dec 7, 2026",
-    "notes": "Phone player Close and Mini window fixed, smaller movie and series page text, Choose your service drop-down for Home rows, plus Sync my playlists.",
+    "notes": "Phones: a star on every poster, a Channels list in the Live player and a Cast button. Live TV, Movies and Series menus now list every service (Xtream, Stalker, M3U), and Stalker favorites and totals are fixed.",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {

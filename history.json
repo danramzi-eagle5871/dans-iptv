@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "331",
+      "date": "Dec 7, 2026",
+      "title": "Stars on every poster, Live channel list, Cast, all services in the menu",
+      "tags": [],
+      "items": [
+        "Phones: a star on every poster, a Channels list in the Live player and a Cast button. Live TV, Movies and Series menus now list every service (Xtream, Stalker, M3U), and Stalker favorites and totals are fixed."
+      ]
+    },
+    {
       "v": "328",
       "date": "Dec 7, 2026",
       "title": "Phone player + Home row fixes",
