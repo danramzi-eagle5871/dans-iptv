@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "339",
+      "date": "Dec 8, 2026",
+      "title": "Android v339",
+      "tags": [],
+      "items": [
+        "Add a row to the Home page: no jump to Home, rows now show on the phone Home, new Clear all added rows button."
+      ]
+    },
+    {
       "v": "338",
       "date": "Dec 7, 2026",
       "title": "Android v338",
