@@ -1693,6 +1693,15 @@
   ],
   "windows": [
     {
+      "v": "1.89.2",
+      "date": "Dec 8, 2026",
+      "title": "Arabic: on a movie page, an English story now starts at t…",
+      "tags": [],
+      "items": [
+        "Arabic: on a movie page, an English story now starts at the left edge and an Arabic story at the right edge, each as one full-width block."
+      ]
+    },
+    {
       "v": "1.89.1",
       "date": "Dec 8, 2026",
       "title": "Trailer start flash hidden",

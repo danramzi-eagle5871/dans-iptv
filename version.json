@@ -7,17 +7,8 @@
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
-    "version": "1.89.1",
+    "version": "1.89.2",
     "updated": "Dec 8, 2026",
-    "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe",
-    "notes": [
-      "Movie and series information is only taken from the movie database when it is sure: the provider's own number is always used,…",
-      "Wrong posters and backgrounds fixed: titles named with a provider tag (for example \"4K-NF - The Chosen\", \"AMZ - ...\", \"D+ -…",
-      "Portals (Stalker / MAG): big channel lists are read piece by piece (no more memory crash), kept on this PC for 6 hours, and…",
-      "Choose a version also finds copies named in another language (TMDB translated titles).",
-      "Settings > Add a row: new button \"Clear all added rows (N)\"; rows added from a portal or playlist belong to that service.",
-      "Settings > Your own keys: the \"Create a free account\" and \"I have an account\" buttons are slim one-line capsules that always fit.",
-      "New look for Top 10 Movies and Top TV Shows: portrait posters with a big gold 3D number that sits half on the poster edge and…"
-    ]
+    "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe"
   }
 }
