@@ -7,22 +7,17 @@
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
-    "version": "1.83.5",
-    "updated": "Dec 6, 2026",
+    "version": "1.89.1",
+    "updated": "Dec 8, 2026",
     "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe",
     "notes": [
-      "Home big banner: a story your provider wrote in Arabic stays Arabic, aligned right-to-left, in every app language (same as the…",
-      "More info page: the Arabic story from your provider is now aligned right-to-left (right edge) in every app language.",
-      "More info page: when your provider wrote the story in Arabic, it stays Arabic in every app language (it no longer switches to…",
-      "The Arabic font (Cairo) is now used for Arabic letters in every app language, so Arabic search words, titles and descriptions…",
-      "Sync my playlists: no e-mail is asked any more.",
-      "Sync my playlists (Settings > My TV services): turn it on once, get a personal Sync code, and your Xtream accounts, M3U links…",
-      "Search: when your provider wrote a movie or series story in Arabic, Search now shows that Arabic story (like the details page)…",
-      "Search in Arabic: the story under the title follows its own language - English reads left to right, Arabic right to left.",
-      "Search in Arabic (and every language): the grey hint under the search box is no longer cut off, and the card you rest on no…",
-      "Search: a movie or series that opened the plain page with the poster card now opens the same Premiere page as the others, and…",
-      "Recently watched channels on Home: a channel logo with its own black square no longer shows a black box behind it.",
-      "The clock now starts the way your own Windows is set (12-hour or 24-hour)."
+      "Movie and series information is only taken from the movie database when it is sure: the provider's own number is always used,…",
+      "Wrong posters and backgrounds fixed: titles named with a provider tag (for example \"4K-NF - The Chosen\", \"AMZ - ...\", \"D+ -…",
+      "Portals (Stalker / MAG): big channel lists are read piece by piece (no more memory crash), kept on this PC for 6 hours, and…",
+      "Choose a version also finds copies named in another language (TMDB translated titles).",
+      "Settings > Add a row: new button \"Clear all added rows (N)\"; rows added from a portal or playlist belong to that service.",
+      "Settings > Your own keys: the \"Create a free account\" and \"I have an account\" buttons are slim one-line capsules that always fit.",
+      "New look for Top 10 Movies and Top TV Shows: portrait posters with a big gold 3D number that sits half on the poster edge and…"
     ]
   }
 }

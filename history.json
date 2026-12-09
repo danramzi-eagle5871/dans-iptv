@@ -1693,6 +1693,179 @@
   ],
   "windows": [
     {
+      "v": "1.89.1",
+      "date": "Dec 8, 2026",
+      "title": "The movie-page trailer now fades in only after the video …",
+      "tags": [],
+      "items": [
+        "The movie-page trailer now fades in only after the video has really played for 2.5 seconds, so the player's start flash (pause icon and line) is no longer seen."
+      ]
+    },
+    {
+      "v": "1.89.0",
+      "date": "Dec 8, 2026",
+      "title": "Genre, actor and franchise pages: Back stands alone, and …",
+      "tags": [],
+      "items": [
+        "Genre, actor and franchise pages: Back stands alone, and the title with its Movies / Series tabs share one line, so more posters show when the page opens."
+      ]
+    },
+    {
+      "v": "1.88.2",
+      "date": "Dec 8, 2026",
+      "title": "The movie-page trailer now plays WITH sound (tap the spea…",
+      "tags": [],
+      "items": [
+        "The movie-page trailer now plays WITH sound (tap the speaker button to mute), and the still picture no longer shows faintly behind the video on the Movies page either."
+      ]
+    },
+    {
+      "v": "1.88.1",
+      "date": "Dec 8, 2026",
+      "title": "On the Premiere title page the still backdrop picture no …",
+      "tags": [],
+      "items": [
+        "On the Premiere title page the still backdrop picture no longer shows faintly behind the trailer; only the video plays."
+      ]
+    },
+    {
+      "v": "1.88.0",
+      "date": "Dec 8, 2026",
+      "title": "Movie pages play the trailer quietly (no sound, 720p) beh…",
+      "tags": [],
+      "items": [
+        "Movie pages play the trailer quietly (no sound, 720p) behind the page, on the right, in both the classic Movies page and the Premiere page. It starts about 2 seconds after the page opens, only when a trailer is found, and stops completely when you press Play, go Back or leave the page. Switch it off in Settings > Home screen. Series come later."
+      ]
+    },
+    {
+      "v": "1.87.1",
+      "date": "Dec 8, 2026",
+      "title": "The Stalker episode bars now appear much faster (a page o…",
+      "tags": [],
+      "items": [
+        "The Stalker episode bars now appear much faster (a page of series in about 2 seconds)."
+      ]
+    },
+    {
+      "v": "1.87.0",
+      "date": "Dec 8, 2026",
+      "title": "Stalker series now show the newest season and episode bar…",
+      "tags": [],
+      "items": [
+        "Stalker series now show the newest season and episode bar (for example S2 E8) and the green NEW bar, like the other accounts. It is read gently, one poster at a time, only for posters on screen, never while you scroll or watch, and saved on the PC."
+      ]
+    },
+    {
+      "v": "1.86.2",
+      "date": "Dec 8, 2026",
+      "title": "A Stalker portal you already opened is searchable at once…",
+      "tags": [],
+      "items": [
+        "A Stalker portal you already opened is searchable at once after you switch to another account: its saved lists are reused, with no long reading."
+      ]
+    },
+    {
+      "v": "1.86.1",
+      "date": "Dec 8, 2026",
+      "title": "A Stalker portal you only signed in with is now remembere…",
+      "tags": [],
+      "items": [
+        "A Stalker portal you only signed in with is now remembered, so its copies also show in Choose a version and Search while another account (for example Tesla) is in use."
+      ]
+    },
+    {
+      "v": "1.86.0",
+      "date": "Dec 8, 2026",
+      "title": "Search now looks in every account you added, Xtream accou…",
+      "tags": [],
+      "items": [
+        "Search now looks in every account you added, Xtream accounts and Stalker portals, whichever one you are using. Portal titles open, play and show seasons from any account. The first read of a big portal takes a few minutes in the background, then it is saved and instant."
+      ]
+    },
+    {
+      "v": "1.85.5",
+      "date": "Dec 8, 2026",
+      "title": "Search and Choose a version now also look in your other s…",
+      "tags": [],
+      "items": [
+        "Search and Choose a version now also look in your other saved Xtream accounts while a Stalker portal is in use (the account lists are read quietly, one at a time, kept 20 hours, never while something plays)."
+      ]
+    },
+    {
+      "v": "1.85.4",
+      "date": "Dec 8, 2026",
+      "title": "Settings > Stalker / MAG portal: each portal now has a go…",
+      "tags": [],
+      "items": [
+        "Settings > Stalker / MAG portal: each portal now has a gold Switch button (like My Xtream accounts); the one in use shows In use."
+      ]
+    },
+    {
+      "v": "1.85.3",
+      "date": "Dec 8, 2026",
+      "title": "Movies and Series: while a Stalker portal is in use, the …",
+      "tags": [],
+      "items": [
+        "Movies and Series: while a Stalker portal is in use, the drop-down now also lists your saved accounts (like Live TV), so you can switch to them."
+      ]
+    },
+    {
+      "v": "1.85.2",
+      "date": "Dec 8, 2026",
+      "title": "The service drop-down (the account / portal you watch) no…",
+      "tags": [],
+      "items": [
+        "The service drop-down (the account / portal you watch) now sits at the right end of the top bar in Live TV, Movies and Series."
+      ]
+    },
+    {
+      "v": "1.85.1",
+      "date": "Dec 8, 2026",
+      "title": "Settings: a Stalker / MAG portal you add now shows in the…",
+      "tags": [],
+      "items": [
+        "Settings: a Stalker / MAG portal you add now shows in the Stalker / MAG portal section (name, address, MAC, Save name, Remove). M3U playlists stay in Channel lists. Each kind stays in its own place."
+      ]
+    },
+    {
+      "v": "1.85.0",
+      "date": "Dec 8, 2026",
+      "title": "Smarter titles for every provider: the app now finds the …",
+      "tags": [],
+      "items": [
+        "Smarter titles for every provider: the app now finds the real movie / series name by itself, whatever the provider wraps around it (tags like NF - / 4K-AMZ - / IN / |EN| in front, years, (country), [4K], quality and audio words, list numbers, release names like The.Movie.2020.1080p, names in two languages like العراب / The Godfather). It also learns the tags your own provider uses most. Dated sport events are not looked up as films."
+      ]
+    },
+    {
+      "v": "1.84.4",
+      "date": "Dec 8, 2026",
+      "title": "Movie and series information is only taken from the movie…",
+      "tags": [],
+      "items": [
+        "Movie and series information is only taken from the movie database when it is sure: the provider's own number is always used, and a weak guess (different name, low score) is never used - the provider's own picture and information stay instead."
+      ]
+    },
+    {
+      "v": "1.84.3",
+      "date": "Dec 8, 2026",
+      "title": "Wrong posters and backgrounds fixed: titles named with a …",
+      "tags": [],
+      "items": [
+        "Wrong posters and backgrounds fixed: titles named with a provider tag (for example \"4K-NF - The Chosen\", \"AMZ - ...\", \"D+ - ...\") were looked up with the tag and got another show (NFL programs). The tag is now ignored, and the wrong pictures remembered earlier are forgotten and checked again."
+      ]
+    },
+    {
+      "v": "1.84.2",
+      "date": "Dec 8, 2026",
+      "title": "Portals (Stalker / MAG): big channel lists are read piece…",
+      "tags": [],
+      "items": [
+        "Portals (Stalker / MAG): big channel lists are read piece by piece (no more memory crash), kept on this PC for 6 hours, and adding a portal only signs in. Other accounts stay quiet while a portal is in use.",
+        "Choose a version also finds copies named in another language (TMDB translated titles).",
+        "Settings > Add a row: new button \"Clear all added rows (N)\"; rows added from a portal or playlist belong to that service."
+      ]
+    },
+    {
       "v": "1.84.1",
       "date": "Dec 6, 2026",
       "title": "Settings > Your own keys: the \"Create a free account\" and…",
