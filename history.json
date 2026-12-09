@@ -1695,8 +1695,11 @@
     {
       "v": "1.89.2",
       "date": "Dec 8, 2026",
-      "title": "Arabic: on a movie page, an English story now starts at t…",
-      "tags": [],
+      "title": "Arabic: story alignment fixed",
+      "tags": [
+        "Arabic",
+        "Fix"
+      ],
       "items": [
         "Arabic: on a movie page, an English story now starts at the left edge and an Arabic story at the right edge, each as one full-width block."
       ]
