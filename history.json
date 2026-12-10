@@ -1693,6 +1693,196 @@
   ],
   "windows": [
     {
+      "v": "1.97.2",
+      "date": "Dec 9, 2026",
+      "title": "Trailers that YouTube refuses to play inside the app (Tur…",
+      "tags": [],
+      "items": [
+        "Trailers that YouTube refuses to play inside the app (Turkish / Arabic series) work again: the YouTube search is added for every title again (it runs at the same time as the TMDB lookup and is remembered), so the Trailer window always has another video to go on to. 1.97.1 had made it conditional, which brought back \"This video is unavailable\"."
+      ]
+    },
+    {
+      "v": "1.97.1",
+      "date": "Dec 9, 2026",
+      "title": "Opening a poster does less in the background: the YouTube…",
+      "tags": [],
+      "items": [
+        "Opening a poster does less in the background: the YouTube search for a trailer now runs only when TMDB's own trailer cannot be played (before it ran for every title), and the same video is checked with YouTube once, not three times."
+      ]
+    },
+    {
+      "v": "1.97.0",
+      "date": "Dec 9, 2026",
+      "title": "Trailers for every series and movie: the classic page als…",
+      "tags": [],
+      "items": [
+        "Trailers for every series and movie: the classic page also runs the YouTube search, every name of a title (Turkish and Arabic) is searched on its own, searches go one at a time with a retry, and \"no trailer found\" is remembered only 10 minutes. On 45 of her Turkish/Arabic series: 24 had a trailer before, 43 now."
+      ]
+    },
+    {
+      "v": "1.96.0",
+      "date": "Dec 9, 2026",
+      "title": "Category check (js/catcheck.js): a country category (Turk…",
+      "tags": [],
+      "items": [
+        "Category check (js/catcheck.js): a country category (Turkish, Arabic, Korean ... in any spelling or language a provider uses) hides only the titles that CLEARLY belong to another country (the \"(US)\" / \"(IL)\" tag at the end of a title). Titles without a clear tag are never hidden, nothing is downloaded, and it costs about 10 ms for 20,000 titles."
+      ]
+    },
+    {
+      "v": "1.95.0",
+      "date": "Dec 9, 2026",
+      "title": "A series section (for example Turkish Series) can no long…",
+      "tags": [],
+      "items": [
+        "A series section (for example Turkish Series) can no longer show titles of another service (the \"NF - ...\" titles). A list now always belongs to the service that asked for it, and a wrong saved list is thrown away and downloaded again.",
+        "The trailer search on YouTube now always runs after the TMDB one, so a series whose TMDB trailer is missing or private still finds its trailer."
+      ]
+    },
+    {
+      "v": "1.94.0",
+      "date": "Dec 9, 2026",
+      "title": "Trailers are found for more titles (exact movie-database …",
+      "tags": [],
+      "items": [
+        "Trailers are found for more titles (exact movie-database number, then a YouTube search). A category that showed 'Nothing here yet' is asked again instead of staying empty."
+      ]
+    },
+    {
+      "v": "1.93.0",
+      "date": "Dec 9, 2026",
+      "title": "Series get the same quiet background trailer as movies (P…",
+      "tags": [],
+      "items": [
+        "Series get the same quiet background trailer as movies (Premiere title page and classic page): same look, sound on, same fade. Seasons and episodes follow below the story and cast. Playing an episode stops the trailer."
+      ]
+    },
+    {
+      "v": "1.92.3",
+      "date": "Dec 9, 2026",
+      "title": "Awards line: a title you opened before shows its translat…",
+      "tags": [],
+      "items": [
+        "Awards line: a title you opened before shows its translated awards line at once."
+      ]
+    },
+    {
+      "v": "1.92.2",
+      "date": "Dec 9, 2026",
+      "title": "Title page: 'Created by' / 'Directed by' is always transl…",
+      "tags": [],
+      "items": [
+        "Title page: 'Created by' / 'Directed by' is always translated (label and name are separate parts)."
+      ]
+    },
+    {
+      "v": "1.92.1",
+      "date": "Dec 9, 2026",
+      "title": "Title page: the director / creator name is translated int…",
+      "tags": [],
+      "items": [
+        "Title page: the director / creator name is translated into the app language too."
+      ]
+    },
+    {
+      "v": "1.92.0",
+      "date": "Dec 9, 2026",
+      "title": "Cinema Premiere Home banner and title page: the story, th…",
+      "tags": [],
+      "items": [
+        "Cinema Premiere Home banner and title page: the story, the tagline (the line under the title) and the awards line are in the app language, each aligned by its own language (Arabic right-to-left, others left-to-right). Where the movie database has no translation, the free machine translation is used."
+      ]
+    },
+    {
+      "v": "1.91.4",
+      "date": "Dec 9, 2026",
+      "title": "Series without a movie-database match are translated too …",
+      "tags": [],
+      "items": [
+        "Series without a movie-database match are translated too (story, cast, in English / Spanish / German / French / Arabic)."
+      ]
+    },
+    {
+      "v": "1.91.3",
+      "date": "Dec 9, 2026",
+      "title": "Movie page: the story and cast sit under the poster from …",
+      "tags": [],
+      "items": [
+        "Movie page: the story and cast sit under the poster from the first moment, so they no longer jump from beside the title to the bottom when the trailer starts."
+      ]
+    },
+    {
+      "v": "1.91.2",
+      "date": "Dec 9, 2026",
+      "title": "Spanish, German and French: the movie/series story, the t…",
+      "tags": [],
+      "items": [
+        "Spanish, German and French: the movie/series story, the tagline and the cast / director line are shown in the app language too (Arabic or English provider text is translated; The Movie Database first, then the free machine translation)."
+      ]
+    },
+    {
+      "v": "1.91.1",
+      "date": "Dec 9, 2026",
+      "title": "Add a row to the Home page: 'Clear all added rows' now cl…",
+      "tags": [],
+      "items": [
+        "Add a row to the Home page: 'Clear all added rows' now clears the rows of EVERY service, and sits in the same line as Movies / Series / Live TV."
+      ]
+    },
+    {
+      "v": "1.91.0",
+      "date": "Dec 9, 2026",
+      "title": "Settings > Home screen > Add a row to the Home page: a dr…",
+      "tags": [],
+      "items": [
+        "Settings > Home screen > Add a row to the Home page: a drop-down lists EVERY saved service (Xtream accounts and Stalker portals). Pick one and its Movies / Series sections can become Home rows; they show on the Premiere Home whichever service is in use. Live TV rows stay with the service in use."
+      ]
+    },
+    {
+      "v": "1.90.4",
+      "date": "Dec 9, 2026",
+      "title": "Arabic app: the movie/series title and the line under it …",
+      "tags": [],
+      "items": [
+        "Arabic app: the movie/series title and the line under it (rating, year, length) are on the right, even for English titles."
+      ]
+    },
+    {
+      "v": "1.90.3",
+      "date": "Dec 9, 2026",
+      "title": "No more English-then-Arabic flash: the story waits (3 s a…",
+      "tags": [],
+      "items": [
+        "No more English-then-Arabic flash: the story waits (3 s at most) until it is in the app language."
+      ]
+    },
+    {
+      "v": "1.90.2",
+      "date": "Dec 9, 2026",
+      "title": "Cast names are no longer bold, and English names read lef…",
+      "tags": [],
+      "items": [
+        "Cast names are no longer bold, and English names read left to right (dots at the end, not the start)."
+      ]
+    },
+    {
+      "v": "1.90.1",
+      "date": "Dec 9, 2026",
+      "title": "Cast: and Director: labels are translated and sit on the …",
+      "tags": [],
+      "items": [
+        "Cast: and Director: labels are translated and sit on the right in the Arabic app. When The Movie Database has no translation, the story is machine-translated (free web service, kept on this PC)."
+      ]
+    },
+    {
+      "v": "1.90.0",
+      "date": "Dec 9, 2026",
+      "title": "Movie and series descriptions (and the taglines) now foll…",
+      "tags": [],
+      "items": [
+        "Movie and series descriptions (and the taglines) now follow the app language: English movies are shown in Arabic when the app is Arabic, Arabic provider text is shown in English when the app is English. Text already in the app language stays. Arabic text is aligned right, English left. If The Movie Database has no translation, the original stays."
+      ]
+    },
+    {
       "v": "1.89.2",
       "date": "Dec 8, 2026",
       "title": "Arabic: story alignment fixed",
