@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "359",
+      "date": "Dec 10, 2026",
+      "title": "Full app-language translation and smoother trailers",
+      "tags": [],
+      "items": [
+        "Whole app follows the app language (Arabic, German), series episode bars translated, full-screen background trailers, instant account switching, Search genre pages stay until Back."
+      ]
+    },
+    {
       "v": "339",
       "date": "Dec 8, 2026",
       "title": "Android v339",
@@ -1692,6 +1701,69 @@
     }
   ],
   "windows": [
+    {
+      "v": "1.97.9",
+      "date": "Dec 10, 2026",
+      "title": "Trailers: Arabic titles that mix Arabic and English (like…",
+      "tags": [],
+      "items": [
+        "Trailers: Arabic titles that mix Arabic and English (like \"مشاكل داخلية 32B - 2026\") now find their trailer. Settings: the background-trailer switch now says it works for movie or series pages."
+      ]
+    },
+    {
+      "v": "1.97.8",
+      "date": "Dec 10, 2026",
+      "title": "Movie / series page (classic): in English, Spanish, Germa…",
+      "tags": [],
+      "items": [
+        "Movie / series page (classic): in English, Spanish, German and French an Arabic title and Arabic genres are translated too (tags like \"[FHD] 2026 -\" stay)."
+      ]
+    },
+    {
+      "v": "1.97.7",
+      "date": "Dec 10, 2026",
+      "title": "Trailers: the Trailer button on the Premiere page now sea…",
+      "tags": [],
+      "items": [
+        "Trailers: the Trailer button on the Premiere page now searches with the title the provider shows (before: only TMDB's English name, e.g. \"Master Omur\" for \"Ömür Usta\", so the Turkish videos were never found). When YouTube refuses to play a video inside the app, the window skips every other video of the same channel and goes on at once (checks every second), finally opening the YouTube page. More name spellings match (Arabic feminine endings, \"و\" joined to the next word, last season number, names after a \"/\" or \"|\"). New self-test script tools/trailer-sample.js tests random titles of the real library."
+      ]
+    },
+    {
+      "v": "1.97.6",
+      "date": "Dec 10, 2026",
+      "title": "Trailer window: when YouTube says \"This video is unavaila…",
+      "tags": [],
+      "items": [
+        "Trailer window: when YouTube says \"This video is unavailable\" the window now goes on to the next video (and finally opens the normal YouTube page, which plays); before, YouTube had changed its error page and the window stayed stuck. Arabic names with a feminine/plural spelling (\"المعلم\" / \"المعلمة\") now match, and Turkish series are also searched with \"fragman\". Seen on Ömür Usta."
+      ]
+    },
+    {
+      "v": "1.97.5",
+      "date": "Dec 10, 2026",
+      "title": "Trailer fix: the Arabic and Turkish series trailers work …",
+      "tags": [],
+      "items": [
+        "Trailer fix: the Arabic and Turkish series trailers work again (1.97.4 was too strict: it wanted the name first, and treated Turkish letters differently). The actor check now only compares names written in Latin letters. A new self-check script (tools/trailer-check.js) re-tests Turkish, Arabic and same-name movies before every trailer change."
+      ]
+    },
+    {
+      "v": "1.97.4",
+      "date": "Dec 10, 2026",
+      "title": "Trailers now also check the ACTORS: a trailer found by na…",
+      "tags": [],
+      "items": [
+        "Trailers now also check the ACTORS: a trailer found by name must share an actor with your title (TMDB cast), and a YouTube video whose description lists a different cast is skipped; a matching cast moves it to the front. Same-name movies and series no longer swap trailers."
+      ]
+    },
+    {
+      "v": "1.97.3",
+      "date": "Dec 10, 2026",
+      "title": "A movie can no longer play the trailer of a different mov…",
+      "tags": [],
+      "items": [
+        "A movie can no longer play the trailer of a different movie that only shares part of its name (\"Runner\" 2026 played \"The Runner\"). A YouTube video must start with the exact title (and not name another year), and TMDB's name match is stricter."
+      ]
+    },
     {
       "v": "1.97.2",
       "date": "Dec 9, 2026",
