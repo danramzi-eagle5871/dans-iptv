@@ -1,9 +1,9 @@
 {
-  "updated": "Dec 10, 2026",
+  "updated": "Dec 11, 2026",
   "android": {
-    "version": 363,
-    "updated": "Dec 10, 2026",
-    "notes": "Phone: the trailer area at the top is now only for the trailer; the movie name scrolls with the info below, and the stop button is easier to see. Arabic: & is always shown as و.",
+    "version": 364,
+    "updated": "Dec 11, 2026",
+    "notes": "Phone: no dark shadows over the movie poster, trailer square or text; stop and sound buttons clearly on top. Adding your first My List title no longer makes Home jump.",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
