@@ -1,9 +1,9 @@
 {
   "updated": "Dec 10, 2026",
   "android": {
-    "version": 362,
+    "version": 363,
     "updated": "Dec 10, 2026",
-    "notes": "Phone: the movie trailer now plays in a fixed area at the top with a stop button and a Settings switch. Arabic actor names are always shown in Arabic. Faster Up/Down glide in Series and Movies.",
+    "notes": "Phone: the trailer area at the top is now only for the trailer; the movie name scrolls with the info below, and the stop button is easier to see. Arabic: & is always shown as و.",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {

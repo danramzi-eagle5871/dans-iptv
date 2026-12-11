@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "363",
+      "date": "Dec 10, 2026",
+      "title": "Phone: the trailer area at the top is now only for the tr…",
+      "tags": [],
+      "items": [
+        "Phone: the trailer area at the top is now only for the trailer; the movie name scrolls with the info below, and the stop button is easier to see. Arabic: & is always shown as و."
+      ]
+    },
+    {
       "v": "362",
       "date": "Dec 10, 2026",
       "title": "Phone: the movie trailer now plays in a fixed area at the…",
