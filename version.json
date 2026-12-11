@@ -1,9 +1,9 @@
 {
   "updated": "Dec 10, 2026",
   "android": {
-    "version": 360,
+    "version": 362,
     "updated": "Dec 10, 2026",
-    "notes": "Background trailers always start switched on, and the Trailer on/off button can no longer be flipped by accident. Whole app follows the app language, series episode bars translated, Search genre pages stay until Back.",
+    "notes": "Phone: the movie trailer now plays in a fixed area at the top with a stop button and a Settings switch. Arabic actor names are always shown in Arabic. Faster Up/Down glide in Series and Movies.",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
