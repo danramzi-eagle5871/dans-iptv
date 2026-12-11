@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "360",
+      "date": "Dec 10, 2026",
+      "title": "Trailers fix and full app-language translation",
+      "tags": [],
+      "items": [
+        "Background trailers always start switched on, and the Trailer on/off button can no longer be flipped by accident. Whole app follows the app language, series episode bars translated, Search genre pages stay until Back."
+      ]
+    },
+    {
       "v": "359",
       "date": "Dec 10, 2026",
       "title": "Full app-language translation and smoother trailers",

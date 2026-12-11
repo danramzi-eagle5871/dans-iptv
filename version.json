@@ -1,9 +1,9 @@
 {
   "updated": "Dec 10, 2026",
   "android": {
-    "version": 359,
+    "version": 360,
     "updated": "Dec 10, 2026",
-    "notes": "Whole app follows the app language (Arabic, German), series episode bars translated, full-screen background trailers, instant account switching, Search genre pages stay until Back.",
+    "notes": "Background trailers always start switched on, and the Trailer on/off button can no longer be flipped by accident. Whole app follows the app language, series episode bars translated, Search genre pages stay until Back.",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
