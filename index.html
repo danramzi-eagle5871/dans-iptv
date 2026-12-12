@@ -581,7 +581,7 @@ function tr(k,o){var s=(T[lang]&&T[lang][k])||T.en[k]||k;if(o)for(var x in o)s=s
 function ver(v){return lang==="ar"?"إصدار "+ad(v):"v"+v}
 function fd(t){if(!t||t==="Earlier"||lang==="en")return t;var d=new Date(t);if(isNaN(d))return t;try{return d.toLocaleDateString(LOC[lang],{year:"numeric",month:"long",day:"numeric"})}catch(e){return t}}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-function nf(n){return Number(n).toLocaleString(LOC[lang]).replace(/\u066C/g,"\u060C")}
+function nf(n){return Number(n).toLocaleString(lang=="ar"?"en-US":LOC[lang])}
 
 function applyLang(l){
   lang=T[l]?l:"en";
