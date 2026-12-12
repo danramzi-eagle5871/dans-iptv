@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "379",
+      "date": "Dec 11, 2026",
+      "title": "Series bars in Arabic use Arabic letters; full-width post…",
+      "tags": [],
+      "items": [
+        "Series bars in Arabic use Arabic letters; full-width poster grid; Arabic titles left-aligned; version counts per service"
+      ]
+    },
+    {
       "v": "371",
       "date": "Dec 11, 2026",
       "title": "Choose a version and Search use every saved account; new …",

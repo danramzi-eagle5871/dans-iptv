@@ -1,9 +1,9 @@
 {
   "updated": "Dec 11, 2026",
   "android": {
-    "version": 371,
+    "version": 379,
     "updated": "Dec 11, 2026",
-    "notes": "Choose a version and Search use every saved account; new trailer buttons; phone Cast; faster genre pages",
+    "notes": "Series bars in Arabic use Arabic letters; full-width poster grid; Arabic titles left-aligned; version counts per service",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
