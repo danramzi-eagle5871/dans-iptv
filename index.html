@@ -647,12 +647,16 @@ function renderCounts(){
   var y=document.querySelector("#dl-and b");y.textContent=nf(counts.a);document.getElementById("dl-and").hidden=false;
 }
 try{var c=JSON.parse(localStorage.getItem("dlCount")||"null");if(c)counts={w:c.w,a:c.a}}catch(e){}
-fetch("https://api.github.com/repos/danramzi-eagle5871/dans-iptv/releases?per_page=100",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(rel){
-  var w=0,a=0;
-  (rel||[]).forEach(function(x){(x.assets||[]).forEach(function(f){if(/\.exe$/i.test(f.name))w+=f.download_count;else if(/\.apk$/i.test(f.name))a+=f.download_count})});
-  try{localStorage.setItem("dlCount",JSON.stringify({at:Date.now(),w:w,a:a}))}catch(e){}
-  counts={w:w,a:a};renderCounts();
-}).catch(function(){});
+/* MUST STAY (owner, Dec 11 2026): the total counts EVERY release from the very first to the newest - it reads all pages, never only the latest 100 */
+function loadDl(pg,w,a){
+  fetch("https://api.github.com/repos/danramzi-eagle5871/dans-iptv/releases?per_page=100&page="+pg,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(rel){
+    (rel||[]).forEach(function(x){(x.assets||[]).forEach(function(f){if(/\.exe$/i.test(f.name))w+=f.download_count;else if(/\.apk$/i.test(f.name))a+=f.download_count})});
+    if(rel&&rel.length>=100&&pg<30){loadDl(pg+1,w,a);return}
+    try{localStorage.setItem("dlCount",JSON.stringify({at:Date.now(),w:w,a:a}))}catch(e){}
+    counts={w:w,a:a};renderCounts();
+  }).catch(function(){});
+}
+loadDl(1,0,0);
 
 /* language, theme, menu, copy */
 document.getElementById("cform").onsubmit=function(e){e.preventDefault();
