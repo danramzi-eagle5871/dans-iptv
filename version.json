@@ -1,9 +1,9 @@
 {
-  "updated": "Dec 12, 2026",
+  "updated": "Dec 13, 2026",
   "android": {
-    "version": 398,
-    "updated": "Dec 12, 2026",
-    "notes": "Search cards now look like Movies, always three rows, totals next to every category.",
+    "version": 417,
+    "updated": "Dec 13, 2026",
+    "notes": "One service at a time, faster switching",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {

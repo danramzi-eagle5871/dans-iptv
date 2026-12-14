@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "417",
+      "date": "Dec 13, 2026",
+      "title": "One service at a time, faster switching",
+      "tags": [],
+      "items": [
+        "One service at a time, faster switching"
+      ]
+    },
+    {
       "v": "398",
       "date": "Dec 12, 2026",
       "title": "Search cards now look like Movies, always three rows, tot…",
@@ -1773,6 +1782,57 @@
     }
   ],
   "windows": [
+    {
+      "v": "1.99.3",
+      "date": "Dec 13, 2026",
+      "title": "The clean title now works on EVERY way into a film or ser…",
+      "tags": [],
+      "items": [
+        "The clean title now works on EVERY way into a film or series page. Before, opening a title from Search, My List or a classic Movies/Series list could still show \"Whalefall - 2026 [FHD]\". Now the page always shows just the name and the year.",
+        "Series show their year again next to the name, like films."
+      ]
+    },
+    {
+      "v": "1.99.2",
+      "date": "Dec 13, 2026",
+      "title": "The movie and series page now shows the clean name only: …",
+      "tags": [],
+      "items": [
+        "The movie and series page now shows the clean name only: \"Street Fighter - 2026\". Tags like [HD], [FHD], [4K] or a provider word are never shown next to the title any more, whatever account you add. \"Choose a version\" still lists every copy exactly as your service names them.",
+        "The \"Screen Size\" tip on the player now follows the app language too (it stayed English before)."
+      ]
+    },
+    {
+      "v": "1.99.1",
+      "date": "Dec 13, 2026",
+      "title": "While the Subtitles & audio menu is open, the mouse wheel…",
+      "tags": [],
+      "items": [
+        "While the Subtitles & audio menu is open, the mouse wheel now moves that menu up and down. It no longer changes the volume or the brightness by mistake. With the menu closed the wheel works as before (volume on the right, brightness on the left).",
+        "The little tips that pop up on the player buttons now follow the app language, like the rest of the app."
+      ]
+    },
+    {
+      "v": "1.99.0",
+      "date": "Dec 13, 2026",
+      "title": "One title = one poster",
+      "tags": [],
+      "items": [
+        "One title = one poster. When your service offers the same film or series in HD, FHD, SD and 4K, the list now shows ONE card with the name and the year (\"Street Fighter - 2026\"), not four. Open it and pick the copy you want in \"Choose a version\" as before - no copy is lost, and it works with every account you added.",
+        "Card names no longer show provider tags like [HD] or [MULTI]: just the name and the year."
+      ]
+    },
+    {
+      "v": "1.98.0",
+      "date": "Dec 13, 2026",
+      "title": "Online subtitles for movies and series: in the player's s…",
+      "tags": [],
+      "items": [
+        "Online subtitles for movies and series: in the player's subtitle menu press \"Search online subtitles\" to look for subtitles on OpenSubtitles in your app language and in English, pick one from the list and it shows over the video. \"Load a subtitle file from this PC\" opens an .srt or .vtt file you already have.",
+        "New \"Subtitle style\" page in the same menu: size, colour and background (Outline, None, Shadow, Dark box). It changes while the film plays and is remembered.",
+        "Settings > Content & search: a new \"Online subtitles\" card where you can add your own free OpenSubtitles key. The app ships with a shared key that only allows a few downloads a day for everybody together."
+      ]
+    },
     {
       "v": "1.97.9",
       "date": "Dec 10, 2026",
