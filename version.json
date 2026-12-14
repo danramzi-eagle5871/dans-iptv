@@ -1,9 +1,9 @@
 {
   "updated": "Dec 13, 2026",
   "android": {
-    "version": 417,
+    "version": 418,
     "updated": "Dec 13, 2026",
-    "notes": "One service at a time, faster switching",
+    "notes": "Service drop-down, service tag",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
