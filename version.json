@@ -1,9 +1,9 @@
 {
   "updated": "Dec 14, 2026",
   "android": {
-    "version": 421,
+    "version": 428,
     "updated": "Dec 14, 2026",
-    "notes": "Library sort and search, small Back button",
+    "notes": "Frozen category rows, first Back, more translations",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
