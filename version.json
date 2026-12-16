@@ -1,9 +1,9 @@
 {
   "updated": "Dec 15, 2026",
   "android": {
-    "version": 439,
+    "version": 441,
     "updated": "Dec 15, 2026",
-    "notes": "New CPREMIERE logo, one account at a time with a switch button, saved pages open at once, top bar fits any TV",
+    "notes": "Actors page Back goes to top first, Settings header stays on top on phones, long channel names trimmed, translation fixes",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {

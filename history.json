@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "441",
+      "date": "Dec 15, 2026",
+      "title": "Actors page Back goes to top first, Settings header stays…",
+      "tags": [],
+      "items": [
+        "Actors page Back goes to top first, Settings header stays on top on phones, long channel names trimmed, translation fixes"
+      ]
+    },
+    {
       "v": "439",
       "date": "Dec 15, 2026",
       "title": "New CPREMIERE logo, one account at a time with a switch b…",
