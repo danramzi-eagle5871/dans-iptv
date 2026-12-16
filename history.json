@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "435",
+      "date": "Dec 15, 2026",
+      "title": "Switch button beside the name, saved pages open at once, …",
+      "tags": [],
+      "items": [
+        "Switch button beside the name, saved pages open at once, translations"
+      ]
+    },
+    {
       "v": "431",
       "date": "Dec 15, 2026",
       "title": "New account switch button, back arrows, search fixes",
