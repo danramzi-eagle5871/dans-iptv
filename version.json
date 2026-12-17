@@ -1,9 +1,9 @@
 {
   "updated": "Dec 17, 2026",
   "android": {
-    "version": 464,
+    "version": 465,
     "updated": "Dec 17, 2026",
-    "notes": "Share the app, My recordings on the phone, Live player icon buttons and a centred channels panel, Library no longer blinks Loading, Reload channels on the phone, matching category text on TV, Back goes to the first Live category",
+    "notes": "Library: All movies and All series open much faster and the screen no longer freezes (the big list is prepared once in the background); search and Recently Added no longer block the screen",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
