@@ -1,9 +1,9 @@
 {
   "updated": "Dec 17, 2026",
   "android": {
-    "version": 461,
+    "version": 464,
     "updated": "Dec 17, 2026",
-    "notes": "Phone fixes: Search title clear of the Back arrow, Live TV search icon beside the title, small round icon buttons in the Live player, removing a title from My List no longer opens it",
+    "notes": "Share the app, My recordings on the phone, Live player icon buttons and a centred channels panel, Library no longer blinks Loading, Reload channels on the phone, matching category text on TV, Back goes to the first Live category",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {

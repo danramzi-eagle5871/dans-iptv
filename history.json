@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "464",
+      "date": "Dec 17, 2026",
+      "title": "Share the app, My recordings on the phone, Live player ic…",
+      "tags": [],
+      "items": [
+        "Share the app, My recordings on the phone, Live player icon buttons and a centred channels panel, Library no longer blinks Loading, Reload channels on the phone, matching category text on TV, Back goes to the first Live category"
+      ]
+    },
+    {
       "v": "461",
       "date": "Dec 17, 2026",
       "title": "Phone fixes: Search title clear of the Back arrow, Live T…",
