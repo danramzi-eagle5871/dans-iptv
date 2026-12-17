@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "460",
+      "date": "Dec 16, 2026",
+      "title": "Saved lists open instantly for Xtream accounts, genre, co…",
+      "tags": [],
+      "items": [
+        "Saved lists open instantly for Xtream accounts, genre, collection and actor pages open at once (also from Search), recording and Live TV improvements, phone Library fixes, clearer wording"
+      ]
+    },
+    {
       "v": "449",
       "date": "Dec 16, 2026",
       "title": "Recording button and look-back recordings in Live TV, lan…",
