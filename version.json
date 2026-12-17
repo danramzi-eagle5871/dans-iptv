@@ -1,9 +1,9 @@
 {
-  "updated": "Dec 16, 2026",
+  "updated": "Dec 17, 2026",
   "android": {
-    "version": 460,
-    "updated": "Dec 16, 2026",
-    "notes": "Saved lists open instantly for Xtream accounts, genre, collection and actor pages open at once (also from Search), recording and Live TV improvements, phone Library fixes, clearer wording",
+    "version": 461,
+    "updated": "Dec 17, 2026",
+    "notes": "Phone fixes: Search title clear of the Back arrow, Live TV search icon beside the title, small round icon buttons in the Live player, removing a title from My List no longer opens it",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {

@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "461",
+      "date": "Dec 17, 2026",
+      "title": "Phone fixes: Search title clear of the Back arrow, Live T…",
+      "tags": [],
+      "items": [
+        "Phone fixes: Search title clear of the Back arrow, Live TV search icon beside the title, small round icon buttons in the Live player, removing a title from My List no longer opens it"
+      ]
+    },
+    {
       "v": "460",
       "date": "Dec 16, 2026",
       "title": "Saved lists open instantly for Xtream accounts, genre, co…",
