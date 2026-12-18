@@ -1,6 +1,15 @@
 {
   "android": [
     {
+      "v": "466",
+      "date": "Dec 17, 2026",
+      "title": "Phone fixes: standard cast icon, Actors and Directors on …",
+      "tags": [],
+      "items": [
+        "Phone fixes: standard cast icon, Actors and Directors on one line, Sort/Year/Language in the Library, delete recordings; TV account drop-down always switches."
+      ]
+    },
+    {
       "v": "465",
       "date": "Dec 17, 2026",
       "title": "Library: All movies and All series open much faster and t…",
