@@ -10,6 +10,283 @@
       ]
     },
     {
+      "v": "495",
+      "date": "Dec 18, 2026",
+      "title": "Phone: choosing the same section again from the Sections …",
+      "tags": [],
+      "items": [
+        "Phone: choosing the same section again from the Sections list re-arms 'Back reopens Sections'."
+      ]
+    },
+    {
+      "v": "494",
+      "date": "Dec 18, 2026",
+      "title": "Back from a section returns to the sections list: on the …",
+      "tags": [],
+      "items": [
+        "Back from a section returns to the sections list: on the phone it reopens Sections with the section highlighted; on TV an empty Favorites goes back to the list instead of Home."
+      ]
+    },
+    {
+      "v": "493",
+      "date": "Dec 18, 2026",
+      "title": "Live TV shows the right channels after switching account …",
+      "tags": [],
+      "items": [
+        "Live TV shows the right channels after switching account (a late download from the old account can no longer replace the new list)."
+      ]
+    },
+    {
+      "v": "492",
+      "date": "Dec 18, 2026",
+      "title": "Phone Library: steady section totals (no partial numbers,…",
+      "tags": [],
+      "items": [
+        "Phone Library: steady section totals (no partial numbers, no false zeros) and no more 'coroutine scope' error text when leaving a screen."
+      ]
+    },
+    {
+      "v": "491",
+      "date": "Dec 18, 2026",
+      "title": "Much faster start and account switch on very large servic…",
+      "tags": [],
+      "items": [
+        "Much faster start and account switch on very large services: the title index is saved on the device and read back in seconds; the first build runs at low priority."
+      ]
+    },
+    {
+      "v": "490",
+      "date": "Dec 18, 2026",
+      "title": "Language filter code fully removed (phone and TV); Year a…",
+      "tags": [],
+      "items": [
+        "Language filter code fully removed (phone and TV); Year and Sort stay."
+      ]
+    },
+    {
+      "v": "489",
+      "date": "Dec 18, 2026",
+      "title": "Language filter removed (phone Library and TV Movies/Seri…",
+      "tags": [],
+      "items": [
+        "Language filter removed (phone Library and TV Movies/Series); Search genre tiles keep their pictures after switching service."
+      ]
+    },
+    {
+      "v": "488",
+      "date": "Dec 18, 2026",
+      "title": "Live TV total matches the Home card; clear Loading messag…",
+      "tags": [],
+      "items": [
+        "Live TV total matches the Home card; clear Loading message on pages still being made; no short flash of Loading / Preparing on the phone; My recordings has Delete all."
+      ]
+    },
+    {
+      "v": "487",
+      "date": "Dec 18, 2026",
+      "title": "Genre cards on Home and in Search now share one saved lis…",
+      "tags": [],
+      "items": [
+        "Genre cards on Home and in Search now share one saved list: whichever you open first, the other shows the same list at once; switching service in Search changes the cards too."
+      ]
+    },
+    {
+      "v": "486",
+      "date": "Dec 18, 2026",
+      "title": "A genre page opened from Search now follows the service y…",
+      "tags": [],
+      "items": [
+        "A genre page opened from Search now follows the service you switch to (new list and totals), and a finished genre / collection page stays ready when you go Home and come back."
+      ]
+    },
+    {
+      "v": "485",
+      "date": "Dec 18, 2026",
+      "title": "The frozen rows (Favorites, Recently watched, Recently Ad…",
+      "tags": [],
+      "items": [
+        "The frozen rows (Favorites, Recently watched, Recently Added) now sit on their own softer shade on the TV: Movies and Series a lighter panel, Live TV a lighter band with a thin accent line above the scrolling groups."
+      ]
+    },
+    {
+      "v": "484",
+      "date": "Dec 18, 2026",
+      "title": "TV Sort menu now matches the phone (Newest first, Top rat…",
+      "tags": [],
+      "items": [
+        "TV Sort menu now matches the phone (Newest first, Top rated); Favorites / Recently watched / Recently Added stay on top while filtering."
+      ]
+    },
+    {
+      "v": "483",
+      "date": "Dec 18, 2026",
+      "title": "The Language filter understands section names written in …",
+      "tags": [],
+      "items": [
+        "The Language filter understands section names written in any language and writing (Ukrainian, Russian, Chinese, Hebrew, Thai ...); the provider's label decides first, the movie database when the provider says nothing."
+      ]
+    },
+    {
+      "v": "482",
+      "date": "Dec 18, 2026",
+      "title": "Telegram support button and QR code now open the new Tele…",
+      "tags": [],
+      "items": [
+        "Telegram support button and QR code now open the new Telegram channel. Titles like \"GOAT - 2026\" keep their name."
+      ]
+    },
+    {
+      "v": "481",
+      "date": "Dec 18, 2026",
+      "title": "Language filter: instant on any list (ready-made index, o…",
+      "tags": [],
+      "items": [
+        "Language filter: instant on any list (ready-made index, off the screen thread), exact title match by the provider's TMDB number, language names in Arabic/German for every language."
+      ]
+    },
+    {
+      "v": "480",
+      "date": "Dec 18, 2026",
+      "title": "Language filter: movie database + provider labels (any la…",
+      "tags": [],
+      "items": [
+        "Language filter: movie database + provider labels (any language), titles can be under several languages, drop-down sorted A to Z and shown instantly."
+      ]
+    },
+    {
+      "v": "479",
+      "date": "Dec 18, 2026",
+      "title": "Language names always follow the app language; lighter ba…",
+      "tags": [],
+      "items": [
+        "Language names always follow the app language; lighter background language lookups; titles with accents now match (fewer Unknown)."
+      ]
+    },
+    {
+      "v": "478",
+      "date": "Dec 18, 2026",
+      "title": "Library Language filter now uses only the movie database …",
+      "tags": [],
+      "items": [
+        "Library Language filter now uses only the movie database (original language), saved on the device; titles with no match show as Unknown; the drop-down opens instantly; language names follow the app language."
+      ]
+    },
+    {
+      "v": "477",
+      "date": "Dec 18, 2026",
+      "title": "Library Language filter: the provider's section decides f…",
+      "tags": [],
+      "items": [
+        "Library Language filter: the provider's section decides first, then a title tag, then the original language from the movie database (saved on the device, found quietly in the background). More languages (Urdu, Tamil, Thai, Swedish and others). Drop-down lists only languages the section has."
+      ]
+    },
+    {
+      "v": "476",
+      "date": "Dec 18, 2026",
+      "title": "Library: Language, Year and Sort work inside any section …",
+      "tags": [],
+      "items": [
+        "Library: Language, Year and Sort work inside any section and list only what the content has; Z to A fixed; Recently Added opens instantly. TV: Sort now sorts the sections under the frozen rows; Movies/Series use the Live TV frame (no jump)."
+      ]
+    },
+    {
+      "v": "475",
+      "date": "Dec 18, 2026",
+      "title": "TV lists",
+      "tags": [],
+      "items": [
+        "TV lists",
+        "Movies and Series lists use the same smaller writing and spacing as Live TV, with smaller Year / Language capsules and a new Sort capsule.",
+        "Live TV shows the number of channels next to the title, and Favorites + Recently watched stay on top while the groups scroll.",
+        "Phone: \"Actors and Directors\" shrinks to fit on one line."
+      ]
+    },
+    {
+      "v": "474",
+      "date": "Dec 18, 2026",
+      "title": "My List per account",
+      "tags": [],
+      "items": [
+        "My List per account",
+        "Each account now has its own My List, movie and series stars and Live favorites. Switching account switches the list. Existing saved titles move to the account they came from."
+      ]
+    },
+    {
+      "v": "473",
+      "date": "Dec 18, 2026",
+      "title": "Stalker Live TV channels",
+      "tags": [],
+      "items": [
+        "Stalker Live TV channels",
+        "The saved channel list is used at once, even when it is a few days old. It is renewed quietly in the background."
+      ]
+    },
+    {
+      "v": "472",
+      "date": "Dec 18, 2026",
+      "title": "Stalker title pages after a restart",
+      "tags": [],
+      "items": [
+        "Stalker title pages after a restart",
+        "A movie or series opened from My List, Continue watching or Home right after the app was closed still shows its plot, cast and episodes."
+      ]
+    },
+    {
+      "v": "471",
+      "date": "Dec 18, 2026",
+      "title": "Home page never stays on Preparing",
+      "tags": [],
+      "items": [
+        "Home page never stays on Preparing",
+        "If the Home page could not be prepared, the app tries again after a short time (it used to wait 6 hours).",
+        "After 30 seconds the message explains that a big service needs a minute the first time."
+      ]
+    },
+    {
+      "v": "470",
+      "date": "Dec 18, 2026",
+      "title": "Stalker accounts start without the big download",
+      "tags": [],
+      "items": [
+        "Stalker accounts start without the big download",
+        "The whole list of a Stalker / MAG account is now kept on the device. The app no longer downloads it again every time it starts.",
+        "Old sections are renewed quietly in the background."
+      ]
+    },
+    {
+      "v": "469",
+      "date": "Dec 18, 2026",
+      "title": "Stalker accounts open sections instantly",
+      "tags": [],
+      "items": [
+        "Stalker accounts open sections instantly",
+        "Every section you open on a Stalker / MAG account is saved on the device, so it opens at once next time, also after closing the app.",
+        "Plot, cast and episode information are saved with it.",
+        "Phone: the Sort, Year and Language buttons fit on one line."
+      ]
+    },
+    {
+      "v": "468",
+      "date": "Dec 18, 2026",
+      "title": "Update pop-up and Arabic",
+      "tags": [],
+      "items": [
+        "Update pop-up and Arabic",
+        "The new-version pop-up shows \"(you have version ...)\" on its own second line.",
+        "Arabic: the Facebook label in Settings is written in Arabic like Telegram and the website."
+      ]
+    },
+    {
+      "v": "467",
+      "date": "Dec 18, 2026",
+      "title": "Library sort name",
+      "tags": [],
+      "items": [
+        "Library sort name",
+        "Phone: the rating sort is called Top rated again (it uses the rating the service sends)."
+      ]
+    },
+    {
       "v": "466",
       "date": "Dec 17, 2026",
       "title": "Phone fixes: standard cast icon, Actors and Directors on …",
