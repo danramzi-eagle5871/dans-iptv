@@ -1,9 +1,9 @@
 {
-  "updated": "Dec 19, 2026",
+  "updated": "Dec 25, 2026",
   "android": {
-    "version": 496,
-    "updated": "Dec 19, 2026",
-    "notes": "Faster start and switching on big services, steady Library totals, Back returns to the sections list.",
+    "version": 585,
+    "updated": "Dec 25, 2026",
+    "notes": "Faster and lighter on every TV and phone, new Settings, Categories and Home rows pages.",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {

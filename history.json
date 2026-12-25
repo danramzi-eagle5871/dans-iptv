@@ -1,6 +1,809 @@
 {
   "android": [
     {
+      "v": "585",
+      "date": "Dec 25, 2026",
+      "title": "Smoother and lighter: the Home page is renewed quietly, one step at…",
+      "tags": [],
+      "items": [
+        "Smoother and lighter: the Home page is renewed quietly, one step at a time, and waits while you use the remote or watch something. Going in and out of genres stays fast after the app was open for a long time (it could become slow and close on small TV sticks). Actors, film series and collections are now remembered on the device instead of being looked up again each time."
+      ]
+    },
+    {
+      "v": "584",
+      "date": "Dec 24, 2026",
+      "title": "Switch account now also lists your M3U playlists: choose one and…",
+      "tags": [],
+      "items": [
+        "Switch account now also lists your M3U playlists: choose one and Live TV opens with its channels; choose your account to go back. When a provider does not answer, your saved movies, series and channels stay on the screen, and error messages are in plain words. Nothing plays or reconnects while the app is in the background. Recording stops in time when the storage is almost full and says so. Catch Up: Back returns to the programme you watched. Films and episodes with unusual surround sound now play on TVs that refused them. Channels with MP2 sound (many European ones) now have sound on every device. Subtitles no longer start by themselves in a language you did not choose. After a video, the highlight returns to exactly where you were. Many small fixes to titles, posters, highlights and Back on Home, collections and movie pages."
+      ]
+    },
+    {
+      "v": "583",
+      "date": "Dec 24, 2026",
+      "title": "Settings, Home rows: every account now has its own Home page",
+      "tags": [],
+      "items": [
+        "Settings, Home rows: every account now has its own Home page. The rows you add, hide or move belong to the account you choose at the top, and an added row shows only while its account is in use."
+      ]
+    },
+    {
+      "v": "582",
+      "date": "Dec 24, 2026",
+      "title": "Phone: the Categories card is now at the top of Settings, Content &…",
+      "tags": [],
+      "items": [
+        "Phone: the Categories card is now at the top of Settings, Content & search."
+      ]
+    },
+    {
+      "v": "581",
+      "date": "Dec 24, 2026",
+      "title": "The number of titles beside a category now always matches the…",
+      "tags": [],
+      "items": [
+        "The number of titles beside a category now always matches the posters shown, also after the list was updated in the background. Phone: hiding all categories or going back to the first order asks for a second tap."
+      ]
+    },
+    {
+      "v": "580",
+      "date": "Dec 24, 2026",
+      "title": "Settings: new Categories page (move, rename, hide or choose several…",
+      "tags": [],
+      "items": [
+        "Settings: new Categories page (move, rename, hide or choose several, for every account) and new Home rows page (hide, move and add rows, with a small preview of your Home page)."
+      ]
+    },
+    {
+      "v": "579",
+      "date": "Dec 24, 2026",
+      "title": "Live TV on the TV: in the Categories menu, Back now goes up to…",
+      "tags": [],
+      "items": [
+        "Live TV on the TV: in the Categories menu, Back now goes up to Favorites first; the next Back closes the menu."
+      ]
+    },
+    {
+      "v": "578",
+      "date": "Dec 24, 2026",
+      "title": "Search on the TV: going Back from a genre returns to the same card…",
+      "tags": [],
+      "items": [
+        "Search on the TV: going Back from a genre returns to the same card without the screen jumping."
+      ]
+    },
+    {
+      "v": "577",
+      "date": "Dec 24, 2026",
+      "title": "Live TV on the TV: a new Categories button on the full-screen bar…",
+      "tags": [],
+      "items": [
+        "Live TV on the TV: a new Categories button on the full-screen bar opens a see-through menu while the channel keeps playing; it starts in the category of that channel, Back shows all categories. Movies and Series: the arrow key stays on the last poster of a category instead of jumping up."
+      ]
+    },
+    {
+      "v": "576",
+      "date": "Dec 24, 2026",
+      "title": "Search looks only in the TV service in use, shows exact names first…",
+      "tags": [],
+      "items": [
+        "Search looks only in the TV service in use, shows exact names first and no longer waits after switching to another service. Movies with the same name but different years each show their own poster. TV Settings: a row with an arrow also opens with the Right key (Left in Arabic). Phone: cleaner movie and series names under the posters."
+      ]
+    },
+    {
+      "v": "575",
+      "date": "Dec 24, 2026",
+      "title": "Xtream accounts and Stalker / MAG portals are treated the same…",
+      "tags": [],
+      "items": [
+        "Xtream accounts and Stalker / MAG portals are treated the same everywhere: the exact movie information a portal sends is now used, and what is remembered about a title stays with its own service."
+      ]
+    },
+    {
+      "v": "574",
+      "date": "Dec 24, 2026",
+      "title": "Movie and series pages open the moment you press the poster, on the…",
+      "tags": [],
+      "items": [
+        "Movie and series pages open the moment you press the poster, on the TV and the phone; the details fill in right after. The Home page keeps its last good content when the movie information website does not answer, and shows the newest titles when there is nothing saved yet."
+      ]
+    },
+    {
+      "v": "573",
+      "date": "Dec 24, 2026",
+      "title": "Posters appear right away: a title without one shows its designed…",
+      "tags": [],
+      "items": [
+        "Posters appear right away: a title without one shows its designed poster at once while an online poster is looked up, small lists show it clearly, saved pictures open from the device, and a picture website that does not answer no longer holds up the others. The totals on the Basic home match the pages. TV: all themes are the same size on one page (Eagle Lake was removed), Sync my playlists fits on one page, and Technical Support fits in every language with smaller QR codes. The Home page no longer waits after an update."
+      ]
+    },
+    {
+      "v": "572",
+      "date": "Dec 23, 2026",
+      "title": "The Sleep timer and Stream info windows and the sound line follow…",
+      "tags": [],
+      "items": [
+        "The Sleep timer and Stream info windows and the sound line follow the app language; the Live TV bar hides after 5 seconds also when one of its buttons is selected; the REC sign is small, faded and in the middle of the top edge, away from the channel logo; Arabic hints name the right arrow key."
+      ]
+    },
+    {
+      "v": "571",
+      "date": "Dec 23, 2026",
+      "title": "Sleep timer: on TVs that allow it, the TV itself can go to standby…",
+      "tags": [],
+      "items": [
+        "Sleep timer: on TVs that allow it, the TV itself can go to standby when the time is up (Settings, Playback, Turn the TV off); one wrong picture that was shown on many titles is now replaced right away; long titles in the phone's \"Continue from\" window no longer overlap."
+      ]
+    },
+    {
+      "v": "570",
+      "date": "Dec 23, 2026",
+      "title": "TV Settings: no more jump when you go back, the arrows point the…",
+      "tags": [],
+      "items": [
+        "TV Settings: no more jump when you go back, the arrows point the right way in Arabic, the key descriptions follow the app language, a score card can be left without a team (also on the phone), Left on the Internet page opens the menu, and a text box waits for OK before the keyboard opens and shows clearly when it is selected."
+      ]
+    },
+    {
+      "v": "569",
+      "date": "Dec 23, 2026",
+      "title": "New: a Sleep timer (15 to 120 minutes, or at the end of the episode…",
+      "tags": [],
+      "items": [
+        "New: a Sleep timer (15 to 120 minutes, or at the end of the episode / movie) and Stream info (picture, sound, speed) in the players, on the TV and the phone; the REC sign is always fully visible; a title without a poster gets a designed one with its name, and a real poster replaces it by itself when one appears online; a wrong picture repeated on many titles is recognised and replaced; two recordings of one channel in the same minute are both kept."
+      ]
+    },
+    {
+      "v": "568",
+      "date": "Dec 23, 2026",
+      "title": "TV: a new Settings design with golden icons",
+      "tags": [],
+      "items": [
+        "TV: a new Settings design with golden icons. The menu slides away when you open a section, every setting is one short line, and the right side explains it."
+      ]
+    },
+    {
+      "v": "567",
+      "date": "Dec 23, 2026",
+      "title": "Phone: the profile of a Stalker / MAG portal shows its portal…",
+      "tags": [],
+      "items": [
+        "Phone: the profile of a Stalker / MAG portal shows its portal address, MAC address and device; the speed test labels fit on one line."
+      ]
+    },
+    {
+      "v": "566",
+      "date": "Dec 23, 2026",
+      "title": "My TV services: Xtream accounts, Stalker / MAG portals and M3U…",
+      "tags": [],
+      "items": [
+        "My TV services: Xtream accounts, Stalker / MAG portals and M3U playlists each have their own list, on the TV and the phone; portals on the phone got a Switch button; the gold icon next to a Settings title now matches its picture in the list."
+      ]
+    },
+    {
+      "v": "565",
+      "date": "Dec 23, 2026",
+      "title": "Faster everywhere with the same look: Home rows and cards move with…",
+      "tags": [],
+      "items": [
+        "Faster everywhere with the same look: Home rows and cards move with less work for the TV, switching to a TV service you already used shows its page at once, Live TV, Movies and Series are prepared ahead, and background work waits while you press buttons. Live TV: a provider change of very many channels at once is saved again, and a list that suddenly misses channels is checked twice first. Reload channels gets the newest list at once, and switching to another TV service while a list is being saved no longer shows wrong section totals."
+      ]
+    },
+    {
+      "v": "564",
+      "date": "Dec 23, 2026",
+      "title": "Every page now fits any TV or phone screen by itself; the Movies and…",
+      "tags": [],
+      "items": [
+        "Every page now fits any TV or phone screen by itself; the Movies and Series totals on the TV count every title once, like on the phone; the app uses less storage (old files and the files of removed services are cleaned up)."
+      ]
+    },
+    {
+      "v": "563",
+      "date": "Dec 23, 2026",
+      "title": "The list of versions no longer opens on top of another page when you…",
+      "tags": [],
+      "items": [
+        "The list of versions no longer opens on top of another page when you move on quickly; the app opens again by itself after a restore."
+      ]
+    },
+    {
+      "v": "562",
+      "date": "Dec 23, 2026",
+      "title": "The cleaned title names used for matching are kept in the app's…",
+      "tags": [],
+      "items": [
+        "The cleaned title names used for matching are kept in the app's database instead of one big file; less memory used."
+      ]
+    },
+    {
+      "v": "561",
+      "date": "Dec 23, 2026",
+      "title": "Stalker / MAG portals: every section is kept in the app's database…",
+      "tags": [],
+      "items": [
+        "Stalker / MAG portals: every section is kept in the app's database; a stopped download continues where it was, and an unchanged list is no longer written again."
+      ]
+    },
+    {
+      "v": "560",
+      "date": "Dec 23, 2026",
+      "title": "The saved Home page, added Home rows, section totals, ratings and…",
+      "tags": [],
+      "items": [
+        "The saved Home page, added Home rows, section totals, ratings and genre checks are kept in the app's database; old copies are moved once and removed."
+      ]
+    },
+    {
+      "v": "559",
+      "date": "Dec 23, 2026",
+      "title": "My List, favorites, watch history and recent searches are kept in…",
+      "tags": [],
+      "items": [
+        "My List, favorites, watch history and recent searches are kept in the app's database (backups made before still work)."
+      ]
+    },
+    {
+      "v": "558",
+      "date": "Dec 23, 2026",
+      "title": "Every TV service has its own Continue watching and its own recently…",
+      "tags": [],
+      "items": [
+        "Every TV service has its own Continue watching and its own recently watched channels, movies and series."
+      ]
+    },
+    {
+      "v": "557",
+      "date": "Dec 23, 2026",
+      "title": "Continue watching: a movie or episode is always kept with the TV…",
+      "tags": [],
+      "items": [
+        "Continue watching: a movie or episode is always kept with the TV service it belongs to; double entries are cleaned up by themselves."
+      ]
+    },
+    {
+      "v": "556",
+      "date": "Dec 22, 2026",
+      "title": "Posters found online are kept in the database and show at once…",
+      "tags": [],
+      "items": [
+        "Posters found online are kept in the database and show at once, without changing on screen; Hide categories and Add a row show the totals of every TV service, also those not in use; a Home row added from another TV service fills again."
+      ]
+    },
+    {
+      "v": "555",
+      "date": "Dec 22, 2026",
+      "title": "TV: the intro video at the start now plays smoothly",
+      "tags": [],
+      "items": [
+        "TV: the intro video at the start now plays smoothly."
+      ]
+    },
+    {
+      "v": "554",
+      "date": "Dec 22, 2026",
+      "title": "More like this and the cast circles work again on movie and series…",
+      "tags": [],
+      "items": [
+        "More like this and the cast circles work again on movie and series pages (also when opened from Movies / Series); removing a Live TV favourite keeps the highlight in place with the next channel moving up; Back in the Live TV categories goes to the first category under the line."
+      ]
+    },
+    {
+      "v": "553",
+      "date": "Dec 22, 2026",
+      "title": "Movies and Series show exactly two rows on any TV size; genre pages…",
+      "tags": [],
+      "items": [
+        "Movies and Series show exactly two rows on any TV size; genre pages in Search show every title (no 400 limit); channels without a logo show a gold name badge everywhere; services that leave pictures out of their full list get them per section, saved in the database; Search works again right after switching accounts; a genre page no longer goes empty after scrolling a while."
+      ]
+    },
+    {
+      "v": "552",
+      "date": "Dec 22, 2026",
+      "title": "Actors without a photo show their initials; Movies and Series show…",
+      "tags": [],
+      "items": [
+        "Actors without a photo show their initials; Movies and Series show exactly two rows with a page counter (also on genre pages); removing a Live TV favourite keeps the highlight in the list; Back from the channels goes to the categories; Right on the last search result stays put."
+      ]
+    },
+    {
+      "v": "551",
+      "date": "Dec 22, 2026",
+      "title": "Every movie and series screen, search and total now reads only from…",
+      "tags": [],
+      "items": [
+        "Every movie and series screen, search and total now reads only from the database; less memory used, and a library closed while it was being prepared is finished on the next start."
+      ]
+    },
+    {
+      "v": "550",
+      "date": "Dec 22, 2026",
+      "title": "A newly added account shows its movies and series within seconds of…",
+      "tags": [],
+      "items": [
+        "A newly added account shows its movies and series within seconds of downloading them, while the rest is prepared in the background; titles are no longer kept in memory."
+      ]
+    },
+    {
+      "v": "549",
+      "date": "Dec 22, 2026",
+      "title": "Movies and series: titles matched online are joined into one card…",
+      "tags": [],
+      "items": [
+        "Movies and series: titles matched online are joined into one card without rebuilding the whole library (seconds instead of minutes)."
+      ]
+    },
+    {
+      "v": "548",
+      "date": "Dec 22, 2026",
+      "title": "Movies and series: when the provider list changes, only the changed…",
+      "tags": [],
+      "items": [
+        "Movies and series: when the provider list changes, only the changed titles are saved (about 6x faster than rebuilding everything, and screens keep working meanwhile)."
+      ]
+    },
+    {
+      "v": "547",
+      "date": "Dec 22, 2026",
+      "title": "Movies and series: every title gets a fixed number in the database…",
+      "tags": [],
+      "items": [
+        "Movies and series: every title gets a fixed number in the database (groundwork so later updates write only what changed)."
+      ]
+    },
+    {
+      "v": "546",
+      "date": "Dec 22, 2026",
+      "title": "Genre pages that were saved with too few titles (for example 55…",
+      "tags": [],
+      "items": [
+        "Genre pages that were saved with too few titles (for example 55 movies and no series) count again by themselves and keep the full total."
+      ]
+    },
+    {
+      "v": "545",
+      "date": "Dec 21, 2026",
+      "title": "Live TV: when the channel list changes, only the added, removed or…",
+      "tags": [],
+      "items": [
+        "Live TV: when the channel list changes, only the added, removed or changed channels are saved (no full rewrite)."
+      ]
+    },
+    {
+      "v": "544",
+      "date": "Dec 21, 2026",
+      "title": "Background list checks: titles whose picture, rating or date changed…",
+      "tags": [],
+      "items": [
+        "Background list checks: titles whose picture, rating or date changed are updated on their own, without rebuilding the whole list."
+      ]
+    },
+    {
+      "v": "543",
+      "date": "Dec 21, 2026",
+      "title": "A provider list that comes back exactly the same is no longer…",
+      "tags": [],
+      "items": [
+        "A provider list that comes back exactly the same is no longer written into the database again."
+      ]
+    },
+    {
+      "v": "542",
+      "date": "Dec 21, 2026",
+      "title": "Phone: the Year filter works again on All movies and All series (it…",
+      "tags": [],
+      "items": [
+        "Phone: the Year filter works again on All movies and All series (it only listed \"Any year\")."
+      ]
+    },
+    {
+      "v": "541",
+      "date": "Dec 21, 2026",
+      "title": "Phone: \"All movies\" / \"All series\" show their total at once, also…",
+      "tags": [],
+      "items": [
+        "Phone: \"All movies\" / \"All series\" show their total at once, also when the Sections list is opened from inside a section."
+      ]
+    },
+    {
+      "v": "540",
+      "date": "Dec 21, 2026",
+      "title": "Faster on Fire TV: the saved title database is used even when the…",
+      "tags": [],
+      "items": [
+        "Faster on Fire TV: the saved title database is used even when the provider list changed a little (no more loading the whole list into memory); full movie/series lists are checked every 6 hours instead of every 20 minutes; the database is rewritten far less often. Live TV: Recently watched shows channel numbers; the account button at the top right of Live TV / Movies / Series on TV is removed (it is in the side menu). Phone: a big section comes back without \"Loading\"; \"All movies\" shows only the final total. Genre pages never show \"nothing\" while they are still looking. Actors page shows its total at once."
+      ]
+    },
+    {
+      "v": "539",
+      "date": "Dec 21, 2026",
+      "title": "Stalker / MAG portals: each title's details (plot, cast, episodes)…",
+      "tags": [],
+      "items": [
+        "Stalker / MAG portals: each title's details (plot, cast, episodes) are kept in the saved title database."
+      ]
+    },
+    {
+      "v": "538",
+      "date": "Dec 21, 2026",
+      "title": "Stalker / MAG portals: each title's details (plot, cast, episodes)…",
+      "tags": [],
+      "items": [
+        "Stalker / MAG portals: each title's details (plot, cast, episodes) are kept in the saved title database."
+      ]
+    },
+    {
+      "v": "537",
+      "date": "Dec 21, 2026",
+      "title": "Search and title pages read from the saved title database: phone…",
+      "tags": [],
+      "items": [
+        "Search and title pages read from the saved title database: phone Library search no longer loads every title name, a title's movie-database number and its versions come from the database, genre and collection pages match their titles once instead of twice."
+      ]
+    },
+    {
+      "v": "536",
+      "date": "Dec 21, 2026",
+      "title": "Movies / Series: section names are kept in the saved title database…",
+      "tags": [],
+      "items": [
+        "Movies / Series: section names are kept in the saved title database; on phones a big section is sorted in the background too."
+      ]
+    },
+    {
+      "v": "535",
+      "date": "Dec 21, 2026",
+      "title": "Movies / Series: a big section is sorted and filtered in the…",
+      "tags": [],
+      "items": [
+        "Movies / Series: a big section is sorted and filtered in the background (the screen no longer pauses), and sections always come from the saved title database when it is ready."
+      ]
+    },
+    {
+      "v": "534",
+      "date": "Dec 21, 2026",
+      "title": "Live TV: adding a channel to Favorites works again on TVs that had…",
+      "tags": [],
+      "items": [
+        "Live TV: adding a channel to Favorites works again on TVs that had an older channel list saved; holding OK to add a favourite keeps the highlight on that channel. Home: less drawing work while you scroll the rows."
+      ]
+    },
+    {
+      "v": "533",
+      "date": "Dec 21, 2026",
+      "title": "Home: the moving picture behind the rows is gone (plain dark…",
+      "tags": [],
+      "items": [
+        "Home: the moving picture behind the rows is gone (plain dark background, the featured picture at the top stays); its Settings switch is removed. The home checks itself against your service sooner after opening."
+      ]
+    },
+    {
+      "v": "532",
+      "date": "Dec 21, 2026",
+      "title": "Home: the background picture appears at once when you come back to…",
+      "tags": [],
+      "items": [
+        "Home: the background picture appears at once when you come back to the home; the featured picture no longer fades onto itself after the home checks itself against your service; removed titles leave the page the next time it opens (never under your highlight)."
+      ]
+    },
+    {
+      "v": "531",
+      "date": "Dec 21, 2026",
+      "title": "The home page checks itself against your service a few seconds after…",
+      "tags": [],
+      "items": [
+        "The home page checks itself against your service a few seconds after opening: a title your service removed leaves the page, and changed titles get their current link (the page still appears instantly)."
+      ]
+    },
+    {
+      "v": "530",
+      "date": "Dec 21, 2026",
+      "title": "Less drawing work on the home screen (most noticeable on Fire TV)…",
+      "tags": [],
+      "items": [
+        "Less drawing work on the home screen (most noticeable on Fire TV): the picture behind the rows and the featured pictures at the top take far less work to draw (same look), and the background picture now changes when you stop on a title instead of on every button press."
+      ]
+    },
+    {
+      "v": "529",
+      "date": "Dec 21, 2026",
+      "title": "Faster home screen: the featured picture at the top no longer…",
+      "tags": [],
+      "items": [
+        "Faster home screen: the featured picture at the top no longer redraws the whole screen dozens of times a second (same look), the app no longer re-reads every title name at each start, the newest titles come straight from the app's database, and the background check of your lists waits until the app has been open for 2 minutes."
+      ]
+    },
+    {
+      "v": "528",
+      "date": "Dec 21, 2026",
+      "title": "Live TV: pressing Down on the last channel of a list (or the last…",
+      "tags": [],
+      "items": [
+        "Live TV: pressing Down on the last channel of a list (or the last row of the grid) now stays there instead of jumping to the groups. TV guide: the app remembers which guide belongs to each channel, so the guide shows faster after a restart and uses less memory."
+      ]
+    },
+    {
+      "v": "527",
+      "date": "Dec 21, 2026",
+      "title": "Smoother start: when a refreshed movie, series or channel list is…",
+      "tags": [],
+      "items": [
+        "Smoother start: when a refreshed movie, series or channel list is swapped in, the app no longer compares it title by title on the screen."
+      ]
+    },
+    {
+      "v": "526",
+      "date": "Dec 20, 2026",
+      "title": "Live TV now reads channels, groups, search, favorites and recently…",
+      "tags": [],
+      "items": [
+        "Live TV now reads channels, groups, search, favorites and recently watched straight from the app's database, a page at a time, for every account type - lighter on memory with big channel lists. A provider that suddenly sends a much shorter list is no longer trusted at once."
+      ]
+    },
+    {
+      "v": "525",
+      "date": "Dec 20, 2026",
+      "title": "The quiet background check of your lists (every 20 minutes) now…",
+      "tags": [],
+      "items": [
+        "The quiet background check of your lists (every 20 minutes) now reads them piece by piece and writes nothing when nothing changed, including Live TV channels - lighter on memory."
+      ]
+    },
+    {
+      "v": "524",
+      "date": "Dec 20, 2026",
+      "title": "Live TV channels and their groups are now also saved in the app's…",
+      "tags": [],
+      "items": [
+        "Live TV channels and their groups are now also saved in the app's database for every account type (Xtream, Stalker portal, M3U playlists), ready for faster Live TV screens."
+      ]
+    },
+    {
+      "v": "523",
+      "date": "Dec 20, 2026",
+      "title": "One card per movie or series: copies of the same title are now…",
+      "tags": [],
+      "items": [
+        "One card per movie or series: copies of the same title are now joined by the movie database, whatever name, label or language the provider gives them, and every copy is offered when you open the card. Titles the provider sends without movie-database information are looked up once in the background and joined the same way.",
+        "Movies and series whose name starts with a short word (like \"Dune - 1984\", \"Thor: Ragnarok\" or \"Apex - 2026\") are now recognised correctly: all copies show as one card with every version offered when you open it, and some new films that were hidden behind another card now show. The saved lists rebuild once after the update."
+      ]
+    },
+    {
+      "v": "522",
+      "date": "Dec 20, 2026",
+      "title": "Portal (Stalker / MAG) services now show ALL their movies and series…",
+      "tags": [],
+      "items": [
+        "Portal (Stalker / MAG) services now show ALL their movies and series (no more 6,000-title limit), kept in the on-device database like every other service; their section numbers now match what the section shows, and a section that did not download completely is fetched again instead of staying short. Old unused code was removed, so the app is a little smaller."
+      ]
+    },
+    {
+      "v": "521",
+      "date": "Dec 20, 2026",
+      "title": "Movies and series of a service are now written to the on-device…",
+      "tags": [],
+      "items": [
+        "Movies and series of a service are now written to the on-device database one title at a time from the saved list, so big services stay light while they update; a new or reloaded service still shows its titles at once. Section numbers on an open Movies / Series screen update by themselves after a background update."
+      ]
+    },
+    {
+      "v": "520",
+      "date": "Dec 20, 2026",
+      "title": "TV Movies / Series: the Sort button shows the sort you picked (A to…",
+      "tags": [],
+      "items": [
+        "TV Movies / Series: the Sort button shows the sort you picked (A to Z, Newest first, Top rated...), like the Year button shows the year."
+      ]
+    },
+    {
+      "v": "519",
+      "date": "Dec 20, 2026",
+      "title": "TV: \"Switch account\" is now the first item of the side menu (then…",
+      "tags": [],
+      "items": [
+        "TV: \"Switch account\" is now the first item of the side menu (then Catch Up, Live TV, Movies, Series); the switch button is gone from Search.",
+        "TV Movies / Series: the All movies / All series row is removed. Sort > Newest first now shows only titles added in the last 30 days and Top rated only titles rated 8.0 and up, in each section (like the Year filter)."
+      ]
+    },
+    {
+      "v": "518",
+      "date": "Dec 20, 2026",
+      "title": "TV: the Cinema Premiere intro video (gold light + logo, with sound)…",
+      "tags": [],
+      "items": [
+        "TV: the Cinema Premiere intro video (gold light + logo, with sound) plays when the app opens; any remote button skips it. Turn it off in Settings > Home screen > \"Play the intro when the app opens\"."
+      ]
+    },
+    {
+      "v": "517",
+      "date": "Dec 20, 2026",
+      "title": "After a service's list is updated, the app switches back to the…",
+      "tags": [],
+      "items": [
+        "After a service's list is updated, the app switches back to the on-device database by itself instead of keeping the whole list in memory until a restart."
+      ]
+    },
+    {
+      "v": "516",
+      "date": "Dec 20, 2026",
+      "title": "The Actors and Directors page and the genre and collection pages are…",
+      "tags": [],
+      "items": [
+        "The Actors and Directors page and the genre and collection pages are kept in the on-device database and open complete at once."
+      ]
+    },
+    {
+      "v": "515",
+      "date": "Dec 20, 2026",
+      "title": "Sections open at once on every service: their titles come from the…",
+      "tags": [],
+      "items": [
+        "Sections open at once on every service: their titles come from the on-device database instead of being downloaded first."
+      ]
+    },
+    {
+      "v": "514",
+      "date": "Dec 20, 2026",
+      "title": "Genre pages and the Library open almost at once after switching…",
+      "tags": [],
+      "items": [
+        "Genre pages and the Library open almost at once after switching services; the Actors and Directors page shows its saved list at once; 'Because you watched' remembers its matches. Phone: new gold icons in Settings."
+      ]
+    },
+    {
+      "v": "513",
+      "date": "Dec 20, 2026",
+      "title": "The background check for new titles no longer loads the whole movie…",
+      "tags": [],
+      "items": [
+        "The background check for new titles no longer loads the whole movie and series list into memory; when nothing changed it keeps nothing, so big services stay light."
+      ]
+    },
+    {
+      "v": "512",
+      "date": "Dec 20, 2026",
+      "title": "Fixed a freeze when opening All movies on big services; title…",
+      "tags": [],
+      "items": [
+        "Fixed a freeze when opening All movies on big services; title versions, searches and Recently Added now read from the on-device database, so the app uses even less memory."
+      ]
+    },
+    {
+      "v": "511",
+      "date": "Dec 20, 2026",
+      "title": "Big services use much less memory: the full movie and series lists…",
+      "tags": [],
+      "items": [
+        "Big services use much less memory: the full movie and series lists are read from the on-device database when needed instead of being kept in memory, and they are ready faster after a start."
+      ]
+    },
+    {
+      "v": "510",
+      "date": "Dec 19, 2026",
+      "title": "Search is 3 to 6 times faster with big services",
+      "tags": [],
+      "items": [
+        "Search is 3 to 6 times faster with big services. Preparation for using less memory: all title tables are now made together in the background."
+      ]
+    },
+    {
+      "v": "509",
+      "date": "Dec 19, 2026",
+      "title": "Search looks through big services in the on-device database instead…",
+      "tags": [],
+      "items": [
+        "Search looks through big services in the on-device database instead of keeping every title name in memory."
+      ]
+    },
+    {
+      "v": "508",
+      "date": "Dec 19, 2026",
+      "title": "Movies and Series: All movies / All series, Recently Added, the year…",
+      "tags": [],
+      "items": [
+        "Movies and Series: All movies / All series, Recently Added, the year filter and searching inside sections now read from the on-device database (much faster with big services). The Year list no longer shows impossible years sent by a provider (like 2099)."
+      ]
+    },
+    {
+      "v": "507",
+      "date": "Dec 19, 2026",
+      "title": "Movies and Series: section totals, Recently Added and the year list…",
+      "tags": [],
+      "items": [
+        "Movies and Series: section totals, Recently Added and the year list come from the on-device database, so the whole list no longer has to be loaded just to count. Phone: the All movies / All series row uses the same database."
+      ]
+    },
+    {
+      "v": "506",
+      "date": "Dec 19, 2026",
+      "title": "Preparation: every movie and series of a service is now also saved…",
+      "tags": [],
+      "items": [
+        "Preparation: every movie and series of a service is now also saved in the on-device database (used by the next updates to use less memory)."
+      ]
+    },
+    {
+      "v": "505",
+      "date": "Dec 19, 2026",
+      "title": "Uses less memory with big services: repeated details on every title…",
+      "tags": [],
+      "items": [
+        "Uses less memory with big services: repeated details on every title are stored once."
+      ]
+    },
+    {
+      "v": "504",
+      "date": "Dec 19, 2026",
+      "title": "Big services open faster after a restart or a switch: the title…",
+      "tags": [],
+      "items": [
+        "Big services open faster after a restart or a switch: the title index is kept on the device, so genres, versions and matching are ready in under a second and use less memory."
+      ]
+    },
+    {
+      "v": "503",
+      "date": "Dec 19, 2026",
+      "title": "Smaller TVs (like the Fire TV Stick) finish title matching more…",
+      "tags": [],
+      "items": [
+        "Smaller TVs (like the Fire TV Stick) finish title matching more gently, keeping memory low."
+      ]
+    },
+    {
+      "v": "502",
+      "date": "Dec 19, 2026",
+      "title": "Adding a big service: the setup screen now closes as soon as Live TV…",
+      "tags": [],
+      "items": [
+        "Adding a big service: the setup screen now closes as soon as Live TV is ready, and title matching finishes in the background using several processor cores. Fixed: choosing another service could jump back to the previous one when the app had been opened twice."
+      ]
+    },
+    {
+      "v": "501",
+      "date": "Dec 19, 2026",
+      "title": "The title table and the All row share one sorting pass, so a big…",
+      "tags": [],
+      "items": [
+        "The title table and the All row share one sorting pass, so a big library is never held twice while the table is built."
+      ]
+    },
+    {
+      "v": "500",
+      "date": "Dec 19, 2026",
+      "title": "Big services are much faster and lighter: each service now keeps a…",
+      "tags": [],
+      "items": [
+        "Big services are much faster and lighter: each service now keeps a small saved title table on the device, so 'All movies' / 'All series', its number, Sort and Year open at once (about a tenth of a second on a very large service), and switching services frees the memory of the service you left (Live TV, Movies, Series and genre pages follow the new service at once). The very first time on a very large service the table is built once in the background."
+      ]
+    },
+    {
+      "v": "499",
+      "date": "Dec 19, 2026",
+      "title": "Genre pages (Action, Comedy...) now always show the totals of the…",
+      "tags": [],
+      "items": [
+        "Genre pages (Action, Comedy...) now always show the totals of the service in use after switching services; an old mixed-up saved count is replaced automatically."
+      ]
+    },
+    {
+      "v": "498",
+      "date": "Dec 19, 2026",
+      "title": "TV Movies and Series: new 'All movies' / 'All series' row at the…",
+      "tags": [],
+      "items": [
+        "TV Movies and Series: new 'All movies' / 'All series' row at the top, so Newest first, Top rated and the Year filter work on the whole list (one card per title, like the phone)."
+      ]
+    },
+    {
+      "v": "497",
+      "date": "Dec 19, 2026",
+      "title": "Much faster on very large services: cleaned title names are saved…",
+      "tags": [],
+      "items": [
+        "Much faster on very large services: cleaned title names are saved per title, so new titles from the provider no longer force a full rebuild (a very large service started in about 10 seconds instead of about 5 minutes), and the one-card-per-title merge reuses them (Movies totals in seconds instead of minutes)."
+      ]
+    },
+    {
       "v": "496",
       "date": "Dec 19, 2026",
       "title": "Faster start and switching on big services, steady Librar…",
@@ -314,6 +1117,24 @@
       ]
     },
     {
+      "v": "463",
+      "date": "Dec 17, 2026",
+      "title": "Share the app, centred channels, smoother Library",
+      "tags": [],
+      "items": [
+        "Share the app, centred channels, smoother Library"
+      ]
+    },
+    {
+      "v": "462",
+      "date": "Dec 17, 2026",
+      "title": "My recordings on the phone",
+      "tags": [],
+      "items": [
+        "My recordings on the phone"
+      ]
+    },
+    {
       "v": "461",
       "date": "Dec 17, 2026",
       "title": "Phone fixes: Search title clear of the Back arrow, Live T…",
@@ -332,12 +1153,120 @@
       ]
     },
     {
+      "v": "459",
+      "date": "Dec 16, 2026",
+      "title": "Clearer wording",
+      "tags": [],
+      "items": [
+        "Clearer wording"
+      ]
+    },
+    {
+      "v": "458",
+      "date": "Dec 16, 2026",
+      "title": "Genre, collection and actor pages open at once; saved lists open…",
+      "tags": [],
+      "items": [
+        "Genre, collection and actor pages open at once; saved lists open instantly"
+      ]
+    },
+    {
+      "v": "454",
+      "date": "Dec 16, 2026",
+      "title": "Genre, collection and actor pages open at once",
+      "tags": [],
+      "items": [
+        "Genre, collection and actor pages open at once"
+      ]
+    },
+    {
+      "v": "453",
+      "date": "Dec 16, 2026",
+      "title": "Instant open",
+      "tags": [],
+      "items": [
+        "Instant open"
+      ]
+    },
+    {
+      "v": "452",
+      "date": "Dec 16, 2026",
+      "title": "Recording and Live safety",
+      "tags": [],
+      "items": [
+        "Recording and Live safety"
+      ]
+    },
+    {
+      "v": "450",
+      "date": "Dec 16, 2026",
+      "title": "Phone Library opens fast again",
+      "tags": [],
+      "items": [
+        "Phone Library opens fast again"
+      ]
+    },
+    {
       "v": "449",
       "date": "Dec 16, 2026",
       "title": "Recording button and look-back recordings in Live TV, lan…",
       "tags": [],
       "items": [
         "Recording button and look-back recordings in Live TV, language choice on the Welcome screen, new Categories line on phone Live TV and Library, Back to top in Live TV, fixes"
+      ]
+    },
+    {
+      "v": "448",
+      "date": "Dec 16, 2026",
+      "title": "Back to top in Live TV, language on Welcome, phone Library sections",
+      "tags": [],
+      "items": [
+        "Back to top in Live TV, language on Welcome, phone Library sections"
+      ]
+    },
+    {
+      "v": "447",
+      "date": "Dec 16, 2026",
+      "title": "Recordings match the picture",
+      "tags": [],
+      "items": [
+        "Recordings match the picture"
+      ]
+    },
+    {
+      "v": "446",
+      "date": "Dec 16, 2026",
+      "title": "Live TV and recording polish",
+      "tags": [],
+      "items": [
+        "Live TV and recording polish"
+      ]
+    },
+    {
+      "v": "445",
+      "date": "Dec 16, 2026",
+      "title": "Record button on the Live TV bar",
+      "tags": [],
+      "items": [
+        "Record button on the Live TV bar"
+      ]
+    },
+    {
+      "v": "444",
+      "date": "Dec 16, 2026",
+      "title": "Recording fixes",
+      "tags": [],
+      "items": [
+        "Recording fixes"
+      ]
+    },
+    {
+      "v": "443",
+      "date": "Dec 16, 2026",
+      "title": "Live TV recording button",
+      "tags": [],
+      "items": [
+        "Live TV recording button"
       ]
     },
     {
@@ -359,12 +1288,48 @@
       ]
     },
     {
+      "v": "440",
+      "date": "Dec 15, 2026",
+      "title": "Translations",
+      "tags": [],
+      "items": [
+        "Translations"
+      ]
+    },
+    {
       "v": "439",
       "date": "Dec 15, 2026",
       "title": "New CPREMIERE logo, one account at a time with a switch b…",
       "tags": [],
       "items": [
         "New CPREMIERE logo, one account at a time with a switch button, saved pages open at once, top bar fits any TV"
+      ]
+    },
+    {
+      "v": "438",
+      "date": "Dec 15, 2026",
+      "title": "Top line fits any TV",
+      "tags": [],
+      "items": [
+        "Top line fits any TV"
+      ]
+    },
+    {
+      "v": "437",
+      "date": "Dec 15, 2026",
+      "title": "New logo, bar fits any screen",
+      "tags": [],
+      "items": [
+        "New logo, bar fits any screen"
+      ]
+    },
+    {
+      "v": "436",
+      "date": "Dec 15, 2026",
+      "title": "Smoother highlights",
+      "tags": [],
+      "items": [
+        "Smoother highlights"
       ]
     },
     {
@@ -377,12 +1342,48 @@
       ]
     },
     {
+      "v": "434",
+      "date": "Dec 15, 2026",
+      "title": "Translation fix",
+      "tags": [],
+      "items": [
+        "Translation fix"
+      ]
+    },
+    {
+      "v": "433",
+      "date": "Dec 15, 2026",
+      "title": "Recently Added number",
+      "tags": [],
+      "items": [
+        "Recently Added number"
+      ]
+    },
+    {
+      "v": "432",
+      "date": "Dec 15, 2026",
+      "title": "Saved pages open at once",
+      "tags": [],
+      "items": [
+        "Saved pages open at once"
+      ]
+    },
+    {
       "v": "431",
       "date": "Dec 15, 2026",
       "title": "New account switch button, back arrows, search fixes",
       "tags": [],
       "items": [
         "New account switch button, back arrows, search fixes"
+      ]
+    },
+    {
+      "v": "430",
+      "date": "Dec 15, 2026",
+      "title": "Phone back arrows and search",
+      "tags": [],
+      "items": [
+        "Phone back arrows and search"
       ]
     },
     {
@@ -404,6 +1405,60 @@
       ]
     },
     {
+      "v": "427",
+      "date": "Dec 14, 2026",
+      "title": "Service switching, QR setup and fixes",
+      "tags": [],
+      "items": [
+        "Service switching, QR setup and fixes"
+      ]
+    },
+    {
+      "v": "426",
+      "date": "Dec 14, 2026",
+      "title": "Phone: new Library search, small back arrow, TMDB ratings",
+      "tags": [],
+      "items": [
+        "Phone: new Library search, small back arrow, TMDB ratings"
+      ]
+    },
+    {
+      "v": "425",
+      "date": "Dec 14, 2026",
+      "title": "Movies / Series search moved to the top row (TV)",
+      "tags": [],
+      "items": [
+        "Movies / Series search moved to the top row (TV)"
+      ]
+    },
+    {
+      "v": "424",
+      "date": "Dec 14, 2026",
+      "title": "Clearer On/Off switches on the TV",
+      "tags": [],
+      "items": [
+        "Clearer On/Off switches on the TV"
+      ]
+    },
+    {
+      "v": "423",
+      "date": "Dec 14, 2026",
+      "title": "Settings follow the app language",
+      "tags": [],
+      "items": [
+        "Settings follow the app language"
+      ]
+    },
+    {
+      "v": "422",
+      "date": "Dec 14, 2026",
+      "title": "First-time setup screen (TV + phone)",
+      "tags": [],
+      "items": [
+        "First-time setup screen (TV + phone)"
+      ]
+    },
+    {
       "v": "421",
       "date": "Dec 14, 2026",
       "title": "Library sort and search, small Back button",
@@ -419,6 +1474,15 @@
       "tags": [],
       "items": [
         "Library tab, list view, fixes"
+      ]
+    },
+    {
+      "v": "419",
+      "date": "Dec 14, 2026",
+      "title": "OpenSubtitles key on phones",
+      "tags": [],
+      "items": [
+        "OpenSubtitles key on phones"
       ]
     },
     {
@@ -440,6 +1504,132 @@
       ]
     },
     {
+      "v": "416",
+      "date": "Dec 13, 2026",
+      "title": "Contact codes back, season labels in your language, NEW bar fix…",
+      "tags": [],
+      "items": [
+        "Contact codes back, season labels in your language, NEW bar fix, smoother Basic home (TV + phone)"
+      ]
+    },
+    {
+      "v": "415",
+      "date": "Dec 13, 2026",
+      "title": "TV speed switches, lighter mode for older TVs (TV)",
+      "tags": [],
+      "items": [
+        "TV speed switches, lighter mode for older TVs (TV)"
+      ]
+    },
+    {
+      "v": "414",
+      "date": "Dec 13, 2026",
+      "title": "Back returns to the tile you opened (TV)",
+      "tags": [],
+      "items": [
+        "Back returns to the tile you opened (TV)"
+      ]
+    },
+    {
+      "v": "413",
+      "date": "Dec 13, 2026",
+      "title": "Faster Movies and Series page, Live tile redesign (TV)",
+      "tags": [],
+      "items": [
+        "Faster Movies and Series page, Live tile redesign (TV)"
+      ]
+    },
+    {
+      "v": "409",
+      "date": "Dec 13, 2026",
+      "title": "Basic home pictures + Arabic hints (TV)",
+      "tags": [],
+      "items": [
+        "Basic home pictures + Arabic hints (TV)"
+      ]
+    },
+    {
+      "v": "408",
+      "date": "Dec 13, 2026",
+      "title": "Faster service switching, Basic home fixes, deeper search (TV)",
+      "tags": [],
+      "items": [
+        "Faster service switching, Basic home fixes, deeper search (TV)"
+      ]
+    },
+    {
+      "v": "407",
+      "date": "Dec 13, 2026",
+      "title": "Basic home polish + Series Mode filter (TV)",
+      "tags": [],
+      "items": [
+        "Basic home polish + Series Mode filter (TV)"
+      ]
+    },
+    {
+      "v": "406",
+      "date": "Dec 13, 2026",
+      "title": "New Basic theme home screen (TV)",
+      "tags": [],
+      "items": [
+        "New Basic theme home screen (TV)"
+      ]
+    },
+    {
+      "v": "405",
+      "date": "Dec 13, 2026",
+      "title": "Search, voice, Year and Language on Movies and Series (TV)",
+      "tags": [],
+      "items": [
+        "Search, voice, Year and Language on Movies and Series (TV)"
+      ]
+    },
+    {
+      "v": "404",
+      "date": "Dec 13, 2026",
+      "title": "Your own OpenSubtitles key (like TMDB)",
+      "tags": [],
+      "items": [
+        "Your own OpenSubtitles key (like TMDB)"
+      ]
+    },
+    {
+      "v": "402",
+      "date": "Dec 13, 2026",
+      "title": "Online subtitles and subtitle style",
+      "tags": [],
+      "items": [
+        "Online subtitles and subtitle style"
+      ]
+    },
+    {
+      "v": "401",
+      "date": "Dec 13, 2026",
+      "title": "Phone languages, labels, club names, Search cards",
+      "tags": [],
+      "items": [
+        "Phone languages, labels, club names, Search cards"
+      ]
+    },
+    {
+      "v": "400",
+      "date": "Dec 12, 2026",
+      "title": "Search cards look and move like Movies",
+      "tags": [],
+      "items": [
+        "Search cards look and move like Movies"
+      ]
+    },
+    {
+      "v": "399",
+      "date": "Dec 12, 2026",
+      "title": "Search cards: 7 per row, 3 rows per page",
+      "tags": [],
+      "items": [
+        "Search cards: 7 per row, 3 rows per page"
+      ]
+    },
+    {
       "v": "398",
       "date": "Dec 12, 2026",
       "title": "Search cards now look like Movies, always three rows, tot…",
@@ -449,12 +1639,129 @@
       ]
     },
     {
+      "v": "397",
+      "date": "Dec 12, 2026",
+      "title": "Player tips and Search title follow the app language",
+      "tags": [],
+      "items": [
+        "Player tips and Search title follow the app language"
+      ]
+    },
+    {
+      "v": "396",
+      "date": "Dec 12, 2026",
+      "title": "Clean names in Search and in the version list",
+      "tags": [],
+      "items": [
+        "Clean names in Search and in the version list"
+      ]
+    },
+    {
       "v": "395",
       "date": "Dec 12, 2026",
       "title": "One poster for each movie and series with the name and ye…",
       "tags": [],
       "items": [
         "One poster for each movie and series with the name and year, and no clock while playing."
+      ]
+    },
+    {
+      "v": "394",
+      "date": "Dec 12, 2026",
+      "title": "Search suggestions show the clean name",
+      "tags": [],
+      "items": [
+        "Search suggestions show the clean name"
+      ]
+    },
+    {
+      "v": "393",
+      "date": "Dec 12, 2026",
+      "title": "Search shows the clean name too",
+      "tags": [],
+      "items": [
+        "Search shows the clean name too"
+      ]
+    },
+    {
+      "v": "392",
+      "date": "Dec 12, 2026",
+      "title": "The title page shows only the name and the year",
+      "tags": [],
+      "items": [
+        "The title page shows only the name and the year"
+      ]
+    },
+    {
+      "v": "391",
+      "date": "Dec 12, 2026",
+      "title": "One poster per movie or series, no clock while playing",
+      "tags": [],
+      "items": [
+        "One poster per movie or series, no clock while playing"
+      ]
+    },
+    {
+      "v": "390",
+      "date": "Dec 12, 2026",
+      "title": "Arabic season capsules",
+      "tags": [],
+      "items": [
+        "Arabic season capsules"
+      ]
+    },
+    {
+      "v": "389",
+      "date": "Dec 12, 2026",
+      "title": "Phone fixes",
+      "tags": [],
+      "items": [
+        "Phone fixes"
+      ]
+    },
+    {
+      "v": "388",
+      "date": "Dec 12, 2026",
+      "title": "TV Series",
+      "tags": [],
+      "items": [
+        "TV Series"
+      ]
+    },
+    {
+      "v": "387",
+      "date": "Dec 12, 2026",
+      "title": "Movies",
+      "tags": [],
+      "items": [
+        "Movies"
+      ]
+    },
+    {
+      "v": "385",
+      "date": "Dec 12, 2026",
+      "title": "Movies",
+      "tags": [],
+      "items": [
+        "Movies"
+      ]
+    },
+    {
+      "v": "381",
+      "date": "Dec 12, 2026",
+      "title": "Movies",
+      "tags": [],
+      "items": [
+        "Movies"
+      ]
+    },
+    {
+      "v": "380",
+      "date": "Dec 12, 2026",
+      "title": "Movies",
+      "tags": [],
+      "items": [
+        "Movies"
       ]
     },
     {
@@ -521,6 +1828,168 @@
       ]
     },
     {
+      "v": "358",
+      "date": "Dec 10, 2026",
+      "title": "Movie and series titles, story, cast and More like this now have a…",
+      "tags": [],
+      "items": [
+        "Movie and series titles, story, cast and More like this now have a soft dark shadow while the quiet background trailer plays, so the white text stays easy to read over bright pictures. In Arabic, the account details in Settings (status, expiry date, connections, service type) are now fully Arabic and read right to left."
+      ]
+    },
+    {
+      "v": "357",
+      "date": "Dec 10, 2026",
+      "title": "Switching between your services and accounts is now much faster: the…",
+      "tags": [],
+      "items": [
+        "Switching between your services and accounts is now much faster: the section names and the movies/series of each section are saved on the TV per account, so they appear at once and refresh quietly in the background."
+      ]
+    },
+    {
+      "v": "356",
+      "date": "Dec 10, 2026",
+      "title": "The quiet background trailer on movie and series pages fills the…",
+      "tags": [],
+      "items": [
+        "The quiet background trailer on movie and series pages fills the whole screen again, edge to edge, on every TV including Fire TV (no small window, no YouTube title). The picture fades in a little later so the title never shows."
+      ]
+    },
+    {
+      "v": "355",
+      "date": "Dec 10, 2026",
+      "title": "Movie and series pages open at once: the story, cast and director…",
+      "tags": [],
+      "items": [
+        "Movie and series pages open at once: the story, cast and director are translated into the app language after the page is already on screen (no more waiting). Translation is more reliable, so fewer descriptions stay in English. Titles with a background trailer always show a Trailer button. Slow TVs ask the background trailer for a lighter picture so it plays smoother. In Arabic, the Movies/Series sections list now slides away to the right. A genre page that stayed on Loading now retries by itself."
+      ]
+    },
+    {
+      "v": "354",
+      "date": "Dec 10, 2026",
+      "title": "The quiet background trailer on movie and series pages starts right…",
+      "tags": [],
+      "items": [
+        "The quiet background trailer on movie and series pages starts right after the page opens again (it no longer waits for the translated text). In Arabic the dark edge shadow now starts from the right side everywhere, including the poster panel on the classic page."
+      ]
+    },
+    {
+      "v": "353",
+      "date": "Dec 10, 2026",
+      "title": "Series on Stalker/MAG portals now show the red season/episode bar…",
+      "tags": [],
+      "items": [
+        "Series on Stalker/MAG portals now show the red season/episode bar and the green NEW bar, gently and only for what is on screen. With an app language chosen, movie and series stories, taglines, cast and director follow it (free automatic translation when the movie database has no text in that language; the first open can take a moment, later opens are instant)."
+      ]
+    },
+    {
+      "v": "352",
+      "date": "Dec 10, 2026",
+      "title": "Background trailers on slow TVs are no longer cut off while they…",
+      "tags": [],
+      "items": [
+        "Background trailers on slow TVs are no longer cut off while they buffer, and a trailer no longer stops after a few seconds. Movie and series pages open faster: More like this, Cast and awards fill in a moment after the page draws."
+      ]
+    },
+    {
+      "v": "351",
+      "date": "Dec 10, 2026",
+      "title": "Background trailers start sooner (the first trailer plays while the…",
+      "tags": [],
+      "items": [
+        "Background trailers start sooner (the first trailer plays while the search still runs) and more promo videos count (Coming Soon, Promo, Tanıtım). The Updated date in Settings always shows the real build day. Cast & Crew and More like this fill in for more titles."
+      ]
+    },
+    {
+      "v": "349",
+      "date": "Dec 10, 2026",
+      "title": "Background trailers now fill the picture edge to edge: no black…",
+      "tags": [],
+      "items": [
+        "Background trailers now fill the picture edge to edge: no black bars, no YouTube title strip, no \"More videos\" panel and no captions."
+      ]
+    },
+    {
+      "v": "348",
+      "date": "Dec 9, 2026",
+      "title": "Background trailers are now correct and neat: the right movie or…",
+      "tags": [],
+      "items": [
+        "Background trailers are now correct and neat: the right movie or series is found (same-name films no longer mix up, Turkish and Arabic series are found, a channel that refuses to play is skipped), series pages play the quiet trailer too, and the picture fades softly at the top and bottom so black bars never show. The picture now sits whole in a 16:9 area at the top right (top left in Arabic) with a dark fade from the text side, and the movie and series info pages are 20% smaller on TV."
+      ]
+    },
+    {
+      "v": "347",
+      "date": "Dec 9, 2026",
+      "title": "Movies and Series: smaller search box, gap before the drop-down…",
+      "tags": [],
+      "items": [
+        "Movies and Series: smaller search box, gap before the drop-down; section totals shown again for portal services."
+      ]
+    },
+    {
+      "v": "346",
+      "date": "Dec 9, 2026",
+      "title": "Movies and Series: smooth slide when showing all posters; long…",
+      "tags": [],
+      "items": [
+        "Movies and Series: smooth slide when showing all posters; long section names no longer push the search and service menu; every theme opens the detailed info page."
+      ]
+    },
+    {
+      "v": "345",
+      "date": "Dec 9, 2026",
+      "title": "Smoother Movies and Series: pressing Right to see all posters no…",
+      "tags": [],
+      "items": [
+        "Smoother Movies and Series: pressing Right to see all posters no longer stutters."
+      ]
+    },
+    {
+      "v": "344",
+      "date": "Dec 9, 2026",
+      "title": "Movies and Series sections now open the same detailed info page as…",
+      "tags": [],
+      "items": [
+        "Movies and Series sections now open the same detailed info page as the Home screen (Premiere theme)."
+      ]
+    },
+    {
+      "v": "343",
+      "date": "Dec 8, 2026",
+      "title": "Background movie trailer now fills the whole screen and is found for…",
+      "tags": [],
+      "items": [
+        "Background movie trailer now fills the whole screen and is found for more movies."
+      ]
+    },
+    {
+      "v": "342",
+      "date": "Dec 8, 2026",
+      "title": "Movie pages now play the trailer quietly in the background behind…",
+      "tags": [],
+      "items": [
+        "Movie pages now play the trailer quietly in the background behind the page (movies only). Switch: Settings > Home screen."
+      ]
+    },
+    {
+      "v": "341",
+      "date": "Dec 8, 2026",
+      "title": "Smarter title cleaning for every provider: finds the real movie /…",
+      "tags": [],
+      "items": [
+        "Smarter title cleaning for every provider: finds the real movie / series name and year inside tags, release names, quality words, mixed-language names and sport-event dates, so the right poster and details are found."
+      ]
+    },
+    {
+      "v": "340",
+      "date": "Dec 8, 2026",
+      "title": "Fixed wrong posters / backgrounds on titles that start with a…",
+      "tags": [],
+      "items": [
+        "Fixed wrong posters / backgrounds on titles that start with a provider tag such as \"4K-NF - ...\" or \"AMZ - ...\": the tag is no longer searched as a title. Old wrong answers are forgotten once and checked again quietly."
+      ]
+    },
+    {
       "v": "339",
       "date": "Dec 8, 2026",
       "title": "Android v339",
@@ -539,6 +2008,24 @@
       ]
     },
     {
+      "v": "337",
+      "date": "Dec 7, 2026",
+      "title": "Big Stalker / MAG portals open much faster after the first time (the…",
+      "tags": [],
+      "items": [
+        "Big Stalker / MAG portals open much faster after the first time (the channel list is kept for 6 hours), so Add a row to the Home page works at once. The message \"The coroutine scope left the composition\" no longer appears while a category loads. Choose a version now also finds copies whose title is written in another language (French, Spanish...). The phone Internet page has the big speed gauge like the TV."
+      ]
+    },
+    {
+      "v": "336",
+      "date": "Dec 7, 2026",
+      "title": "The version line now always shows the day the app was built (phone…",
+      "tags": [],
+      "items": [
+        "The version line now always shows the day the app was built (phone and TV Settings, and the update message). In the phone Live player the brightness bar is on the left and the volume bar on the right, like movies and series."
+      ]
+    },
+    {
       "v": "335",
       "date": "Dec 7, 2026",
       "title": "Android v335",
@@ -554,6 +2041,24 @@
       "tags": [],
       "items": [
         "Phone Settings are grouped like the TV (tap a group, Back returns). Live TV: Categories open in a big window with search; the Cast, Lock, Channels, Mini player and Picture size buttons sit bottom right. Cast list fix. Haptic vibration on every star and hold. Home no longer jumps when My List changes. Hide categories has a service drop-down. Adding a Home row takes you to Home. Stalker portals added on the TV show in the list."
+      ]
+    },
+    {
+      "v": "333",
+      "date": "Dec 7, 2026",
+      "title": "Phone: the Cast list now opens (it needed its own app look); Live TV…",
+      "tags": [],
+      "items": [
+        "Phone: the Cast list now opens (it needed its own app look); Live TV Categories open in a big centred window with a search box; in the Live player the Cast, Lock, Channels, Mini player and Picture size buttons sit at the bottom right; Hide categories has a service drop-down with every added service."
+      ]
+    },
+    {
+      "v": "332",
+      "date": "Dec 7, 2026",
+      "title": "A portal (Stalker / MAG) added on the TV is saved at once and shows…",
+      "tags": [],
+      "items": [
+        "A portal (Stalker / MAG) added on the TV is saved at once and shows in the services list and drop-downs (the check no longer holds the saving). One short vibration on every star tap and every hold-to-save, everywhere. The Home page no longer jumps a row when My List appears or changes. Phone Hide categories lists all services in a drop-down. Adding a Home row takes you to the Home page. The empty My List text now sits under the title inside the header. Not tested on a real device by the maker."
       ]
     },
     {
@@ -620,6 +2125,222 @@
       ]
     },
     {
+      "v": "309",
+      "date": "Dec 5, 2026",
+      "title": "The side menu of Live TV, Movies and Series now also has My List and…",
+      "tags": [],
+      "items": [
+        "The side menu of Live TV, Movies and Series now also has My List and Search, in the same order as the Cinema Premiere menu (Live TV, Movies, Series, My List, Sports, Search, Settings). They open the Cinema Premiere My List and Search pages; Back returns to where you were."
+      ]
+    },
+    {
+      "v": "308",
+      "date": "Dec 5, 2026",
+      "title": "The search boxes in Live TV, Movies and Series now open the Cinema…",
+      "tags": [],
+      "items": [
+        "The search boxes in Live TV, Movies and Series now open the Cinema Premiere keyboard window (English + Arabic, Done / Clear) instead of the TV keyboard, when the Settings switch \"Use the Cinema Premiere keyboard\" is on (default). Switch off = TV keyboard as before. Phones unchanged."
+      ]
+    },
+    {
+      "v": "307",
+      "date": "Dec 5, 2026",
+      "title": "Group B from Windows: Stalker / MAG portals now give Movies and…",
+      "tags": [],
+      "items": [
+        "Group B from Windows: Stalker / MAG portals now give Movies and Series too (sections, posters, details, seasons, episodes, play, download), not only Live TV. A portal is saved like an Xtream account, so it appears in the Live TV menu and in Settings > My TV services (Use) and Live TV, Movies and Series all come from it. Portals saved by older versions move to the services once. Not tested on a real portal with movies."
+      ]
+    },
+    {
+      "v": "306",
+      "date": "Dec 5, 2026",
+      "title": "Group A from Windows: an \"M3U link\" of the get.php kind (from the…",
+      "tags": [],
+      "items": [
+        "Group A from Windows: an \"M3U link\" of the get.php kind (from the provider's page or Add playlist) is checked and added as an Xtream account (Live TV, Movies and Series); if it is not an Xtream login the plain list stays. Plain lists get Copy address and Edit address (\"Address saved\"). Under the provider QR there is a note and the website to type the MAC Address and Device Key. Old lists that are really Xtream logins are converted once when Settings opens."
+      ]
+    },
+    {
+      "v": "305",
+      "date": "Dec 5, 2026",
+      "title": "The Arabic story on the Cinema Premiere movie / series page now uses…",
+      "tags": [],
+      "items": [
+        "The Arabic story on the Cinema Premiere movie / series page now uses the full width (same as the classic Series page), still right to left. The classic Movies / Series grids (and Favorites) now pick posters the same way as Cinema Premiere: a service picture is checked quietly against TVmaze / the movie database, and the checked poster wins."
+      ]
+    },
+    {
+      "v": "304",
+      "date": "Dec 5, 2026",
+      "title": "The notes about the phone page (same Wi-Fi) are translated in Arabic…",
+      "tags": [],
+      "items": [
+        "The notes about the phone page (same Wi-Fi) are translated in Arabic and German. On the Cinema Premiere movie / series page, a story the provider wrote in Arabic is shown in Arabic, aligned right to left (English stories stay as before)."
+      ]
+    },
+    {
+      "v": "303",
+      "date": "Dec 5, 2026",
+      "title": "Phone sign-in, Add a playlist and Send keys: the TV now hosts the…",
+      "tags": [],
+      "items": [
+        "Phone sign-in, Add a playlist and Send keys: the TV now hosts the page itself on your home Wi-Fi (QR opens http://<TV address>, phone and TV on the same Wi-Fi). No website and no online mailbox for these three windows; the server runs only while the window is open. Website buttons now open cinema-premiere-iptv.pages.dev; the provider (MAC address + Device Key) page is cinema-premiere-link.pages.dev/add."
+      ]
+    },
+    {
+      "v": "302",
+      "date": "Dec 5, 2026",
+      "title": "Titles with no movie-database number now ask the provider first (its…",
+      "tags": [],
+      "items": [
+        "Titles with no movie-database number now ask the provider first (its own tmdb_id), then name + year, so The Wishmas Tree and Wishmaster [IT] open the full Premiere page (Cast & Crew, More like this); scroll-up on a detail page always reaches the title (the stale 'restoring' flag only blocks for the first 2.5 s, then a last instant jump to the top)."
+      ]
+    },
+    {
+      "v": "301",
+      "date": "Dec 5, 2026",
+      "title": "Titles the provider sent WITHOUT a movie-database number (they…",
+      "tags": [],
+      "items": [
+        "Titles the provider sent WITHOUT a movie-database number (they showed only Play + description) are looked up by name + year when opened, so they get the full Premiere page (Cast & Crew, More like this) and the scroll-back-to-top works; Search lists up to 400 movies / 200 series (was 150 / 90) and no longer ranks tagged names (EN| FR|) behind untagged ones, so titles that only one service has are not cut off."
+      ]
+    },
+    {
+      "v": "300",
+      "date": "Dec 5, 2026",
+      "title": "Detail pages: Up from the buttons glides to the very top a second…",
+      "tags": [],
+      "items": [
+        "Detail pages: Up from the buttons glides to the very top a second time if the first glide stopped short (title always visible); backdrops from TMDB are always the sharp 1280-wide picture; My List keeps ONE saved order across movies and series (newest first), so a freshly added series/movie always shows first in the Home My List row."
+      ]
+    },
+    {
+      "v": "299",
+      "date": "Dec 5, 2026",
+      "title": "Search: an opened genre shows a dark see-through capsule with the…",
+      "tags": [],
+      "items": [
+        "Search: an opened genre shows a dark see-through capsule with the totals (N Movies - N TV Shows) next to its name; with the APP in Arabic the keyboard is the exact mirror of English (Right on the right edge does nothing, Left on the left edge leads to the results); Down from the suggestion chips always lands on the capsule that is highlighted."
+      ]
+    },
+    {
+      "v": "298",
+      "date": "Dec 5, 2026",
+      "title": "Search: Arabic keyboard: only the RIGHT edge column leads to the…",
+      "tags": [],
+      "items": [
+        "Search: Arabic keyboard: only the RIGHT edge column leads to the results (Right), Left on the left edge does nothing; an opened genre shows just its name at the top left (stays while you scroll), no capsules, movies and series in one list."
+      ]
+    },
+    {
+      "v": "297",
+      "date": "Dec 5, 2026",
+      "title": "Search: the chosen capsule is also ring-only while the highlight is…",
+      "tags": [],
+      "items": [
+        "Search: the chosen capsule is also ring-only while the highlight is on the suggestion chips (back to filled on the capsules / keyboard); Arabic keyboard: Right from the left-edge key now stays on the keyboard (it threw the highlight to the full-screen results), Left from that key goes to the results."
+      ]
+    },
+    {
+      "v": "296",
+      "date": "Dec 5, 2026",
+      "title": "Search fixes: Right from the keyboard goes back to the poster you…",
+      "tags": [],
+      "items": [
+        "Search fixes: Right from the keyboard goes back to the poster you left (it stopped working once you had scrolled down); Back from a title keeps the exact scroll place (no up/down flicker); Back from an opened genre goes straight to the full-screen genre cards (no keyboard flash)."
+      ]
+    },
+    {
+      "v": "295",
+      "date": "Dec 5, 2026",
+      "title": "Search: while the highlight is on the posters the chosen capsule (e.g",
+      "tags": [],
+      "items": [
+        "Search: while the highlight is on the posters the chosen capsule (e.g. Top Results) is only a white outline, the fill returns when you go back up. Detail pages (movie / series): backdrop only, order TMDB, then TVmaze (series), then the provider picture, then the other versions of the same title; the small poster only as the very last choice; the picture is decided first and shown once (no swap)."
+      ]
+    },
+    {
+      "v": "294",
+      "date": "Dec 5, 2026",
+      "title": "Search: Back from a title keeps the place - same poster (not the…",
+      "tags": [],
+      "items": [
+        "Search: Back from a title keeps the place - same poster (not the first capsule), shown fully with room above it; Back from an opened genre = the same genre card."
+      ]
+    },
+    {
+      "v": "293",
+      "date": "Dec 5, 2026",
+      "title": "Search genres (LG look): Right from the keyboard hides it and the…",
+      "tags": [],
+      "items": [
+        "Search genres (LG look): Right from the keyboard hides it and the genre cards fill the screen (4 per row, centred, recent chips on top); Left from the first card or Back brings the keyboard back; an opened genre shows the same big poster cards as the results (6 per row, name + year), Left from the first column or Back returns to the same genre card."
+      ]
+    },
+    {
+      "v": "292",
+      "date": "Dec 5, 2026",
+      "title": "Search results (LG look): big poster cards, 6 per row, centred with…",
+      "tags": [],
+      "items": [
+        "Search results (LG look): big poster cards, 6 per row, centred with equal space left and right, up to 240 results; name + year under each poster (up to 3 lines); Cast & Crew = round photo + name only; suggestion chips and the capsule bar centred."
+      ]
+    },
+    {
+      "v": "291",
+      "date": "Dec 5, 2026",
+      "title": "Live TV: the channel list is as compact as the groups list; Movies /…",
+      "tags": [],
+      "items": [
+        "Live TV: the channel list is as compact as the groups list; Movies / Series: coming from the other section lands straight on the first category, no stop on the search box."
+      ]
+    },
+    {
+      "v": "290",
+      "date": "Dec 5, 2026",
+      "title": "Movies / Series: much smaller writing under each poster; Live TV…",
+      "tags": [],
+      "items": [
+        "Movies / Series: much smaller writing under each poster; Live TV groups are as compact as the sections; the title counts no longer go back to 0 when the service answers with an empty list."
+      ]
+    },
+    {
+      "v": "289",
+      "date": "Dec 5, 2026",
+      "title": "Series pictures: TVmaze is asked first for the poster and the…",
+      "tags": [],
+      "items": [
+        "Series pictures: TVmaze is asked first for the poster and the background, then TMDB, then your service. The series page also asks again once if the service was slow."
+      ]
+    },
+    {
+      "v": "287",
+      "date": "Dec 5, 2026",
+      "title": "Movies / Series: the highlight no longer flashes on the search box…",
+      "tags": [],
+      "items": [
+        "Movies / Series: the highlight no longer flashes on the search box when you go to the posters or back to the sections; sections are smaller and tighter, with the same big posters beside them; the title count of every section shows again after you add a server; movies with a tag like \"MULTI|\" get their background picture, and a slow first load of a movie page tries again."
+      ]
+    },
+    {
+      "v": "286",
+      "date": "Dec 5, 2026",
+      "title": "Movies / Series full screen: the screen name comes first (Movies |…",
+      "tags": [],
+      "items": [
+        "Movies / Series full screen: the screen name comes first (Movies | Box Office Movies 2025), 6 big rounded posters per row with the name and year underneath, no light panel. The highlight goes straight to the first poster on Right, and back to the same section on Left - no jumping through the search box."
+      ]
+    },
+    {
+      "v": "285",
+      "date": "Dec 5, 2026",
+      "title": "Movies / Series: press Right from the sections and ALL the posters…",
+      "tags": [],
+      "items": [
+        "Movies / Series: press Right from the sections and ALL the posters fill the screen (a gold line + the section name on top, the search after the name); Left on the first column brings the sections back, Left again opens the side menu. Arabic: the dark fade now sits on the right in every section, a long English description reads left to right (Arabic right to left), people show the word عنواناً + number."
+      ]
+    },
+    {
       "v": "284",
       "date": "Dec 1, 2026",
       "title": "Arabic and German, new Search",
@@ -629,12 +2350,399 @@
       ]
     },
     {
+      "v": "283",
+      "date": "Nov 30, 2026",
+      "title": "Home: the first page is the featured title only (as tall as the…",
+      "tags": [],
+      "items": [
+        "Home: the first page is the featured title only (as tall as the screen, so the poster shows whole; Continue watching appears when you scroll down). Under a person: just \"Titles\" and the number (Arabic: the number on the right, no dot)."
+      ]
+    },
+    {
+      "v": "282",
+      "date": "Nov 30, 2026",
+      "title": "Home: the side menu no longer gets stuck open and Up / Down no…",
+      "tags": [],
+      "items": [
+        "Home: the side menu no longer gets stuck open and Up / Down no longer bounce after closing it (the late highlight asks stop as soon as you press a key or open the menu again)."
+      ]
+    },
+    {
+      "v": "281",
+      "date": "Nov 30, 2026",
+      "title": "Home in Arabic: closing the side menu gives the highlight back to…",
+      "tags": [],
+      "items": [
+        "Home in Arabic: closing the side menu gives the highlight back to the first card of the row it was opened from (My List, Top 10, ...)."
+      ]
+    },
+    {
+      "v": "280",
+      "date": "Nov 30, 2026",
+      "title": "Search in the Apple TV way: type, then press Right - the keyboard…",
+      "tags": [],
+      "items": [
+        "Search in the Apple TV way: type, then press Right - the keyboard slides away and one big results grid shows suggested searches (one scrolling row), the Top Results / Movies / TV Shows / Cast & Crew pills and the results as cards. Going down scrolls the first two rows away, going up brings them back. Left from the first column (or Back) brings the keyboard back. The keyboard's last keys are far apart."
+      ]
+    },
+    {
+      "v": "279",
+      "date": "Nov 30, 2026",
+      "title": "Home in Arabic: on card number 1 of a row (Top 10 ...) Right opens…",
+      "tags": [],
+      "items": [
+        "Home in Arabic: on card number 1 of a row (Top 10 ...) Right opens the side menu and Left brings the highlight back to that same card; on any other card the key just moves along the row (the same as English)."
+      ]
+    },
+    {
+      "v": "278",
+      "date": "Nov 30, 2026",
+      "title": "Home: closing the side menu gives the highlight back to the card it…",
+      "tags": [],
+      "items": [
+        "Home: closing the side menu gives the highlight back to the card it left (the first card of the row, next to the menu in Arabic). Speed: the background read of the saved Actors list waits until the remote has been still and runs at low priority."
+      ]
+    },
+    {
+      "v": "277",
+      "date": "Nov 30, 2026",
+      "title": "Support email is cinemapremiereiptv@gmail.com",
+      "tags": [],
+      "items": [
+        "Support email is cinemapremiereiptv@gmail.com. Weather: the icon follows the temperature. Search: the picture at the top fades from the correct side in Arabic. Home in Arabic: the side menu opens from the first card of a row and you come back to that same first card. The Actors list is read from the device before the page opens, so it shows its full number at once; genre totals wait for the other accounts' index so a finished total is saved as finished."
+      ]
+    },
+    {
+      "v": "276",
+      "date": "Nov 30, 2026",
+      "title": "Settings: Language is the first category, all categories are a…",
+      "tags": [],
+      "items": [
+        "Settings: Language is the first category, all categories are a little closer together (every language), and going back into a category returns to the card you were on. Weather: the C / F letter stays next to the number in Arabic. The technical support window fits one page in Arabic / German. Names under posters have more room below the highlight. The Home menu hint arrow points to the right in Arabic."
+      ]
+    },
+    {
+      "v": "275",
+      "date": "Nov 30, 2026",
+      "title": "Arabic: the side menus are back on the right (Settings list, Live /…",
+      "tags": [],
+      "items": [
+        "Arabic: the side menus are back on the right (Settings list, Live / Movies / Series menu, Home menu) and their dark fade now runs away from the right edge; the small hint arrow of the Home menu is on the right too."
+      ]
+    },
+    {
+      "v": "274",
+      "date": "Nov 30, 2026",
+      "title": "Arabic: the side menus (Settings group list, Home menu, the menu of…",
+      "tags": [],
+      "items": [
+        "Arabic: the side menus (Settings group list, Home menu, the menu of Live TV / Movies / Series) stay on the left like in English, with the same width and fade; the settings categories are a little closer together; the TMDB / OMDb cards use the same sentences and ticked chips as Windows; Arabic paragraphs no longer overlap."
+      ]
+    },
+    {
+      "v": "273",
+      "date": "Nov 30, 2026",
+      "title": "Arabic: the Home top bar highlight follows the selected button…",
+      "tags": [],
+      "items": [
+        "Arabic: the Home top bar highlight follows the selected button, \"Cinema Premiere\" reads in the right order, and in Settings the highlight moves right to left (entering a group lands on the first item at the right)."
+      ]
+    },
+    {
+      "v": "272",
+      "date": "Nov 30, 2026",
+      "title": "Arabic polish: Arabic text is drawn a little smaller so the layouts…",
+      "tags": [],
+      "items": [
+        "Arabic polish: Arabic text is drawn a little smaller so the layouts keep their shape, the Top 10 numbers show again behind the posters, the app name stays Cinema Premiere in every language, the Arabic wording follows the Windows translation file, and Arabic loads faster."
+      ]
+    },
+    {
+      "v": "271",
+      "date": "Nov 29, 2026",
+      "title": "Arabic and German",
+      "tags": [],
+      "items": [
+        "Arabic and German. Settings > Language (also on the phone) switches the whole app at once: every menu, setting, button, message and dialog. Arabic is right-to-left with the Cairo font, the same wording as the Windows app. Channel, movie and series names stay as your provider sends them."
+      ]
+    },
+    {
+      "v": "270",
+      "date": "Nov 29, 2026",
+      "title": "A Stalker / MAG portal is always added to My TV services (if it does…",
+      "tags": [],
+      "items": [
+        "A Stalker / MAG portal is always added to My TV services (if it does not answer, you are told and can press Edit). The in-use row no longer jumps (In use sits beside the name, the details stay on one line). In Search, Down from a pill goes through the suggestions row by row and then to the movie row; Up goes back the same way."
+      ]
+    },
+    {
+      "v": "269",
+      "date": "Nov 29, 2026",
+      "title": "Stalker / MAG can be added with your phone: scan the QR code, pick…",
+      "tags": [],
+      "items": [
+        "Stalker / MAG can be added with your phone: scan the QR code, pick the Stalker / MAG tab, type the portal address, MAC and device. Pressing the TMDB / OMDb key box now opens its own small typing window instead of jumping to My TV services."
+      ]
+    },
+    {
+      "v": "268",
+      "date": "Nov 29, 2026",
+      "title": "The TMDB / OMDb key cards in Settings > Content & search are…",
+      "tags": [],
+      "items": [
+        "The TMDB / OMDb key cards in Settings > Content & search are redesigned to be compact: title and status on one line, one short line of text, the three steps side by side, the sign-up buttons in one row, and the key box with Check and save / From phone / Remove key in one row."
+      ]
+    },
+    {
+      "v": "267",
+      "date": "Nov 29, 2026",
+      "title": "Search remembers the exact poster, person and suggestion: Down from…",
+      "tags": [],
+      "items": [
+        "Search remembers the exact poster, person and suggestion: Down from the Movies / TV Shows / Cast & Crew pill goes to the poster (or person) you were last on in that tab, Back from a title returns to that poster, that person or that suggestion (never the letter a), and the pill shows a gold ring while the highlight is on it."
+      ]
+    },
+    {
+      "v": "266",
+      "date": "Nov 29, 2026",
+      "title": "Search remembers where you were: Back from a title returns to the…",
+      "tags": [],
+      "items": [
+        "Search remembers where you were: Back from a title returns to the same poster (genre pages and typed results), Back from a genre's titles returns to the same genre card, Back from the results goes to the keyboard key you were on (not the letter a), and Up from the posters always goes to the pill of the tab you are in (Movies stays Movies, TV Shows stays TV Shows, Cast & Crew stays Cast & Crew). Includes the v265 changes."
+      ]
+    },
+    {
+      "v": "265",
+      "date": "Nov 29, 2026",
+      "title": "Buttons are words only (Edit, Remove, Save, Save only, Save name…",
+      "tags": [],
+      "items": [
+        "Buttons are words only (Edit, Remove, Save, Save only, Save name, Save account, Reload now, Telegram support, Write an email, and no tag icon on the main account name); the phone can add an M3U playlist from a file on the phone; series cards ask for a series picture (never a same-named film) and season cards like \"Name 3\" / \"3 Name\" / \"Name 1&2\" find their series; the phone player has Back 10 / Forward 10, Lock, Brightness (slide on the left edge) and a Mini player."
+      ]
+    },
+    {
+      "v": "264",
+      "date": "Nov 29, 2026",
+      "title": "Genre pages for series use the TVmaze second look (Black Mirror…",
+      "tags": [],
+      "items": [
+        "Genre pages for series use the TVmaze second look (Black Mirror leaves Horror, Better Call Saul leaves Romance), and the phone Settings now has the cards the TV got in v261-v263: your own TMDB / OMDb keys, Stalker / MAG portals and the Legal Disclaimer."
+      ]
+    },
+    {
+      "v": "263",
+      "date": "Nov 29, 2026",
+      "title": "Stalker / MAG portal (Live TV only): Settings > My TV services > Add…",
+      "tags": [],
+      "items": [
+        "Stalker / MAG portal (Live TV only): Settings > My TV services > Add with the remote now has a third choice, Stalker / MAG. Type the portal address, the MAC address and pick the device (Auto / MAG250 / MAG254 / MAG322 / MAG424); the portal is checked before it is saved. A saved portal appears in Live TV with its own channel groups, next to your other lists, and each channel asks the portal for a fresh link every time it opens."
+      ]
+    },
+    {
+      "v": "262",
+      "date": "Nov 29, 2026",
+      "title": "Welcome screen, key push from a phone, password eye",
+      "tags": [],
+      "items": [
+        "Welcome screen, key push from a phone, password eye. (1) A brand-new TV install (nothing set up) opens a Welcome screen first: pick Classic, Premiere or Gallery (Barcelona Night / Real Madrid / Eagle Lake), then Start watching or I have an IPTV account - sign in. People who already have a service never see it; phones do not get it. (2) Settings > Content & search: \"Send the key from your phone\" shows a QR code; scan it, paste the TMDB and / or OMDb key on the phone and it arrives on the TV, which tests it before keeping it. (3) Every password box has a Show / Hide button. (4) After \"Remove my key\" the highlight stays in the card."
+      ]
+    },
+    {
+      "v": "261",
+      "date": "Nov 29, 2026",
+      "title": "Your own keys and the Legal card: Settings > Content & search now…",
+      "tags": [],
+      "items": [
+        "Your own keys and the Legal card: Settings > Content & search now starts with two cards, \"Movie & Series info\" (TMDB) and \"IMDb scores\" (OMDb). The app keeps working with its shared keys; anyone can add a free key of their own. A key is tested online before it is saved, stays only on this device, is shown only as dots and can be removed. Settings > Help & about has a Legal Disclaimer card."
+      ]
+    },
+    {
+      "v": "260",
+      "date": "Nov 29, 2026",
+      "title": "Pictures and polish: backdrops fill any screen and sit high so faces…",
+      "tags": [],
+      "items": [
+        "Pictures and polish: backdrops fill any screen and sit high so faces stay in view; More info shows the same picture as the banner or card it came from, with a sharper copy arriving quietly later; bigger picture cache; genre pages keep a movie only when the genre is one of its first two genres; series cards with a season number first or last find their show; the title logo falls back to a language-free one. New Download button on movie pages (never series): a window shows the quality, exact size, where it is saved and the free space; the file is saved in Downloads / Cinema Premiere."
+      ]
+    },
+    {
+      "v": "259",
+      "date": "Nov 29, 2026",
+      "title": "Search, Apple TV style: when Search opens it shows the Genre cards…",
+      "tags": [],
+      "items": [
+        "Search, Apple TV style: when Search opens it shows the Genre cards right away (scroll up / down) with your recent searches on top; a genre opens its movies and TV shows with the info and picture of the highlighted title; once you type, category pills appear - Top Results, Movies, TV Shows, Cast & Crew."
+      ]
+    },
+    {
+      "v": "258",
+      "date": "Nov 29, 2026",
+      "title": "Parental control: the highlight stays in Parental control after…",
+      "tags": [],
+      "items": [
+        "Parental control: the highlight stays in Parental control after turning protection on or changing anything (it no longer jumps to the first Settings group); the envelope icon is gone from the Recovery e-mail row."
+      ]
+    },
+    {
+      "v": "257",
+      "date": "Nov 29, 2026",
+      "title": "Parental control page: while protection is OFF it shows only the…",
+      "tags": [],
+      "items": [
+        "Parental control page: while protection is OFF it shows only the first stage (status + Set a PIN / Turn on protection); the sub menus (change PIN, e-mail, protected content, age limit) appear only while it is ON (Protected). Turning it off goes back to the first stage."
+      ]
+    },
+    {
+      "v": "256",
+      "date": "Nov 29, 2026",
+      "title": "Parental control: the age limit is a row of capsules (No limit / Up…",
+      "tags": [],
+      "items": [
+        "Parental control: the age limit is a row of capsules (No limit / Up to PG / Up to PG-13 / Up to R), the chosen one filled."
+      ]
+    },
+    {
+      "v": "255",
+      "date": "Nov 29, 2026",
+      "title": "Parental control: readable e-mail box, always 6 PIN dots and the 6th…",
+      "tags": [],
+      "items": [
+        "Parental control: readable e-mail box, always 6 PIN dots and the 6th digit moves to OK, turning protection OFF asks for the PIN, the \"no recovery e-mail\" window explains how to start again."
+      ]
+    },
+    {
+      "v": "254",
+      "date": "Nov 29, 2026",
+      "title": "My List row on the Home: removing titles no longer makes the…",
+      "tags": [],
+      "items": [
+        "My List row on the Home: removing titles no longer makes the highlight jump between cards; it stays in the same slot and the next card slides into it."
+      ]
+    },
+    {
+      "v": "253",
+      "date": "Nov 29, 2026",
+      "title": "Search: the results are ONE row (highlighted poster never cut off)…",
+      "tags": [],
+      "items": [
+        "Search: the results are ONE row (highlighted poster never cut off), Back from a result returns to the same poster (not the letter A). Parental control page shows (v251 fix: it showed About) and the PIN windows start empty (v252 fix)."
+      ]
+    },
+    {
+      "v": "250",
+      "date": "Nov 29, 2026",
+      "title": "Parental control (like the Windows app): Settings > Parental control",
+      "tags": [],
+      "items": [
+        "Parental control (like the Windows app): Settings > Parental control. PIN (4-6 digits), adult categories + your own words hidden or locked in Live TV, Movies, Series and Search, age limit before Watch now, Settings asks for the PIN only while protection is ON, recovery e-mail with a 6-digit code. Off until a PIN is set."
+      ]
+    },
+    {
+      "v": "249",
+      "date": "Nov 29, 2026",
+      "title": "Actors search window has its own keyboard (no TV keyboard); the…",
+      "tags": [],
+      "items": [
+        "Actors search window has its own keyboard (no TV keyboard); the sticky-bar photo is removed."
+      ]
+    },
+    {
+      "v": "248",
+      "date": "Nov 28, 2026",
+      "title": "My List row: when you remove a poster the highlight stays in its…",
+      "tags": [],
+      "items": [
+        "My List row: when you remove a poster the highlight stays in its place and the next poster slides into it."
+      ]
+    },
+    {
+      "v": "247",
+      "date": "Nov 28, 2026",
+      "title": "Actors and Directors search: Back from an actor keeps your results…",
+      "tags": [],
+      "items": [
+        "Actors and Directors search: Back from an actor keeps your results, and Back clears the search to show everyone."
+      ]
+    },
+    {
+      "v": "246",
+      "date": "Nov 28, 2026",
+      "title": "The exit window now has the Cinema Premiere look on every theme",
+      "tags": [],
+      "items": [
+        "The exit window now has the Cinema Premiere look on every theme."
+      ]
+    },
+    {
+      "v": "245",
+      "date": "Nov 28, 2026",
+      "title": "Actor photo on person pages, wrong provider posters replaced…",
+      "tags": [],
+      "items": [
+        "Actor photo on person pages, wrong provider posters replaced quietly, Live rows on the Home show at once."
+      ]
+    },
+    {
+      "v": "244",
+      "date": "Nov 28, 2026",
+      "title": "Hide / Add Home rows open as pages like Hide categories (provider…",
+      "tags": [],
+      "items": [
+        "Hide / Add Home rows open as pages like Hide categories (provider categories load), Cinema Premiere exit window, working search icon on the Actors page."
+      ]
+    },
+    {
+      "v": "243",
+      "date": "Nov 28, 2026",
+      "title": "My List keeps the highlight after a removal, cast ring, compact…",
+      "tags": [],
+      "items": [
+        "My List keeps the highlight after a removal, cast ring, compact Home-row settings with every TV service, round search icon on the Actors page."
+      ]
+    },
+    {
+      "v": "242",
+      "date": "Nov 28, 2026",
+      "title": "My List (top bar, menu, Home row, page, stars), clickable cast and…",
+      "tags": [],
+      "items": [
+        "My List (top bar, menu, Home row, page, stars), clickable cast and actor search, Hide / Add a Home row, no Tonight's Pick."
+      ]
+    },
+    {
       "v": "241",
       "date": "Nov 28, 2026",
       "title": "Smooth Live TV grid scrolling, new Search look, and fixes",
       "tags": [],
       "items": [
         "Smooth Live TV grid scrolling, new Search look, and fixes."
+      ]
+    },
+    {
+      "v": "240",
+      "date": "Nov 28, 2026",
+      "title": "Live TV grid: the page lands on the next row at once, and scrolling…",
+      "tags": [],
+      "items": [
+        "Live TV grid: the page lands on the next row at once, and scrolling with the guide on is smoother."
+      ]
+    },
+    {
+      "v": "239",
+      "date": "Nov 28, 2026",
+      "title": "Search: time and genre now sit on a second row under the capsule…",
+      "tags": [],
+      "items": [
+        "Search: time and genre now sit on a second row under the capsule, rating and year."
+      ]
+    },
+    {
+      "v": "238",
+      "date": "Nov 28, 2026",
+      "title": "Search: the picture of the highlighted title now fills the top right…",
+      "tags": [],
+      "items": [
+        "Search: the picture of the highlighted title now fills the top right corner edge to edge and fades into the page; the story text is removed."
       ]
     },
     {
@@ -2212,6 +4320,61 @@
     }
   ],
   "windows": [
+    {
+      "v": "1.104.0",
+      "date": "Dec 25, 2026",
+      "title": "One movie or series = one card in Search and in every lis…",
+      "tags": [],
+      "items": [
+        "One movie or series = one card in Search and in every list, even when the service labels its copies differently. \"Versions available\" on the title page lets you choose a copy.",
+        "A title without a picture gets a Cinema Premiere poster with its name; a real poster takes its place as soon as one is found.",
+        "The numbers on genre pages are saved for each service and no longer count up when you switch.",
+        "Choose the app language on the welcome screen. \"Switch account\" is in the side menu too.",
+        "Weather, clock and date always use the digits 0-9."
+      ]
+    },
+    {
+      "v": "1.103.0",
+      "date": "Dec 25, 2026",
+      "title": "Each service now also keeps its own favorite channels, re…",
+      "tags": [],
+      "items": [
+        "Each service now also keeps its own favorite channels, recently watched channels and the place where you stopped.",
+        "Editing the address or username of a service keeps its history, favorites and Home rows.",
+        "A title your service does not send now shows a clear message instead of \"Loading\" without an end.",
+        "The clock at the top always fits on the screen, in every language. Texts about several services at once are gone."
+      ]
+    },
+    {
+      "v": "1.102.0",
+      "date": "Dec 25, 2026",
+      "title": "Switching service now refreshes every screen: Home, Live …",
+      "tags": [],
+      "items": [
+        "Switching service now refreshes every screen: Home, Live TV, Movies, Series, Search and Actors only show titles of the service in use.",
+        "Saved genre, collection and Actors pages open at once after a restart, without a loading message.",
+        "Switching services many times no longer uses more and more memory. More messages follow the app language."
+      ]
+    },
+    {
+      "v": "1.101.0",
+      "date": "Dec 25, 2026",
+      "title": "Each service keeps its own saved Home, lists, Continue wa…",
+      "tags": [],
+      "items": [
+        "Each service keeps its own saved Home, lists, Continue watching, favorites and My List. Switching back to a service shows its Home at once.",
+        "New small round switch button (two arrows) next to the Cinema Premiere name on Home and Search, and in Live TV, Movies and Series. It appears only when you have two or more services; a gold dot marks the one in use."
+      ]
+    },
+    {
+      "v": "1.100.0",
+      "date": "Dec 25, 2026",
+      "title": "One service at a time: Home, Search and the versions wind…",
+      "tags": [],
+      "items": [
+        "One service at a time: Home, Search and the versions window show only the service you are using. The service menu in Movies and Series now switches the whole app."
+      ]
+    },
     {
       "v": "1.99.3",
       "date": "Dec 13, 2026",
