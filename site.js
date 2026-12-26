@@ -97,10 +97,11 @@ function epg(){if(!base){base=new Date();base.setMinutes(base.getMinutes()<30?0:
   var p=$(".pin3"),lw=innerWidth<=600?104:150;p.style.insetInlineStart="calc("+lw+"px + (100% - "+lw+"px)*"+pc(now)/100+")";
   sc=$(".eg");sc.scrollLeft=keep===null?(sc.scrollWidth-sc.clientWidth)*(root.dir==="rtl"?-1:1)*(innerWidth<=600?.36:.3):keep;info()}
 function prog(r,i){return r===1?[F.golden[0],F.meridian[0],F.atlas[0],F.harbor[0]][i]:t("p"+PG[r][i])}
-function info(){var b=$('[data-id="'+sel+'"]');if(!b)return;var r=+sel.split("-")[0],i=+sel.split("-")[1],st=b.dataset.st,k=r===1?["golden","meridian","atlas","harbor"][i]:CH[r][3],go=st==="past"?"e_catch":st==="now"?"e_over":"e_later";
-  $(".et").innerHTML='<img src="'+art(k,"w")+'" alt=""><div class="ei"><div>'+(recs[sel]?'<span class="rec">'+t("e_rec")+"</span>":"")+"<b>"+esc(prog(r,i))+"</b>"+CH[r][1]+", "+t("e_"+st)+'</div><div class="row">'+(st==="now"?'<button class="btn line" id="rb">'+t(recs[sel]?"e_stop":"e_record")+"</button>":"")+(st==="next"?"":'<a class="btn gold" href="#download">'+t(go)+"</a>")+"</div></div>";
+var play="",pt=0;setInterval(function(){if(!play||document.hidden)return;pt++;var e=$("#ptm");if(e){e.textContent=hms(pt);$("#pbar").style.transform="scaleX("+Math.min(1,.004+pt/600)+")"}},1000);
+function info(){var b=$('[data-id="'+sel+'"]');if(!b)return;var r=+sel.split("-")[0],i=+sel.split("-")[1],st=b.dataset.st,k=r===1?["golden","meridian","atlas","harbor"][i]:CH[r][3],on=play===sel,go=st==="past"?"e_catch":st==="now"?"e_over":"e_later";
+  $(".et").innerHTML='<img src="'+art(k,"w")+'" alt=""><div class="ei"><div>'+(recs[sel]?'<span class="rec">'+t("e_rec")+"</span>":"")+(on?'<span class="ply" role="status">'+t("e_from")+' <time id="ptm" dir="ltr">'+hms(pt)+"</time></span>":"")+"<b>"+esc(prog(r,i))+"</b>"+CH[r][1]+", "+t("e_"+st)+'</div><div class="row">'+(st==="now"?'<button class="btn line" id="rb">'+t(recs[sel]?"e_stop":"e_record")+"</button>":"")+(st==="next"?"":'<button class="btn gold" id="pb">'+t(on?(st==="now"?"e_live":"e_end"):go)+"</button>")+"</div></div>"+(on?'<i class="pbar"><i id="pbar" style="transform:scaleX('+Math.min(1,.004+pt/600)+')"></i></i>':"");$(".et").classList.toggle("playing",on);var y=$("#pb");if(y)y.onclick=function(){play=on?"":sel;pt=0;info();$("#pb").focus({preventScroll:true})};
   var x=$("#rb");if(x)x.onclick=function(){recs[sel]=!recs[sel];epg();$("#rb").focus()}}
-$("#epg").addEventListener("click",function(e){var b=e.target.closest("[data-id]");if(!b)return;sel=b.dataset.id;epg();$('[data-id="'+sel+'"]').focus({preventScroll:true})});
+$("#epg").addEventListener("click",function(e){var b=e.target.closest("[data-id]");if(!b)return;if(sel!==b.dataset.id)play="";sel=b.dataset.id;epg();$('[data-id="'+sel+'"]').focus({preventScroll:true})});
 
 /* ---------- match clock ---------- */
 var sec=67*60+12,g1=2;setInterval(function(){if(document.hidden)return;sec++;$("#clk").textContent=Math.floor(sec/60)+":"+("0"+sec%60).slice(-2)},1000);
@@ -145,12 +146,12 @@ fetch(U+"history.json",{cache:"no-store"}).then(function(r){return r.json()}).th
 function drawV(){if(!vd)return;var a=vd.android||{},w=vd.windows||{};$("#vnow").innerHTML=[["Android",a],["Windows",w]].filter(function(x){return x[1].version}).map(function(x){return'<span><bdi>'+x[0]+" "+esc(x[1].version)+"</bdi><small>"+esc(fd(x[1].updated||vd.updated))+"</small></span>"}).join("");$("#vbox").hidden=false}
 fetch(U+"version.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){vd=d;if(d.android&&d.android.version)pub.a=d.android.version;if(d.windows&&d.windows.version)pub.w=d.windows.version;feats();drawV()}).catch(function(){});
 /* MUST STAY (owner, Dec 11 2026): the total counts EVERY release from the very first to the newest - it reads all pages */
-var total=0,live=false;function cnt(){if(total>0){$("#s-dl").textContent=total.toLocaleString(LOC[lang])+(live?"":"+");$("#cnt").hidden=false}}
+var total=0,dA=0,dW=0,live=false;function cnt(){if(total>0){[["#s-dl",total],["#s-dla",dA],["#s-dlw",dW]].forEach(function(x){$(x[0]).textContent=x[1].toLocaleString(LOC[lang])+(live?"":"+")});$("#cnt").hidden=false}}
 /* Both websites must show the SAME total (owner, Dec 25 2026): live from GitHub; if GitHub refuses, the shared downloads.json
    (tools/count-downloads.js) with a "+". Never a number saved in the visitor's browser: each site kept its own old one. */
-(function(){var file=fetch(U+"downloads.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){return+d.total||0}).catch(function(){return 0});
-function load(pg,n){return fetch("https://api.github.com/repos/danramzi-eagle5871/dans-iptv/releases?per_page=100&page="+pg,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(rel){rel.forEach(function(x){(x.assets||[]).forEach(function(f){if(/\.(exe|apk)$/i.test(f.name))n+=f.download_count})});return rel.length>=100&&pg<30?load(pg+1,n):n})}
-load(1,0).then(function(n){live=true;return file.then(function(f){return Math.max(n,f)})},function(){return file}).then(function(n){total=n;cnt()})})();
+(function(){var file=fetch(U+"downloads.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){return[+d.android||0,+d.windows||0]}).catch(function(){return[0,0]});
+function load(pg,n){return fetch("https://api.github.com/repos/danramzi-eagle5871/dans-iptv/releases?per_page=100&page="+pg,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(rel){rel.forEach(function(x){(x.assets||[]).forEach(function(f){if(/\.apk$/i.test(f.name))n[0]+=f.download_count;else if(/\.exe$/i.test(f.name))n[1]+=f.download_count})});return rel.length>=100&&pg<30?load(pg+1,n):n})}
+load(1,[0,0]).then(function(n){live=true;return file.then(function(f){return[Math.max(n[0],f[0]),Math.max(n[1],f[1])]})},function(){return file}).then(function(n){dA=n[0];dW=n[1];total=dA+dW;cnt()})})();
 
 /* ---------- copy, form, menu ---------- */
 $("#copy").onclick=function(){var s=$("#copied");function done(o){s.textContent=t(o?"g_ok":"g_copy");setTimeout(function(){s.textContent=t("g_copy")},2200)}if(navigator.clipboard)navigator.clipboard.writeText("7954037").then(function(){done(1)},function(){done(0)});else done(0)};

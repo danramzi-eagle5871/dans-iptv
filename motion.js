@@ -85,5 +85,5 @@ var lk=$("#lock"),lx=Sparks(lk);document.addEventListener("unlock",function(){lx
 /* ---------- download: sparks over the shield, code like a flap board, counter runs up ---------- */
 Sparks($(".gbg"),40);
 var cp=$("#copy");seen(cp,function(){$$("span",cp).forEach(function(s,i){var end=s.textContent,n=5+i*3,iv=setInterval(function(){n--;s.textContent=n>0?Math.random()*10|0:end;s.classList.remove("fl1");s.offsetWidth;s.classList.add("fl1");if(n<=0)clearInterval(iv)},75)})},.6);
-var cn=$("#cnt");seen(cn,function(){var s=$("#s-dl"),full=s.textContent,n=+full.replace(/\D/g,""),t0=0;if(!n)return;requestAnimationFrame(function f(t){t0=t0||t;var q=cl((t-t0)/1600);if(q<1){s.textContent=Math.round(n*out(q)).toLocaleString(R.lang==="ar"?"ar-u-nu-latn":R.lang);requestAnimationFrame(f)}else s.textContent=full})},.6);
+$$("#cnt b").forEach(function(s){seen(s,function(){var full=s.textContent,n=+full.replace(/\D/g,""),t0=0;if(!n)return;requestAnimationFrame(function f(t){t0=t0||t;var q=cl((t-t0)/1600);if(q<1){s.textContent=Math.round(n*out(q)).toLocaleString(R.lang==="ar"?"ar-u-nu-latn":R.lang);requestAnimationFrame(f)}else s.textContent=full})},.6)});
 })();

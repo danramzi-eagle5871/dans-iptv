@@ -230,3 +230,14 @@ footer{padding:90px 0 60px;background:linear-gradient(transparent,#03050b)}.ft>i
 @media(min-width:601px) and (max-width:960px){.d-tv{grid-column:1/13}.d-pc{grid-column:13/20}.d-ph{grid-column:20/25}}
 .vb{margin:0 0 18px}.vb b{display:block;color:var(--gold-3)}
 #vnow span{display:flex;gap:14px;align-items:baseline}#vnow bdi{min-width:9em}#vnow small{color:var(--mute);font-size:14.5px}
+/* a button is never narrower than its words (overflow:hidden for the shine would let it shrink) */
+.btn{flex-shrink:0;max-width:100%}.hero-s .btn{flex-shrink:0;flex-basis:auto}
+.ei .ply{color:var(--gold-3);font-weight:700}.ei .ply time{font-variant-numeric:tabular-nums;margin-inline-start:8px;color:#fff}
+.et img{transition:filter .8s}.et.playing img{filter:brightness(1.18) saturate(1.1)}
+.pbar{position:absolute;z-index:2;inset:auto 0 0;height:4px;background:#ffffff30}.pbar i{display:block;height:100%;background:var(--gold-5);transform-origin:0 50%;transition:transform 1s linear}[dir=rtl] .pbar i{transform-origin:100% 50%}
+.cnt2{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 34px;margin-top:8px;color:var(--mute)}.cnt2 b{font:700 22px var(--disp);color:var(--text);margin-inline-start:6px}
+.hl summary span{min-width:0;overflow-wrap:anywhere}
+@media(max-width:360px){.d-tv{grid-column:1/16}.d-ph{grid-column:16/25}.d-ph .pp{padding-inline:7px}.hl summary{gap:10px}}
+@media(max-width:360px){.devs{column-gap:8px}.d-ph .pp b{font-size:9px}figcaption{font-size:12.5px;white-space:normal}.hl summary{grid-template-columns:auto minmax(0,1fr) auto}.hl summary small{font-size:12px}}
+.et{height:auto;min-height:270px}@media(max-width:600px){.et{min-height:240px}}.ei{padding-top:20px}.ei .rec{margin-inline-end:16px}.ei .rec,.ei .ply{display:inline-block}
+.hg>*,.ug>*,.fg>*{min-width:0}@media(max-width:360px){.seg{flex-wrap:wrap}.seg button{padding-inline:8px;font-size:14px}}
