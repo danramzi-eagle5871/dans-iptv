@@ -4321,6 +4321,54 @@
   ],
   "windows": [
     {
+      "v": "1.108.0",
+      "date": "Dec 26, 2026",
+      "title": "Sleep timer: a clock button in the player",
+      "tags": [],
+      "items": [
+        "Sleep timer: a clock button in the player. Stop after 15 to 120 minutes, or at the end of the episode or movie. The sound goes down slowly and your place is saved.",
+        "Stream info: a small \"i\" button shows picture size, format, sound, speed and whether the connection is good.",
+        "Online subtitles now show every language found, each with its number, whatever language the app is in.",
+        "Subtitle delay: words too early or too late? Move them while you watch. It is remembered for that title.",
+        "Skip intro, Skip recap and Skip credits, for titles whose times are known. Choose Off, Show button or Skip automatically in Settings > Playback.",
+        "Subtitles inside a video stay in step after you jump forward or resume.",
+        "Continue watching on Home is up to date right after you finish an episode."
+      ]
+    },
+    {
+      "v": "1.107.0",
+      "date": "Dec 26, 2026",
+      "title": "One movie = one card, much smarter: copies with other num…",
+      "tags": [],
+      "items": [
+        "One movie = one card, much smarter: copies with other numbers, labels, years or languages in their names are recognised, for every provider. Doubtful ones are checked online in the background.",
+        "Search in Settings: type a word and jump straight to the option.",
+        "Wider category lists in Live TV, Movies and Series, so more of each name fits. The total also shows beside Recently added.",
+        "The quiet trailer behind movie and series pages is now off until you switch it on (Settings > Home screen). The Trailer button works as before."
+      ]
+    },
+    {
+      "v": "1.106.0",
+      "date": "Dec 26, 2026",
+      "title": "Trailers are more accurate and start sooner, on movie and…",
+      "tags": [],
+      "items": [
+        "Trailers are more accurate and start sooner, on movie and series pages, also for Arabic and Turkish titles.",
+        "Fixed: after opening many titles, trailers could stop being found until the app was restarted."
+      ]
+    },
+    {
+      "v": "1.105.0",
+      "date": "Dec 26, 2026",
+      "title": "Search in Movies and Series also finds categories",
+      "tags": [],
+      "items": [
+        "Search in Movies and Series also finds categories. Click one to open it.",
+        "Every category in Movies and Series shows how many titles are inside, like in Live TV.",
+        "Opening the app again while it is already open brings the open window to the front instead of starting a second copy."
+      ]
+    },
+    {
       "v": "1.104.0",
       "date": "Dec 25, 2026",
       "title": "One movie or series = one card in Search and in every lis…",
