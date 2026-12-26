@@ -145,9 +145,12 @@ fetch(U+"history.json",{cache:"no-store"}).then(function(r){return r.json()}).th
 function drawV(){if(!vd)return;var a=vd.android||{},w=vd.windows||{};$("#vnow").innerHTML=[["Android",a],["Windows",w]].filter(function(x){return x[1].version}).map(function(x){return'<span><bdi>'+x[0]+" "+esc(x[1].version)+"</bdi><small>"+esc(fd(x[1].updated||vd.updated))+"</small></span>"}).join("");$("#vbox").hidden=false}
 fetch(U+"version.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){vd=d;if(d.android&&d.android.version)pub.a=d.android.version;if(d.windows&&d.windows.version)pub.w=d.windows.version;feats();drawV()}).catch(function(){});
 /* MUST STAY (owner, Dec 11 2026): the total counts EVERY release from the very first to the newest - it reads all pages */
-var total=0;function cnt(){if(total>0){$("#s-dl").textContent=total.toLocaleString(LOC[lang]);$("#cnt").hidden=false}}
-try{var c=JSON.parse(localStorage.getItem("dlCount")||"null");if(c)total=c.w+c.a}catch(e){}
-(function load(pg,w,a){fetch("https://api.github.com/repos/danramzi-eagle5871/dans-iptv/releases?per_page=100&page="+pg,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(rel){rel.forEach(function(x){(x.assets||[]).forEach(function(f){if(/\.exe$/i.test(f.name))w+=f.download_count;else if(/\.apk$/i.test(f.name))a+=f.download_count})});if(rel.length>=100&&pg<30)return load(pg+1,w,a);try{localStorage.setItem("dlCount",JSON.stringify({at:Date.now(),w:w,a:a}))}catch(e){}total=w+a;cnt()}).catch(function(){})})(1,0,0);
+var total=0,live=false;function cnt(){if(total>0){$("#s-dl").textContent=total.toLocaleString(LOC[lang])+(live?"":"+");$("#cnt").hidden=false}}
+/* Both websites must show the SAME total (owner, Dec 25 2026): live from GitHub; if GitHub refuses, the shared downloads.json
+   (tools/count-downloads.js) with a "+". Never a number saved in the visitor's browser: each site kept its own old one. */
+(function(){var file=fetch(U+"downloads.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){return+d.total||0}).catch(function(){return 0});
+function load(pg,n){return fetch("https://api.github.com/repos/danramzi-eagle5871/dans-iptv/releases?per_page=100&page="+pg,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(rel){rel.forEach(function(x){(x.assets||[]).forEach(function(f){if(/\.(exe|apk)$/i.test(f.name))n+=f.download_count})});return rel.length>=100&&pg<30?load(pg+1,n):n})}
+load(1,0).then(function(n){live=true;return file.then(function(f){return Math.max(n,f)})},function(){return file}).then(function(n){total=n;cnt()})})();
 
 /* ---------- copy, form, menu ---------- */
 $("#copy").onclick=function(){var s=$("#copied");function done(o){s.textContent=t(o?"g_ok":"g_copy");setTimeout(function(){s.textContent=t("g_copy")},2200)}if(navigator.clipboard)navigator.clipboard.writeText("7954037").then(function(){done(1)},function(){done(0)});else done(0)};
