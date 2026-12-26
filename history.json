@@ -4323,7 +4323,7 @@
     {
       "v": "1.108.0",
       "date": "Dec 26, 2026",
-      "title": "Sleep timer: a clock button in the player",
+      "title": "Sleep timer, skip intro, subtitles in every language",
       "tags": [],
       "items": [
         "Sleep timer: a clock button in the player. Stop after 15 to 120 minutes, or at the end of the episode or movie. The sound goes down slowly and your place is saved.",
@@ -4338,7 +4338,7 @@
     {
       "v": "1.107.0",
       "date": "Dec 26, 2026",
-      "title": "One movie = one card, much smarter: copies with other num…",
+      "title": "Smarter one-card-per-movie, search in Settings",
       "tags": [],
       "items": [
         "One movie = one card, much smarter: copies with other numbers, labels, years or languages in their names are recognised, for every provider. Doubtful ones are checked online in the background.",
@@ -4350,7 +4350,7 @@
     {
       "v": "1.106.0",
       "date": "Dec 26, 2026",
-      "title": "Trailers are more accurate and start sooner, on movie and…",
+      "title": "Better and faster trailers",
       "tags": [],
       "items": [
         "Trailers are more accurate and start sooner, on movie and series pages, also for Arabic and Turkish titles.",
@@ -4360,7 +4360,7 @@
     {
       "v": "1.105.0",
       "date": "Dec 26, 2026",
-      "title": "Search in Movies and Series also finds categories",
+      "title": "Category search and totals",
       "tags": [],
       "items": [
         "Search in Movies and Series also finds categories. Click one to open it.",
@@ -4371,7 +4371,7 @@
     {
       "v": "1.104.0",
       "date": "Dec 25, 2026",
-      "title": "One movie or series = one card in Search and in every lis…",
+      "title": "One card per title everywhere",
       "tags": [],
       "items": [
         "One movie or series = one card in Search and in every list, even when the service labels its copies differently. \"Versions available\" on the title page lets you choose a copy.",
@@ -4384,7 +4384,7 @@
     {
       "v": "1.103.0",
       "date": "Dec 25, 2026",
-      "title": "Each service now also keeps its own favorite channels, re…",
+      "title": "Favorites and places kept for each service",
       "tags": [],
       "items": [
         "Each service now also keeps its own favorite channels, recently watched channels and the place where you stopped.",
@@ -4396,7 +4396,7 @@
     {
       "v": "1.102.0",
       "date": "Dec 25, 2026",
-      "title": "Switching service now refreshes every screen: Home, Live …",
+      "title": "Every screen follows the service in use",
       "tags": [],
       "items": [
         "Switching service now refreshes every screen: Home, Live TV, Movies, Series, Search and Actors only show titles of the service in use.",
@@ -4407,7 +4407,7 @@
     {
       "v": "1.101.0",
       "date": "Dec 25, 2026",
-      "title": "Each service keeps its own saved Home, lists, Continue wa…",
+      "title": "A saved Home for each service, quick switch button",
       "tags": [],
       "items": [
         "Each service keeps its own saved Home, lists, Continue watching, favorites and My List. Switching back to a service shows its Home at once.",
@@ -4417,7 +4417,7 @@
     {
       "v": "1.100.0",
       "date": "Dec 25, 2026",
-      "title": "One service at a time: Home, Search and the versions wind…",
+      "title": "One service at a time",
       "tags": [],
       "items": [
         "One service at a time: Home, Search and the versions window show only the service you are using. The service menu in Movies and Series now switches the whole app."
@@ -4426,7 +4426,7 @@
     {
       "v": "1.99.3",
       "date": "Dec 13, 2026",
-      "title": "The clean title now works on EVERY way into a film or ser…",
+      "title": "Clean titles on every page",
       "tags": [],
       "items": [
         "The clean title now works on EVERY way into a film or series page. Before, opening a title from Search, My List or a classic Movies/Series list could still show \"Whalefall - 2026 [FHD]\". Now the page always shows just the name and the year.",
@@ -4436,7 +4436,7 @@
     {
       "v": "1.99.2",
       "date": "Dec 13, 2026",
-      "title": "The movie and series page now shows the clean name only: …",
+      "title": "Clean names on movie and series pages",
       "tags": [],
       "items": [
         "The movie and series page now shows the clean name only: \"Street Fighter - 2026\". Tags like [HD], [FHD], [4K] or a provider word are never shown next to the title any more, whatever account you add. \"Choose a version\" still lists every copy exactly as your service names them.",
@@ -4446,7 +4446,7 @@
     {
       "v": "1.99.1",
       "date": "Dec 13, 2026",
-      "title": "While the Subtitles & audio menu is open, the mouse wheel…",
+      "title": "Mouse wheel in the subtitle menu",
       "tags": [],
       "items": [
         "While the Subtitles & audio menu is open, the mouse wheel now moves that menu up and down. It no longer changes the volume or the brightness by mistake. With the menu closed the wheel works as before (volume on the right, brightness on the left).",
@@ -4466,7 +4466,7 @@
     {
       "v": "1.98.0",
       "date": "Dec 13, 2026",
-      "title": "Online subtitles for movies and series: in the player's s…",
+      "title": "Online subtitles and subtitle style",
       "tags": [],
       "items": [
         "Online subtitles for movies and series: in the player's subtitle menu press \"Search online subtitles\" to look for subtitles on OpenSubtitles in your app language and in English, pick one from the list and it shows over the video. \"Load a subtitle file from this PC\" opens an .srt or .vtt file you already have.",

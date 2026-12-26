@@ -116,16 +116,16 @@ $("#keys").onclick=function(e){var n=e.target.closest("button");if(!n)return;pin
 /* ---------- every feature: [text key, devices t/p/w] ---------- */
 var FT=[["t_live",[["x_epg","tpw"],["x_catch","tpw"],["x_rec","tpw"],["x_myrec","tpw"],["x_grid","tpw"],["x_catmenu","t"],["x_fav","tpw"],["x_recon","tpw"],["x_chk","w"]]],
 ["x_mov",[["x_one","tpw"],["x_top","tpw"],["x_award","tpw"],["x_coll","tpw"],["x_sign","tpw"],["x_more","tpw"],["x_trailer","tpw"],["x_btr","tpw"],["x_cast","tpw"],["x_score","tpw"],["x_find","tpw"],["x_kb","t"],["x_sort","tp"],["x_cont","tpw"],["x_start","tpw"],["x_new","tpw"],["x_seen","tpw"],["x_list","tpw"],["x_dl","tpw"],["x_poster","tpw"]]],
-["x_play",[["x_skip","tp"],["x_nextep","tpw"],["x_ten","tpw"],["x_audio","tpw"],["x_subs","tpw"],["x_sublang","tp"],["x_delay","tp"],["x_subf","w"],["x_style","tpw"],["x_pic","tpw"],["x_mini","pw"],["x_lock","pw"],["x_bri","pw"],["x_sleep","tp"],["x_off","t"],["x_info","tp"],["x_chrome","p"],["x_speed","tpw"],["x_slow","tw"]]],
+["x_play",[["x_skip","tpw"],["x_nextep","tpw"],["x_ten","tpw"],["x_audio","tpw"],["x_subs","tpw"],["x_sublang","tpw"],["x_delay","tpw"],["x_subf","w"],["x_style","tpw"],["x_pic","tpw"],["x_mini","pw"],["x_lock","pw"],["x_bri","pw"],["x_sleep","tpw"],["x_off","t"],["x_info","tpw"],["x_chrome","p"],["x_speed","tpw"],["x_slow","tw"]]],
 ["t_sports",[["x_scores","tpw"],["x_match","tpw"],["x_foryou","tpw"],["x_table","tpw"],["x_cards","tpw"]]],
 ["x_fam",[["x_pin","tpw"],["x_prot","tpw"],["x_words","tpw"],["x_age","tpw"],["x_relock","tpw"],["x_mail","tpw"]]],
 ["x_yours",[["x_theme","tpw"],["x_photo","tp"],["x_bg","w"],["x_rows","tpw"],["x_cats","tp"],["x_hide","tpw"],["x_weather","tpw"],["x_units","tpw"],["x_lang","tpw"],["x_text","w"],["x_sset","w"],["x_intro","t"],["x_fit","tp"]]],
 ["x_acc",[["x_login","tpw"],["x_file","tpw"],["x_many","tpw"],["x_own","tpw"],["x_qr","t"],["x_prov","tw"],["x_exp","tpw"],["x_sync","tpw"],["x_backup","tpw"],["x_keys","tpw"],["x_upd","tpw"],["x_tray","w"],["x_help","tpw"],["x_noads","tpw"]]]],dev="";
 /* A feature shows only when the PUBLIC app has it: version.json (written by publish-public.js) says which version is out.
    New feature: add it to FT + lang.js, and here the first version that has it (a = Android TV + phones, w = Windows). */
-var NEED={x_photo:{a:589},x_sublang:{a:590},x_skip:{a:591},x_delay:{a:591},
+var NEED={x_photo:{a:589},x_sublang:{a:590,w:"1.108.0"},x_skip:{a:591,w:"1.108.0"},x_delay:{a:591,w:"1.108.0"},x_sleep:{w:"1.108.0"},x_info:{w:"1.108.0"},
 x_subs:{w:"1.98.0"},x_subf:{w:"1.98.0"},x_style:{w:"1.98.0"},x_keys:{w:"1.98.0"},x_one:{w:"1.99.0"},x_own:{w:"1.101.0"},x_poster:{w:"1.104.0"},x_sset:{w:"1.107.0"}};
-var pub={a:585,w:"1.97.2"},vd=null;
+var pub={a:585,w:"1.108.0"},vd=null;
 function older(a,b){a=String(a).split(".");b=String(b).split(".");for(var i=0;i<3;i++){var q=(+a[i]||0)-(+b[i]||0);if(q)return q<0}return false}
 function on(x){var n=NEED[x[0]]||{},s=x[1];if(n.a&&older(pub.a,n.a))s=s.replace(/[tp]/g,"");if(n.w&&older(pub.w,n.w))s=s.replace("w","");return s}
 function feats(){var f=function(l){return l.filter(function(x){var s=on(x);return dev?s.indexOf(dev)>=0:s}).map(function(x){return"<li>"+esc(t(x[0]))+"</li>"}).join("")};
