@@ -1,0 +1,38 @@
+# Counts the downloads of EVERY release, first to newest, once an hour.
+# Result: downloads.json on the separate branch "stats" (main is never touched). Both websites read it.
+name: Download numbers
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: downloads
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          gh api --paginate "repos/$R/releases?per_page=100" --jq '.[].assets[]|[.name,.download_count]|@tsv' > list.tsv
+          test -s list.tsv
+          a=$(awk -F'\t' 'tolower($1)~/\.apk$/{n+=$2}END{print n+0}' list.tsv)
+          w=$(awk -F'\t' 'tolower($1)~/\.exe$/{n+=$2}END{print n+0}' list.tsv)
+          # never goes down, also when an old release is deleted
+          if gh api "repos/$R/contents/downloads.json?ref=stats" -H 'Accept: application/vnd.github.raw' > old.json 2>/dev/null; then
+            oa=$(jq '.android // 0' old.json); ow=$(jq '.windows // 0' old.json)
+            if [ "$oa" -gt "$a" ]; then a=$oa; fi
+            if [ "$ow" -gt "$w" ]; then w=$ow; fi
+          fi
+          mkdir out && cd out
+          jq -nc --argjson a "$a" --argjson w "$w" --arg at "$(date -u +%FT%TZ)" '{total:($a+$w),android:$a,windows:$w,at:$at}' > downloads.json
+          cat downloads.json
+          git init -q -b stats
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add downloads.json && git commit -q -m 'Download numbers'
+          git push -q --force "https://x-access-token:$GH_TOKEN@github.com/$R.git" stats
