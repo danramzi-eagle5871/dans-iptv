@@ -1,0 +1,75 @@
+/* Copy 2: motion layer on top of style.css. One curve (--e), one base time (.7s). Everything sits behind .mo,
+   which index.html sets only when the visitor has not asked for less motion. */
+.mo{--e:cubic-bezier(.16,1,.3,1)}
+/* gold reading bar */
+.mo .nav:after{content:"";position:absolute;inset:auto 0 0;height:3px;background:var(--au);transform:scaleX(var(--pg,0));transform-origin:0 50%}
+.mo[dir=rtl] .nav:after{transform-origin:100% 50%}
+/* headings rise word by word */
+.mo .w{display:inline-block;overflow:hidden;padding:.12em .05em .2em;margin:-.12em -.05em -.2em;vertical-align:top}
+.mo[lang=ar] .w{padding-block:.3em .4em;margin-block:-.3em -.4em}
+.mo .w>span{display:inline-block;transform:translateY(125%) rotate(7deg);transform-origin:0 100%;transition:transform .95s var(--e) calc(var(--i)*75ms)}
+.mo .in .w>span,.mo .in.wsp .w>span{transform:none}
+.mo .au.wsp{background:none;color:inherit}.mo .au .w>span{background:linear-gradient(100deg,var(--gold-7),var(--gold-5) 40%,#fffbe8 50%,var(--gold-3) 60%,var(--gold-5));background-size:260% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;animation:foil 7s 1.2s ease-in-out infinite}
+@keyframes foil{0%,55%{background-position:100% 0}90%,100%{background-position:0 0}}
+/* blocks that arrive one after the other; the state sits on the container, so lists may be redrawn */
+.mo .rv{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .9s var(--e);transition-delay:calc(var(--i,0)*80ms)}.mo .rv.in{opacity:1;transform:none}
+.mo .hero-s.rv{transition-delay:.45s}
+.mo .stg li,.mo .stg h3{transition:opacity .5s,transform .7s var(--e);transition-delay:calc(var(--n,0)*38ms)}
+.mo .stg:not(.in) li{opacity:0;transform:translateX(-22px)}.mo[dir=rtl] .stg:not(.in) li{transform:translateX(22px)}
+.mo .fc h3{border:0;background:linear-gradient(var(--gold-7),var(--gold-3)) 0 100%/100% 2px no-repeat;transition:background-size 1s var(--e)}.mo[dir=rtl] .fc h3{background-position:100% 100%}.mo .stg:not(.in) .fc h3{background-size:0 2px}
+.mo .fc li{transition:opacity .5s,transform .7s var(--e),color .2s,padding .3s var(--e)}.mo .fc li:hover{color:var(--gold-3);padding-inline-start:12px}
+/* light runs over gold buttons */
+.mo .btn.gold{position:relative;overflow:hidden}.mo .btn.gold:after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,#fffbe8cc 50%,transparent 65%);transform:translateX(-110%)}.mo .btn.gold:hover:after,.mo a.way:hover .btn:after{transform:translateX(110%);transition:transform .8s var(--e)}
+.fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+/* the TV leans to the pointer */
+.mo .tv{transform:rotateX(calc((1 - var(--rise,0))*16deg + var(--rx,0)*1deg)) rotateY(calc(var(--ry,0)*1deg)) scale(calc(.95 + var(--rise,0)*.05))}
+.mo .hero>.fx{z-index:0}.mo .hero>.wrap{position:relative;z-index:1}
+
+/* ===== seven copies fly into one card ===== */
+.mo .merge{height:460vh}
+.mo .mg{grid-template-columns:1fr 1.35fr}
+.mo .pile>span,.mo .pile>.one{display:none}
+.mo .pile{perspective:1500px;direction:ltr;height:min(74vh,660px)}
+.cp,.fan,.big3{position:absolute;left:50%;top:50%;will-change:transform,opacity;backface-visibility:visible}
+.cp{width:clamp(72px,9.6vw,136px);margin-left:calc(clamp(72px,9.6vw,136px)/-2);aspect-ratio:2/3;translate:0 -50%}
+.cp img{width:100%;height:100%;object-fit:cover;border-radius:7px;box-shadow:0 18px 36px #000b}
+.cp b{position:absolute;top:76%;left:50%;translate:-50% 0;box-shadow:0 8px 20px #0009;white-space:nowrap;font:700 clamp(10.5px,1.05vw,15px) var(--body);padding:6px 11px;background:var(--ink-7);border-left:3px solid var(--gold-7)}
+.cp:nth-child(7n+2) img{filter:sepia(.7) contrast(.85)}.cp:nth-child(7n+3) img{filter:grayscale(1)}.cp:nth-child(7n+4) img{filter:blur(1.6px) saturate(.6)}.cp:nth-child(7n+5) img{filter:hue-rotate(150deg)}.cp:nth-child(7n+6) img{filter:brightness(1.5) saturate(.5)}.cp:nth-child(7n+7) img{filter:hue-rotate(-70deg) saturate(1.4)}
+.big3,.fan{height:78%;aspect-ratio:2/3;translate:-50% -50%}
+.big3{transform-style:preserve-3d;will-change:transform}/* no will-change:opacity here, it flattens the 3D */
+.face{position:absolute;inset:0;border-radius:12px;overflow:hidden;backface-visibility:hidden;box-shadow:0 0 0 4px var(--gold-3)}
+.face img{width:100%;height:100%;object-fit:cover}
+.face.bk{transform:rotateY(180deg);background:radial-gradient(circle at 50% 42%,#24375e,#0a1020 70%);display:grid;place-items:center}.face.bk img{width:78%;height:auto}
+.face .sh{position:absolute;inset:0;background:linear-gradient(112deg,transparent 30%,#fff6cf30 42%,#fffef0c0 50%,#a9d8ff40 58%,transparent 70%);background-size:300% 100%;background-position:calc(var(--sx,1.2)*100%) 0;mix-blend-mode:screen}
+.halo{position:absolute;left:50%;top:50%;width:130%;aspect-ratio:1;translate:-50% -50%;background:radial-gradient(closest-side,#ffe9a8b0,#dcb05840 40%,transparent 72%);will-change:transform,opacity;opacity:0}
+.stamp{position:absolute;bottom:26px;right:-24px;background:var(--au);color:var(--on-gold);font:700 clamp(16px,1.5vw,22px) var(--disp);padding:10px 30px 10px 20px;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%);opacity:0;transform:translateZ(50px)}
+.fan{transform-origin:50% 135%;opacity:0}.fan img{width:100%;height:100%;object-fit:cover;border-radius:12px;filter:brightness(.62);box-shadow:0 0 0 2px #f7e2a480,0 20px 40px #000a}
+.fan b{position:absolute;top:12px;font:700 clamp(12px,1.25vw,19px) var(--disp);color:var(--gold-3);text-shadow:0 1px 5px #000}.fan.l b{left:12px}.fan.r b{right:12px}
+.mo .merge .w>span{color:inherit}.mo .merge .g2>span{transition:transform .95s var(--e) calc(var(--i)*75ms),color .6s}.mo .merge.won .g2>span{color:var(--gold-3)}
+
+/* top 10 */
+.mo .ten li{perspective:900px;transition:transform 1s var(--e),opacity .6s;transition-delay:calc(var(--n)*90ms)}.mo .ten:not(.in) li{transform:translateX(38vw) rotate(4deg);opacity:0}.mo[dir=rtl] .ten:not(.in) li{transform:translateX(-38vw)}
+.mo .ten img{rotate:y calc(var(--c,0)*-34deg);translate:0 calc(var(--d,0)*22px)}
+/* guide */
+.mo .ep button{transition:clip-path .9s var(--e),background .2s;transition-delay:calc(var(--n,0)*70ms),0s;clip-path:inset(0 0 0 0)}.mo #epg:not(.in) .ep button{clip-path:inset(0 100% 0 0)}.mo[dir=rtl] #epg:not(.in) .ep button{clip-path:inset(0 0 0 100%)}
+.mo .pin3{transform-origin:50% 0;transition:transform 1.1s .7s var(--e)}.mo #epg:not(.in) .pin3{transform:scaleY(0)}.mo .pin3:before{animation:ping 2s infinite}@keyframes ping{0%{box-shadow:0 0 0 0 #ff5548aa}70%,100%{box-shadow:0 0 0 13px #ff554800}}
+.mo .et img{animation:drift 22s ease-in-out infinite alternate}@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.13) translateX(-2%)}}
+/* match */
+.mo .sbg img{transition:opacity 1.6s,filter 1.6s}.mo .sport:not(.lit) .sbg img{opacity:.12;filter:brightness(.5)}.mo .sport.lit .sbg img{animation:flood 1.5s steps(1)}@keyframes flood{0%{opacity:.12}12%{opacity:.5}18%{opacity:.15}30%{opacity:.6}38%{opacity:.25}50%,100%{opacity:.62}}
+.mo .board{transition:clip-path 1.1s var(--e)}.mo .board:not(.in){clip-path:polygon(50% 0,50% 0,50% 100%,50% 100%)}
+.mo .team svg{transition:transform 1.1s .35s cubic-bezier(.3,1.5,.5,1)}.mo .board:not(.in) .team svg{transform:translateX(-190px) rotate(-60deg)}.mo .board:not(.in) .team:last-child svg{transform:translateX(190px) rotate(60deg)}
+.mo .spl li{transition:color .2s,transform .3s var(--e)}.mo .spl li:hover{color:var(--gold-3);transform:translateY(-4px)}
+/* devices */
+.mo .devs figure{transition:transform 1s var(--e),opacity .7s}.mo .devs:not(.in) figure{opacity:0;transform:translateY(90px)}.mo .d-pc{transition-delay:.12s!important}.mo .d-ph{transition-delay:.24s!important}
+.fly{position:absolute;z-index:5;border-radius:8px;overflow:hidden;box-shadow:0 0 0 2px var(--gold-3),0 0 50px #dcb058aa;pointer-events:none;transform-origin:0 0}.fly img{width:100%;height:100%;object-fit:cover}
+.mo .got .sc1{animation:got .9s var(--e)}@keyframes got{30%{transform:scale(1.07);box-shadow:0 0 0 2px var(--gold-3),0 0 60px #dcb058}}
+/* PIN */
+.mo .lp img{animation:bob 6s ease-in-out infinite alternate}.mo .lp img:nth-child(2){animation-duration:7.5s}.mo .lp img:nth-child(3){animation-duration:5.2s}@keyframes bob{from{translate:0 -9px}to{translate:0 9px}}
+.mo .keys button{transition:transform .15s,background .15s}.mo .keys button:active{transform:scale(.9)}
+/* shield */
+.mo .gbg:after{content:"";position:absolute;top:0;width:min(78vw,1300px);aspect-ratio:16/9;background:linear-gradient(108deg,transparent 42%,#fff3c455 50%,transparent 58%);background-size:320% 100%;mix-blend-mode:screen;-webkit-mask:radial-gradient(closest-side,#000 40%,transparent 62%);mask:radial-gradient(closest-side,#000 40%,transparent 62%);animation:sweep 6s ease-in-out infinite}@keyframes sweep{0%,35%{background-position:115% 0}75%,100%{background-position:-15% 0}}
+.mo #copy span{perspective:200px}.mo #copy span.fl1{animation:flap .16s linear}@keyframes flap{from{transform:rotateX(-80deg)}to{transform:none}}
+.mo .ft>img{-webkit-mask:linear-gradient(100deg,#000 40%,#0006 50%,#000 60%) 0 0/300% 100%;mask:linear-gradient(100deg,#000 40%,#0006 50%,#000 60%) 0 0/300% 100%;animation:foot 6s linear infinite}@keyframes foot{from{-webkit-mask-position:150% 0;mask-position:150% 0}to{-webkit-mask-position:-50% 0;mask-position:-50% 0}}
+@supports(animation-timeline:view()){.mo .gbg img{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 45%}@keyframes rise{from{transform:scale(.72);opacity:.25}to{transform:none;opacity:1}}}
+@media(max-width:960px){.mo .mg{grid-template-columns:1fr}.mo .pile{height:52vh}.mo .merge{height:400vh}.big3,.fan{height:76%}}
+@media(max-width:600px){.stamp{right:-14px;padding:7px 20px 7px 13px;bottom:18px}.fan b{top:8px}.fan.l b{left:8px}.fan.r b{right:8px}}
