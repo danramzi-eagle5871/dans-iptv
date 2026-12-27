@@ -1,6 +1,186 @@
 {
   "android": [
     {
+      "v": "605",
+      "date": "Dec 27, 2026",
+      "title": "Even smarter merging: when a provider lists a movie without a…",
+      "tags": [],
+      "items": [
+        "Even smarter merging: when a provider lists a movie without a number, the app looks inside its page and compares the director, actors, year and length, so the same movie becomes one card. This runs quietly in the background. The account list now has headings, so you see at once which accounts are Xtream, Stalker or M3U."
+      ]
+    },
+    {
+      "v": "604",
+      "date": "Dec 27, 2026",
+      "title": "Searching in Movies and Series on the TV now shows the posters it…",
+      "tags": [],
+      "items": [
+        "Searching in Movies and Series on the TV now shows the posters it found right beside the categories while you type, one card per title. The search bar has a blinking cursor you can move inside the word, and an X that clears it. Your chosen year and sorting stay when you come back from a title."
+      ]
+    },
+    {
+      "v": "603",
+      "date": "Dec 27, 2026",
+      "title": "Smarter merging: when a provider lists a movie without its year, the…",
+      "tags": [],
+      "items": [
+        "Smarter merging: when a provider lists a movie without its year, the app now asks the provider which movie it is, so the same movie shows as one card with all its versions. Titles that stand only in a locked category no longer appear in Recently Added, on the Home page or on genre, collection and actor pages until you enter your PIN."
+      ]
+    },
+    {
+      "v": "602",
+      "date": "Dec 27, 2026",
+      "title": "A category you lock now stays in its list with a lock in front of…",
+      "tags": [],
+      "items": [
+        "A category you lock now stays in its list with a lock in front of the name, and opening it asks for your PIN. After the PIN it stays open for the time you chose and then locks again by itself. To make a category disappear, use Hide. The PIN pad also fits a phone held sideways."
+      ]
+    },
+    {
+      "v": "601",
+      "date": "Dec 27, 2026",
+      "title": "New Theme page on the TV: the themes stand in groups and a big…",
+      "tags": [],
+      "items": [
+        "New Theme page on the TV: the themes stand in groups and a big picture shows your Home screen before you choose. In Arabic the pin and the lock of a category always stand on the right. Locked categories hide again by themselves when their time is over."
+      ]
+    },
+    {
+      "v": "600",
+      "date": "Dec 26, 2026",
+      "title": "Live TV: after a step back or forward the bar stays a little longer…",
+      "tags": [],
+      "items": [
+        "Live TV: after a step back or forward the bar stays a little longer, so you can press again."
+      ]
+    },
+    {
+      "v": "599",
+      "date": "Dec 26, 2026",
+      "title": "Pause and rewind live TV",
+      "tags": [],
+      "items": [
+        "Pause and rewind live TV. Pause a channel and go on exactly where you stopped, go back or forward in steps of 10 seconds, and return to live with one press. The bar shows how far behind live you are. The rewind and forward keys of the remote work too. In Settings, Playback you choose how much to keep (10, 30 or 60 minutes) or switch it off. The kept minutes are erased when you change the channel."
+      ]
+    },
+    {
+      "v": "598",
+      "date": "Dec 26, 2026",
+      "title": "Hold a category in Live TV, Movies or Series and a menu opens: pin…",
+      "tags": [],
+      "items": [
+        "Hold a category in Live TV, Movies or Series and a menu opens: pin it, move it, rename it, hide it (or all categories of the same kind at once), lock it with a PIN, show it on the Home page, or start there. Everything is the same in Settings. The Live TV bar has a new, smaller look like the movie player. New Channel check in Live TV: it tells you in about 20 seconds why a channel stops - your internet, the provider's server or the channel itself. Catch Up is tidier: a compact list, the shows open by themselves, and you can take channels off the list, clear it and bring them back."
+      ]
+    },
+    {
+      "v": "597",
+      "date": "Dec 26, 2026",
+      "title": "Sync my playlists: clearer answers after each press",
+      "tags": [],
+      "items": [
+        "Sync my playlists: clearer answers after each press. A new code is only made when it really reached the cloud, and on the phone the answer now stands right above the buttons."
+      ]
+    },
+    {
+      "v": "596",
+      "date": "Dec 26, 2026",
+      "title": "The search in the phone's Settings also finds words typed without…",
+      "tags": [],
+      "items": [
+        "The search in the phone's Settings also finds words typed without their accents and tells you when nothing was found. The update window writes its dates the way your language does, long buttons on the phone are easier to read, and the \"send it from your phone\" window on the TV always fits the screen."
+      ]
+    },
+    {
+      "v": "595",
+      "date": "Dec 26, 2026",
+      "title": "Every Settings menu on the TV and the phone was checked in every…",
+      "tags": [],
+      "items": [
+        "Every Settings menu on the TV and the phone was checked in every language: missing and wrong words corrected in French, German and Arabic, no more shortened titles and buttons, numbers written the way each language writes them, and web addresses and the PIN number pad now read correctly in Arabic."
+      ]
+    },
+    {
+      "v": "594",
+      "date": "Dec 26, 2026",
+      "title": "Long words are never split over two lines any more: genre cards…",
+      "tags": [],
+      "items": [
+        "Long words are never split over two lines any more: genre cards, buttons and Settings stay readable in French, German and Arabic. Parental control on the phone has a new clear layout. In Live TV the Guide button shows its full word in French, and several shortened texts are now complete."
+      ]
+    },
+    {
+      "v": "593",
+      "date": "Dec 26, 2026",
+      "title": "New language: French",
+      "tags": [],
+      "items": [
+        "New language: French. Choose it in Settings, Language, or on the welcome page: menus, buttons, messages, sports, the player and the sign-in page on your phone are all in French. Arabic and German were completed too: sports statistics and match reports, account status, connection messages and more. The automatic weather place now has a second secure lookup when the first one does not answer."
+      ]
+    },
+    {
+      "v": "592",
+      "date": "Dec 25, 2026",
+      "title": "TV: when the Home page renews its rows while you are on a card, the…",
+      "tags": [],
+      "items": [
+        "TV: when the Home page renews its rows while you are on a card, the highlight now stays in its place instead of jumping to the first card of the row."
+      ]
+    },
+    {
+      "v": "591",
+      "date": "Dec 25, 2026",
+      "title": "Movies and Series: move the subtitles earlier or later until they…",
+      "tags": [],
+      "items": [
+        "Movies and Series: move the subtitles earlier or later until they match (Subtitles & audio, Subtitle delay); it is remembered for that title. New Skip intro, Skip recap and Skip credits button, and Next episode at the end of an episode, for titles whose times are known (Settings, Playback: Off, Show button or Skip automatically). An episode opened from Continue watching now has Previous and Next episode too and gets its check mark."
+      ]
+    },
+    {
+      "v": "590",
+      "date": "Dec 25, 2026",
+      "title": "Online subtitles now show every language available for the movie or…",
+      "tags": [],
+      "items": [
+        "Online subtitles now show every language available for the movie or episode, whatever the app language is: choose the language first, then the subtitle. More titles are found too."
+      ]
+    },
+    {
+      "v": "589",
+      "date": "Dec 25, 2026",
+      "title": "Your photo: use your own picture as the Home background",
+      "tags": [],
+      "items": [
+        "Your photo: use your own picture as the Home background. TV: Settings, Home screen, Theme, Your photo - scan the code with a phone, pick a photo and send it; it goes straight to the TV over your home Wi-Fi. Phone: pick it from your gallery. The app takes its colors from the photo. The welcome page of a new installation offers it too."
+      ]
+    },
+    {
+      "v": "588",
+      "date": "Dec 25, 2026",
+      "title": "Phone: going back from a title you opened in the Library search…",
+      "tags": [],
+      "items": [
+        "Phone: going back from a title you opened in the Library search shows the search results again, at the same place. Swiping from the edge of the screen to go back or leave the app no longer adds a title to My List or removes one."
+      ]
+    },
+    {
+      "v": "587",
+      "date": "Dec 25, 2026",
+      "title": "Movies and Series: the same title is now one card with all its…",
+      "tags": [],
+      "items": [
+        "Movies and Series: the same title is now one card with all its versions, however a provider writes its name, year or language (double names, other spellings, a missing or wrong year). Parts of a film, films with the same name from different years and the single dates of sports shows stay separate cards. After the update the lists are sorted again once in the background. When a provider leaves out posters or details for a while, the ones already known are kept."
+      ]
+    },
+    {
+      "v": "586",
+      "date": "Dec 25, 2026",
+      "title": "The welcome page of a new installation on the TV shows all its…",
+      "tags": [],
+      "items": [
+        "The welcome page of a new installation on the TV shows all its buttons again in every language; the language button is now in the top right corner."
+      ]
+    },
+    {
       "v": "585",
       "date": "Dec 25, 2026",
       "title": "Smoother and lighter: the Home page is renewed quietly, one step at…",
@@ -4320,6 +4500,18 @@
     }
   ],
   "windows": [
+    {
+      "v": "1.109.0",
+      "date": "Dec 27, 2026",
+      "title": "Pause and rewind live TV: pause a channel and go on later…",
+      "tags": [],
+      "items": [
+        "Pause and rewind live TV: pause a channel and go on later at exactly the same place, or go back in steps of 10 seconds, as far back as the moment you opened the channel.",
+        "The full screen bar has Back 10 and Forward 10, a thin gold line you can click or drag, a LIVE sign, and a Back to live button. Keys: Left, Right, and L for live.",
+        "Settings > Playback: switch it on or off, and keep 10, 30 or 60 minutes. The minutes are kept on your PC and erased when you change the channel.",
+        "Every screen now follows the app language: hundreds of missing words were added in Arabic, Spanish, German and French, also in the sports pages."
+      ]
+    },
     {
       "v": "1.108.0",
       "date": "Dec 26, 2026",
