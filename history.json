@@ -1,6 +1,33 @@
 {
   "android": [
     {
+      "v": "608",
+      "date": "Dec 27, 2026",
+      "title": "Who's watching?",
+      "tags": [],
+      "items": [
+        "Who's watching? Add up to five people, each with a picture and their own Continue watching, My List, favorite channels, searches and suggestions. With two or more people the app asks who is watching when it opens, and you can switch at any time with the two-arrows button. Use the same name on your phone and your TV and both keep the same watch history. Everything saved so far stays with the first person."
+      ]
+    },
+    {
+      "v": "607",
+      "date": "Dec 27, 2026",
+      "title": "Holding a category now offers \"Hide all\" for providers that write…",
+      "tags": [],
+      "items": [
+        "Holding a category now offers \"Hide all\" for providers that write the country or package as a plain word, \"Unlock protected content\" shows whenever something is locked, and titles whose own picture is gone get their poster sooner."
+      ]
+    },
+    {
+      "v": "606",
+      "date": "Dec 27, 2026",
+      "title": "The quiet background check that joins double titles now waits while…",
+      "tags": [],
+      "items": [
+        "The quiet background check that joins double titles now waits while the phone is locked or another app is open, and carries on by itself afterwards."
+      ]
+    },
+    {
       "v": "605",
       "date": "Dec 27, 2026",
       "title": "Merging looks inside a title",
