@@ -4543,6 +4543,38 @@
   ],
   "windows": [
     {
+      "v": "1.111.0",
+      "date": "Dec 27, 2026",
+      "title": "Settings > Content & search > One card per title: On puts…",
+      "tags": [],
+      "items": [
+        "Settings > Content & search > One card per title: On puts the copies of a movie or series together on one card. Off shows the lists exactly as your service sends them, every copy with its own name.",
+        "The quiet search for double titles finishes much sooner."
+      ]
+    },
+    {
+      "v": "1.110.1",
+      "date": "Dec 27, 2026",
+      "title": "Movies with exactly the same name now each open their own…",
+      "tags": [],
+      "items": [
+        "Movies with exactly the same name now each open their own page, from Search, My List and Continue watching.",
+        "Search: click Movies or Series next to the results to see only those; click again to see both. The numbers now count every title found."
+      ]
+    },
+    {
+      "v": "1.110.0",
+      "date": "Dec 27, 2026",
+      "title": "Search: going back from a movie or series brings your res…",
+      "tags": [],
+      "items": [
+        "Search: going back from a movie or series brings your results back, at the same place.",
+        "Search shows how many movies and how many series were found.",
+        "One movie, one card: when a service lists the same movie twice with poor information, the app now also compares the director, the actors, the length and the year. This works quietly in the background and goes on by itself after an internet break.",
+        "The Switch account list has headings: Xtream accounts, Stalker / MAG portals, M3U playlists."
+      ]
+    },
+    {
       "v": "1.109.0",
       "date": "Dec 27, 2026",
       "title": "Pause and rewind live TV: pause a channel and go on later…",
