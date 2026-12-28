@@ -4545,7 +4545,7 @@
     {
       "v": "1.111.0",
       "date": "Dec 27, 2026",
-      "title": "Settings > Content & search > One card per title: On puts…",
+      "title": "Switch: one card per title",
       "tags": [],
       "items": [
         "Settings > Content & search > One card per title: On puts the copies of a movie or series together on one card. Off shows the lists exactly as your service sends them, every copy with its own name.",
@@ -4555,7 +4555,7 @@
     {
       "v": "1.110.1",
       "date": "Dec 27, 2026",
-      "title": "Movies with exactly the same name now each open their own…",
+      "title": "Same-name movies open their own page",
       "tags": [],
       "items": [
         "Movies with exactly the same name now each open their own page, from Search, My List and Continue watching.",
@@ -4565,7 +4565,7 @@
     {
       "v": "1.110.0",
       "date": "Dec 27, 2026",
-      "title": "Search: going back from a movie or series brings your res…",
+      "title": "Search keeps your results",
       "tags": [],
       "items": [
         "Search: going back from a movie or series brings your results back, at the same place.",
@@ -4577,7 +4577,7 @@
     {
       "v": "1.109.0",
       "date": "Dec 27, 2026",
-      "title": "Pause and rewind live TV: pause a channel and go on later…",
+      "title": "Pause and rewind live TV",
       "tags": [],
       "items": [
         "Pause and rewind live TV: pause a channel and go on later at exactly the same place, or go back in steps of 10 seconds, as far back as the moment you opened the channel.",
