@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 28, 2026",
+  "updated": "Dec 29, 2026",
   "android": {
     "version": 619,
     "updated": "Dec 28, 2026",
@@ -7,22 +7,16 @@
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
-    "version": "1.111.0",
-    "updated": "Dec 27, 2026",
+    "version": "1.112.0",
+    "updated": "Dec 29, 2026",
     "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe",
     "notes": [
-      "Settings > Content & search > One card per title: On puts the copies of a movie or series together on one card.",
-      "The quiet search for double titles finishes much sooner.",
-      "Movies with exactly the same name now each open their own page, from Search, My List and Continue watching.",
-      "Search: click Movies or Series next to the results to see only those; click again to see both.",
-      "Search: going back from a movie or series brings your results back, at the same place.",
-      "Search shows how many movies and how many series were found.",
-      "One movie, one card: when a service lists the same movie twice with poor information, the app now also compares the director,…",
-      "The Switch account list has headings: Xtream accounts, Stalker / MAG portals, M3U playlists.",
-      "Pause and rewind live TV: pause a channel and go on later at exactly the same place, or go back in steps of 10 seconds, as far…",
-      "The full screen bar has Back 10 and Forward 10, a thin gold line you can click or drag, a LIVE sign, and a Back to live button.",
-      "Settings > Playback: switch it on or off, and keep 10, 30 or 60 minutes.",
-      "Every screen now follows the app language: hundreds of missing words were added in Arabic, Spanish, German and French, also in…"
+      "Who's watching: up to 5 people can share the app, each with their own Continue watching, My List, favorite channels and searches.",
+      "The app asks who is watching every time it opens.",
+      "The round button with the two arrows (and Switch account in the side menu) is always there now: change the person or the…",
+      "Use the same name on your phone, your TV and this PC, and they all keep your place.",
+      "Clear watch history clears only the person who is watching, on all services.",
+      "Backup and restore keep everybody."
     ]
   }
 }

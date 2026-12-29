@@ -4700,6 +4700,20 @@
   ],
   "windows": [
     {
+      "v": "1.112.0",
+      "date": "Dec 29, 2026",
+      "title": "Who's watching: up to 5 people can share the app, each wi…",
+      "tags": [],
+      "items": [
+        "Who's watching: up to 5 people can share the app, each with their own Continue watching, My List, favorite channels and searches. The services and Settings are shared.",
+        "The app asks who is watching every time it opens. Click a face, or use the arrow keys and Enter. Right-click a face, or click the pencil, to change the name or the picture. You can use your own photo.",
+        "The round button with the two arrows (and Switch account in the side menu) is always there now: change the person or the service in one window.",
+        "Use the same name on your phone, your TV and this PC, and they all keep your place.",
+        "Clear watch history clears only the person who is watching, on all services. My List, favorite channels and searches stay.",
+        "Backup and restore keep everybody."
+      ]
+    },
+    {
       "v": "1.111.0",
       "date": "Dec 27, 2026",
       "title": "Switch: one card per title",
