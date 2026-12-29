@@ -3,8 +3,11 @@
     {
       "v": "619",
       "date": "Dec 28, 2026",
-      "title": "Who's watching?",
-      "tags": [],
+      "title": "Always choose who is watching",
+      "tags": [
+        "new",
+        "look"
+      ],
       "items": [
         "Who's watching? now shows every time the app opens, also with one person, and Back there leaves the app. Behind it stands the person's own picture. In Live TV the open category is marked by gold words and a small gold line, without a box. New Arabic name for \"More like this\"."
       ]
@@ -12,8 +15,11 @@
     {
       "v": "618",
       "date": "Dec 28, 2026",
-      "title": "New intro on the TV: the logo is drawn with a line of gold light",
-      "tags": [],
+      "title": "New gold line intro",
+      "tags": [
+        "new",
+        "fast"
+      ],
       "items": [
         "New intro on the TV: the logo is drawn with a line of gold light. It is half as long, runs smoother and makes the app smaller. Any key still skips it, and you can turn it off in Settings."
       ]
@@ -21,8 +27,10 @@
     {
       "v": "617",
       "date": "Dec 28, 2026",
-      "title": "New highlight: in Live TV, Movies and Series the chosen category…",
-      "tags": [],
+      "title": "White highlight that grows",
+      "tags": [
+        "look"
+      ],
       "items": [
         "New highlight: in Live TV, Movies and Series the chosen category, channel or poster is now a white card that grows a little when you move to it."
       ]
@@ -30,8 +38,10 @@
     {
       "v": "616",
       "date": "Dec 28, 2026",
-      "title": "Searching in Live TV now works like in Movies and Series: a blinking…",
-      "tags": [],
+      "title": "Live TV search with a keyboard",
+      "tags": [
+        "new"
+      ],
       "items": [
         "Searching in Live TV now works like in Movies and Series: a blinking cursor you can move inside the word, an X that clears it, and a small keyboard over the categories, so you see the channels it finds while you type."
       ]
@@ -39,8 +49,11 @@
     {
       "v": "615",
       "date": "Dec 28, 2026",
-      "title": "Fire TV: watching channels no longer uses up the memory of the Fire TV",
-      "tags": [],
+      "title": "Fire TV stays fast",
+      "tags": [
+        "fix",
+        "fast"
+      ],
       "items": [
         "Fire TV: watching channels no longer uses up the memory of the Fire TV. It could become slow and freeze after a lot of switching between the small picture and full screen."
       ]
@@ -48,8 +61,10 @@
     {
       "v": "614",
       "date": "Dec 28, 2026",
-      "title": "After the sleep timer, Live TV comes back on the channel you were…",
-      "tags": [],
+      "title": "Live TV comes back after the sleep timer",
+      "tags": [
+        "fix"
+      ],
       "items": [
         "After the sleep timer, Live TV comes back on the channel you were watching."
       ]
@@ -57,8 +72,10 @@
     {
       "v": "613",
       "date": "Dec 28, 2026",
-      "title": "New switch in Settings, \"One card per title\"",
-      "tags": [],
+      "title": "One card per title switch",
+      "tags": [
+        "new"
+      ],
       "items": [
         "New switch in Settings, \"One card per title\". On: a movie or series your service lists several times is one card. Off: the lists stay exactly as your service sends them, every copy with its own name. It changes at once and nothing is downloaded again. Rows you add to the Home page follow it too. \"Clear watch history\" now says whose history it clears."
       ]
@@ -66,8 +83,10 @@
     {
       "v": "612",
       "date": "Dec 28, 2026",
-      "title": "On the TV, Back from a movie or a series returns to its poster…",
-      "tags": [],
+      "title": "Faster Back from a movie or series",
+      "tags": [
+        "fast"
+      ],
       "items": [
         "On the TV, Back from a movie or a series returns to its poster almost at once."
       ]
@@ -75,8 +94,10 @@
     {
       "v": "611",
       "date": "Dec 28, 2026",
-      "title": "On the TV, Back from a full-screen channel is faster: the channel…",
-      "tags": [],
+      "title": "Faster Back from a channel",
+      "tags": [
+        "fast"
+      ],
       "items": [
         "On the TV, Back from a full-screen channel is faster: the channel list stays ready behind it."
       ]
@@ -84,8 +105,10 @@
     {
       "v": "610",
       "date": "Dec 28, 2026",
-      "title": "On the TV the app opens sooner: the intro shows first while Home…",
-      "tags": [],
+      "title": "The app opens sooner on the TV",
+      "tags": [
+        "fast"
+      ],
       "items": [
         "On the TV the app opens sooner: the intro shows first while Home gets ready behind it, and any key ends the intro at once."
       ]
@@ -93,8 +116,10 @@
     {
       "v": "609",
       "date": "Dec 28, 2026",
-      "title": "Live TV is lighter, and Back from a full-screen channel always…",
-      "tags": [],
+      "title": "Back lands on your channel",
+      "tags": [
+        "fix"
+      ],
       "items": [
         "Live TV is lighter, and Back from a full-screen channel always returns to that channel in the list. Long channel names end in dots, so the LIVE sign keeps its place. Holding a person's picture opens its page the first time. Holding a category shows how many channels or titles you hide."
       ]
