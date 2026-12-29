@@ -4702,8 +4702,11 @@
     {
       "v": "1.112.0",
       "date": "Dec 29, 2026",
-      "title": "Who's watching: up to 5 people can share the app, each wi…",
-      "tags": [],
+      "title": "Who's watching: everybody has their own lists",
+      "tags": [
+        "new",
+        "look"
+      ],
       "items": [
         "Who's watching: up to 5 people can share the app, each with their own Continue watching, My List, favorite channels and searches. The services and Settings are shared.",
         "The app asks who is watching every time it opens. Click a face, or use the arrow keys and Enter. Right-click a face, or click the pencil, to change the name or the picture. You can use your own photo.",
