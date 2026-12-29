@@ -23,7 +23,7 @@ function Sparks(host,dust){var c=document.createElement("canvas"),g=c.getContext
 function split(h){var ps=h.matches("h1")?$$("[data-i18n]",h):[h];var n=0;ps.forEach(function(p){if(p.querySelector(".w"))return;var g2=false;p.classList.add("wsp");var ws=p.textContent.trim().split(/ +/);p.textContent="";ws.forEach(function(w,i){var o=document.createElement("span"),s=document.createElement("span");o.className="w"+(g2?" g2":"");s.textContent=w;s.style.setProperty("--i",n++);o.appendChild(s);p.appendChild(o);if(i<ws.length-1)p.appendChild(document.createTextNode(" "));if(/[.?!؟]$/.test(w))g2=true})})}
 var heads=$$("h1,main section h2");heads.forEach(split);heads.forEach(function(h){seen(h,function(){h.classList.add("in")},.2)});
 /* blocks */
-var rv=[".hero-s",".four>div",".steps li",".way",".faq details",".hd>p",".mg .tx p",".fam .tx p",".ug .tx p","#cform",".seg",".chips button"];
+var rv=[".hero-s",".four>div",".steps li",".way",".faq details",".hd>p",".mg .tx p",".fam .tx p",".osw",".wfs",".ug .tx p","#cform",".seg",".chips button"];
 rv.forEach(function(q){$$(q).forEach(function(e){e.classList.add("rv");e.style.setProperty("--i",[].indexOf.call(e.parentNode.children,e)%6);seen(e,function(){e.classList.add("in");setTimeout(function(){e.classList.remove("rv")},2200)},.12)})});
 function num(q){$$(q).forEach(function(p){[].forEach.call(p.children,function(c,i){c.style.setProperty("--n",Math.min(i,14))})})}
 function lists(){num("#fl ul");num("#epg .ep");num("#ten ol")}
@@ -47,11 +47,14 @@ var halo=el("halo","",pile),fans=["4K","HDR","FHD","1080p","MULTI","SD"].map(fun
 /* the outer cards lie furthest back */
 var FA=[-27,-18,-9,9,18,27];fans.forEach(function(f,i){f.style.zIndex=3-Math.abs(FA[i])/9});
 var cps=$$("#pile>span").map(function(s,i){var c=el("cp",IMG,pile),b=document.createElement("b");b.textContent=s.textContent;b.dir=/[\u0600-\u06ff]/.test(b.textContent)?"rtl":"ltr";c.appendChild(b);return c});
-var big=el("big3",'<div class="face bk"><img src="assets/wordmark.webp" alt=""></div><div class="face">'+IMG+'<div class="sh"></div></div><b class="stamp"></b>',pile),stamp=$(".stamp",big),fx=Sparks(pile),sp=0,won=false,T0=0,hx=0,hy=0;big.style.zIndex=9;fx&&($(".fx",pile).style.zIndex=12);
-function vers(){stamp.textContent=$(".one b").textContent}vers();
+var big=el("big3",'<div class="face bk"><img src="assets/wordmark.webp" alt=""></div><div class="face">'+IMG+'<div class="sh"></div></div><b class="stamp"></b>',pile),stamp=$(".stamp",big),fx=Sparks(pile),sp=0,man=null,eq=0,lt0=0,won=false,T0=0,hx=0,hy=0;big.style.zIndex=9;fx&&($(".fx",pile).style.zIndex=12);
+function vers(){stamp.dir="auto";stamp.textContent=$(".one b").textContent}vers();
 pile.addEventListener("pointermove",function(e){var r=pile.getBoundingClientRect();hx=(e.clientX-r.left)/r.width-.5;hy=(e.clientY-r.top)/r.height-.5});pile.addEventListener("pointerleave",function(){hx=hy=0});
-var tx=0,ty=0;
-live(mg,function(t){var r=mg.getBoundingClientRect(),p=cl(-r.top/(r.height-innerHeight));sp+=(p-sp)*.14;if(Math.abs(p-sp)<.0004)sp=p;p=sp;
+var tx=0,ty=0;document.addEventListener("one",function(e){man=e.detail});
+live(mg,function(t){var r=mg.getBoundingClientRect(),p=cl(-r.top/(r.height-innerHeight));sp+=(p-sp)*.14;if(Math.abs(p-sp)<.0004)sp=p;
+  /* the switch: pressed by hand it plays the whole scene forward or back, otherwise the scroll does */
+  var dt=Math.min(.05,(t-lt0)/1000);if(t-lt0>600){man=null}lt0=t;
+  if(man===null)eq=sp;else eq+=cl((man?1:.02)-eq,-dt/1.5,dt/1.9);p=eq;setOne(man===null?p>.45:man);
   var w=pile.clientWidth,h=pile.clientHeight,small=innerWidth<=600,rx=w*(small?.3:.39),ry=h*(small?.33:.34),spin=t/5200+p*3.4;
   cps.forEach(function(c,i){var e=io3(seg(p,.07+i*.022,.36+i*.022)),a=i/7*6.283+spin*(1-e*.2)+e*3.6,rad=1-e,z=Math.sin(a)*150*rad;
     c.style.transform="translate3d("+Math.cos(a)*rx*rad+"px,"+(Math.sin(a)*ry*rad+Math.sin(t/900+i*2)*7*rad)+"px,"+z+"px) rotateY("+(Math.cos(a)*-26*rad+Math.sin(e*Math.PI)*(i%2?72:-72))+"deg) rotateZ("+Math.sin(i*4+t/1700)*5*rad+"deg) scale("+(1+e*.9)+")";

@@ -115,21 +115,23 @@ var pin="";$("#keys").innerHTML=[1,2,3,4,5,6,7,8,9,0].map(function(n){return"<bu
 $("#keys").onclick=function(e){var n=e.target.closest("button");if(!n)return;pin+=n.textContent;$$("#dots i").forEach(function(d,i){d.className=i<pin.length?"on":""});if(pin.length<4)return;var good=pin==="2468",l=$("#lock"),v=pin;pin="";setTimeout(function(){$$("#dots i").forEach(function(d){d.className=""});if(good){l.classList.add("open");document.dispatchEvent(new Event("unlock"));$("#pinmsg").textContent=t("p_o");setTimeout(function(){l.classList.remove("open");$("#pinmsg").textContent=t("p_t")},6000)}else{l.classList.add("no");setTimeout(function(){l.classList.remove("no")},450)}},220)};
 
 /* ---------- every feature: [text key, devices t/p/w] ---------- */
-var FT=[["t_live",[["x_epg","tpw"],["x_catch","tpw"],["x_shift","tpw"],["x_rec","tpw"],["x_myrec","tpw"],["x_grid","tpw"],["x_catmenu","t"],["x_fav","tpw"],["x_recon","tpw"],["x_chk","tpw"]]],
-["x_mov",[["x_one","tpw"],["x_top","tpw"],["x_award","tpw"],["x_coll","tpw"],["x_sign","tpw"],["x_more","tpw"],["x_trailer","tpw"],["x_btr","tpw"],["x_cast","tpw"],["x_score","tpw"],["x_find","tpw"],["x_kb","t"],["x_sort","tp"],["x_cont","tpw"],["x_start","tpw"],["x_new","tpw"],["x_seen","tpw"],["x_list","tpw"],["x_dl","tpw"],["x_poster","tpw"]]],
+var FT=[["t_live",[["x_epg","tpw"],["x_catch","tpw"],["x_shift","tpw"],["x_rec","tpw"],["x_myrec","tpw"],["x_grid","tpw"],["x_catmenu","t"],["x_cathold","tp"],["x_fav","tpw"],["x_recon","tpw"],["x_chk","tpw"]]],
+["x_mov",[["x_one","tpw"],["x_onesw","tpw"],["x_top","tpw"],["x_award","tpw"],["x_coll","tpw"],["x_sign","tpw"],["x_more","tpw"],["x_trailer","tpw"],["x_btr","tpw"],["x_cast","tpw"],["x_score","tpw"],["x_find","tpw"],["x_kb","t"],["x_sort","tp"],["x_cont","tpw"],["x_start","tpw"],["x_new","tpw"],["x_seen","tpw"],["x_list","tpw"],["x_dl","tpw"],["x_poster","tpw"]]],
 ["x_play",[["x_skip","tpw"],["x_nextep","tpw"],["x_ten","tpw"],["x_audio","tpw"],["x_subs","tpw"],["x_sublang","tpw"],["x_delay","tpw"],["x_subf","w"],["x_style","tpw"],["x_pic","tpw"],["x_mini","pw"],["x_lock","pw"],["x_bri","pw"],["x_sleep","tpw"],["x_off","t"],["x_info","tpw"],["x_chrome","p"],["x_speed","tpw"],["x_slow","tw"]]],
 ["t_sports",[["x_scores","tpw"],["x_match","tpw"],["x_foryou","tpw"],["x_table","tpw"],["x_cards","tpw"]]],
 ["x_fam",[["x_pin","tpw"],["x_prot","tpw"],["x_words","tpw"],["x_age","tpw"],["x_relock","tpw"],["x_mail","tpw"]]],
 ["x_yours",[["x_theme","tpw"],["x_photo","tp"],["x_bg","w"],["x_rows","tpw"],["x_cats","tp"],["x_hide","tpw"],["x_weather","tpw"],["x_units","tpw"],["x_lang","tpw"],["x_text","w"],["x_sset","w"],["x_intro","t"],["x_fit","tp"]]],
-["x_acc",[["x_login","tpw"],["x_file","tpw"],["x_many","tpw"],["x_own","tpw"],["x_qr","t"],["x_prov","tw"],["x_exp","tpw"],["x_sync","tpw"],["x_backup","tpw"],["x_keys","tpw"],["x_upd","tpw"],["x_tray","w"],["x_help","tpw"],["x_noads","tpw"]]]],dev="";
+["x_acc",[["x_who","tpw"],["x_login","tpw"],["x_file","tpw"],["x_many","tpw"],["x_own","tpw"],["x_qr","t"],["x_prov","tw"],["x_exp","tpw"],["x_sync","tpw"],["x_backup","tpw"],["x_keys","tpw"],["x_upd","tpw"],["x_tray","w"],["x_help","tpw"],["x_noads","tpw"]]]],dev="";
 /* A feature shows only when the PUBLIC app has it: version.json (written by publish-public.js) says which version is out.
    New feature: add it to FT + lang.js, and here the first version that has it (a = Android TV + phones, w = Windows). */
-var NEED={x_shift:{a:605,w:"1.109.0"},x_chk:{a:605},x_photo:{a:589},x_sublang:{a:590,w:"1.108.0"},x_skip:{a:591,w:"1.108.0"},x_delay:{a:591,w:"1.108.0"},x_sleep:{w:"1.108.0"},x_info:{w:"1.108.0"},
+var NEED={x_onesw:{a:613,w:"1.111.0"},x_who:{a:608,w:"1.112.0"},x_cathold:{a:598},x_shift:{a:605,w:"1.109.0"},x_chk:{a:605},x_photo:{a:589},x_sublang:{a:590,w:"1.108.0"},x_skip:{a:591,w:"1.108.0"},x_delay:{a:591,w:"1.108.0"},x_sleep:{w:"1.108.0"},x_info:{w:"1.108.0"},
 x_subs:{w:"1.98.0"},x_subf:{w:"1.98.0"},x_style:{w:"1.98.0"},x_keys:{w:"1.98.0"},x_one:{w:"1.99.0"},x_own:{w:"1.101.0"},x_poster:{w:"1.104.0"},x_sset:{w:"1.107.0"}};
 var pub={a:585,w:"1.108.0"},vd=null;
 function older(a,b){a=String(a).split(".");b=String(b).split(".");for(var i=0;i<3;i++){var q=(+a[i]||0)-(+b[i]||0);if(q)return q<0}return false}
 function on(x){var n=NEED[x[0]]||{},s=x[1];if(n.a&&older(pub.a,n.a))s=s.replace(/[tp]/g,"");if(n.w&&older(pub.w,n.w))s=s.replace("w","");return s}
-function feats(){var f=function(l){return l.filter(function(x){var s=on(x);return dev?s.indexOf(dev)>=0:s}).map(function(x){return"<li>"+esc(t(x[0]))+"</li>"}).join("")};
+/* "Now on: Windows, Android TV ..." beside a feature; follows the public versions like the list does */
+function devs(){$$("[data-dev]").forEach(function(e){var x;FT.forEach(function(g){g[1].forEach(function(y){if(y[0]===e.dataset.dev)x=y})});var s=on(x),d=[];if(s.indexOf("t")>=0)d.push("Android TV","Fire TV");if(s.indexOf("p")>=0)d.push(t("phone"));if(s.indexOf("w")>=0)d.push("Windows");e.textContent=d.length?t("av").replace("{d}",d.join(", ")):""})}
+function feats(){devs();var f=function(l){return l.filter(function(x){var s=on(x);return dev?s.indexOf(dev)>=0:s}).map(function(x){return"<li>"+esc(t(x[0]))+"</li>"}).join("")};
   $("#fl").innerHTML=FT.map(function(g){var l=f(g[1]);return l?'<div class="fc"><h3>'+t(g[0])+"</h3><ul>"+l+"</ul></div>":""}).join("");document.dispatchEvent(new Event("feats"))}
 function seg(id,fn){$(id).onclick=function(e){var b=e.target.closest("button");if(!b)return;$$("button",this).forEach(function(x){x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b)});fn(b)}}
 seg("#seg",function(b){dev=b.dataset.d;feats()});
@@ -175,4 +177,28 @@ function setL(l){lang=LANG[l]?l:"en";try{localStorage.setItem("lang",lang)}catch
 $("#lang").onchange=function(){setL(this.value)};
 setL("en");
 setInterval(function(){if(!document.hidden&&!$("#epg").contains(document.activeElement))epg()},6e4);
+
+/* ---------- one card per title: the switch ---------- */
+var one=$("#one");
+window.setOne=function(v){if(one.getAttribute("aria-checked")!==String(v)||!$("#one-s").textContent){one.setAttribute("aria-checked",v);$("#one-s").textContent=t(v?"m_on":"m_off")}};
+one.onclick=function(){var v=one.getAttribute("aria-checked")!=="true";setOne(v);$("#pile").classList.toggle("off",!v);document.dispatchEvent(new CustomEvent("one",{detail:v}))};
+
+/* ---------- who's watching: the chosen face opens into that person's picture ---------- */
+var WP=[["Maya","tide",23,62,["meridian","golden","harbor"],1],["Leo","kilo",48,55,["orbit","ninth","atlas"]],["Nour","lanterns",16,84,["tide","salt","northern"]],["Sam","salt",71,38,["ember","kilo","meridian"]]],wi=0,wbg=$("#wbg"),wfs=$("#wfs"),wtm=0;
+function wname(p){return p[0]||t("w_you")}
+function wface(){wfs.innerHTML=WP.map(function(p,i){return'<button data-w="'+i+'" aria-pressed="'+(i===wi)+'"><i><img src="assets/person/'+p[1]+'.webp" alt="" width="256" height="256"></i><b dir="auto">'+esc(wname(p))+"</b></button>"}).join("")+(WP.length<5?'<button data-w="add"><i class="ad"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></i><b>'+t("w_add")+"</b></button>":"")}
+function wshow(){var p=WP[wi],n=esc(wname(p));$("#wst").innerHTML='<div class="wn">'+(p[2]?"<em>"+t("w_was").replace("{n}","<bdi>"+n+"</bdi>")+'</em><strong dir="ltr">'+esc(F[p[1]][0])+"</strong><span>"+(p[5]?t("w_ep")+" \u00a0\u2022\u00a0 ":"")+t("w_left").replace("{m}",p[2])+'</span><u><i style="--w:'+p[3]/100+'"></i></u>':"<em>"+n+"</em><strong>"+t("w_new")+"</strong><span>"+t("w_new2")+"</span>")+'</div><div class="wl">'+(p[4].length?"<h3>"+t("w_list").replace("{n}","<bdi>"+n+"</bdi>")+"</h3><div>"+p[4].map(function(k){return'<img src="'+art(k,"p")+'" alt="'+esc(F[k][0])+'" width="480" height="720">'}).join("")+"</div>":"")+"</div>"}
+function wpick(i,first){wi=i;$$("button",wfs).forEach(function(b){b.setAttribute("aria-pressed",b.dataset.w===String(i))});wshow();
+  var m=new Image();m.alt="";m.src=art(WP[i][1],"w");wbg.appendChild(m);
+  var end=function(){while(wbg.firstChild!==m)wbg.removeChild(wbg.firstChild)};
+  if(first||calm){end();return}
+  var a=wbg.getBoundingClientRect(),f=$('[data-w="'+i+'"] i',wfs).getBoundingClientRect(),at=" at "+(f.left+f.width/2-a.left)+"px "+(f.top+f.height/2-a.top)+"px";
+  m.style.clipPath="circle(0"+at+")";(m.decode?m.decode():Promise.resolve()).catch(function(){}).then(function(){if(m.parentNode){m.style.clipPath="";m.animate([{clipPath:"circle("+f.width/2+"px"+at+")"},{clipPath:"circle("+Math.hypot(a.width,a.height)+"px"+at+")"}],{duration:1100,easing:"cubic-bezier(.6,0,.2,1)"}).onfinish=function(){if(m===wbg.lastChild)end()}}})}
+wfs.onclick=function(e){var b=e.target.closest("button");if(!b)return;clearInterval(wtm);wtm=-1;var i=b.dataset.w;
+  if(i==="add"){WP.push(["","golden",0,0,[]]);i=WP.length-1;wi=i;wface();$('[data-w="'+i+'"]',wfs).focus({preventScroll:true})}else if(+i===wi)return;wpick(+i)};
+wfs.addEventListener("focusin",function(e){if(e.target.matches(":focus-visible")){clearInterval(wtm);wtm=-1}});
+function wtext(){wface();wshow();setOne(one.getAttribute("aria-checked")==="true");$("#one-s").textContent=t(one.getAttribute("aria-checked")==="true"?"m_on":"m_off");devs()}
+wtext();wpick(0,1);document.addEventListener("lang",wtext);
+/* shows the people one after the other until the visitor chooses */
+if(!calm)new IntersectionObserver(function(e){if(wtm===-1)return;clearInterval(wtm);if(e[0].isIntersecting)wtm=setInterval(function(){wpick((wi+1)%WP.length)},4800)},{threshold:.4}).observe(wfs);
 })();

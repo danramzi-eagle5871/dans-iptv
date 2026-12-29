@@ -73,3 +73,10 @@
 @supports(animation-timeline:view()){.mo .gbg img{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 45%}@keyframes rise{from{transform:scale(.72);opacity:.25}to{transform:none;opacity:1}}}
 @media(max-width:960px){.mo .mg{grid-template-columns:1fr}.mo .pile{height:52vh}.mo .merge{height:400vh}.big3,.fan{height:76%}}
 @media(max-width:600px){.stamp{right:-14px;padding:7px 20px 7px 13px;bottom:18px}.fan b{top:8px}.fan.l b{left:8px}.fan.r b{right:8px}}
+
+/* who's watching: the person's details arrive after the picture has opened */
+.mo .wn>*{animation:wup .7s var(--e) both}.mo .wn>:nth-child(2){animation-delay:.08s}.mo .wn>:nth-child(3){animation-delay:.16s}.mo .wn>:nth-child(4){animation-delay:.24s}@keyframes wup{from{opacity:0;transform:translateY(22px)}}
+.mo .wn u i{animation:wbar 1s .35s var(--e) both}@keyframes wbar{from{transform:scaleX(0)}}
+.mo .wl img{animation:wcard .8s var(--e) both}.mo .wl img:nth-child(2){animation-delay:.1s}.mo .wl img:nth-child(3){animation-delay:.2s}@keyframes wcard{from{opacity:0;transform:translateY(60px) rotate(6deg)}}
+@media(max-width:960px){.mo .mg{height:calc(100svh - 84px);grid-template-rows:auto minmax(0,1fr);gap:14px}.mo .pile{height:100%}}
+@media(min-width:601px) and (max-width:960px){.mo .pile{max-height:66vw;align-self:center;width:100%}}
