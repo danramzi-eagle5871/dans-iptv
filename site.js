@@ -184,10 +184,10 @@ window.setOne=function(v){if(one.getAttribute("aria-checked")!==String(v)||!$("#
 one.onclick=function(){var v=one.getAttribute("aria-checked")!=="true";setOne(v);$("#pile").classList.toggle("off",!v);document.dispatchEvent(new CustomEvent("one",{detail:v}))};
 
 /* ---------- who's watching: the chosen face opens into that person's picture ---------- */
-var WP=[["Maya","tide",23,62,["meridian","golden","harbor"],1],["Leo","kilo",48,55,["orbit","ninth","atlas"]],["Nour","lanterns",16,84,["tide","salt","northern"]],["Sam","salt",71,38,["ember","kilo","meridian"]]],wi=0,wbg=$("#wbg"),wfs=$("#wfs"),wtm=0;
+var WP=[["Maya","tide"],["Leo","kilo"],["Nour","lanterns"],["Sam","salt"]],wi=0,wbg=$("#wbg"),wfs=$("#wfs"),wtm=0;
 function wname(p){return p[0]||t("w_you")}
 function wface(){wfs.innerHTML=WP.map(function(p,i){return'<button data-w="'+i+'" aria-pressed="'+(i===wi)+'"><i><img src="assets/person/'+p[1]+'.webp" alt="" width="256" height="256"></i><b dir="auto">'+esc(wname(p))+"</b></button>"}).join("")+(WP.length<5?'<button data-w="add"><i class="ad"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></i><b>'+t("w_add")+"</b></button>":"")}
-function wshow(){var p=WP[wi],n=esc(wname(p));$("#wst").innerHTML='<div class="wn">'+(p[2]?"<em>"+t("w_was").replace("{n}","<bdi>"+n+"</bdi>")+'</em><strong dir="ltr">'+esc(F[p[1]][0])+"</strong><span>"+(p[5]?t("w_ep")+" \u00a0\u2022\u00a0 ":"")+t("w_left").replace("{m}",p[2])+'</span><u><i style="--w:'+p[3]/100+'"></i></u>':"<em>"+n+"</em><strong>"+t("w_new")+"</strong><span>"+t("w_new2")+"</span>")+'</div><div class="wl">'+(p[4].length?"<h3>"+t("w_list").replace("{n}","<bdi>"+n+"</bdi>")+"</h3><div>"+p[4].map(function(k){return'<img src="'+art(k,"p")+'" alt="'+esc(F[k][0])+'" width="480" height="720">'}).join("")+"</div>":"")+"</div>"}
+function wshow(){var p=WP[wi];$("#wst").innerHTML='<div class="wn"><strong dir="auto">'+esc(wname(p))+"</strong>"+(p[0]?"":"<span>"+t("w_new2")+"</span>")+"</div>"}
 function wpick(i,first){wi=i;$$("button",wfs).forEach(function(b){b.setAttribute("aria-pressed",b.dataset.w===String(i))});wshow();
   var m=new Image();m.alt="";m.src=art(WP[i][1],"w");wbg.appendChild(m);
   var end=function(){while(wbg.firstChild!==m)wbg.removeChild(wbg.firstChild)};
@@ -195,7 +195,7 @@ function wpick(i,first){wi=i;$$("button",wfs).forEach(function(b){b.setAttribute
   var a=wbg.getBoundingClientRect(),f=$('[data-w="'+i+'"] i',wfs).getBoundingClientRect(),at=" at "+(f.left+f.width/2-a.left)+"px "+(f.top+f.height/2-a.top)+"px";
   m.style.clipPath="circle(0"+at+")";(m.decode?m.decode():Promise.resolve()).catch(function(){}).then(function(){if(m.parentNode){m.style.clipPath="";m.animate([{clipPath:"circle("+f.width/2+"px"+at+")"},{clipPath:"circle("+Math.hypot(a.width,a.height)+"px"+at+")"}],{duration:1100,easing:"cubic-bezier(.6,0,.2,1)"}).onfinish=function(){if(m===wbg.lastChild)end()}}})}
 wfs.onclick=function(e){var b=e.target.closest("button");if(!b)return;clearInterval(wtm);wtm=-1;var i=b.dataset.w;
-  if(i==="add"){WP.push(["","golden",0,0,[]]);i=WP.length-1;wi=i;wface();$('[data-w="'+i+'"]',wfs).focus({preventScroll:true})}else if(+i===wi)return;wpick(+i)};
+  if(i==="add"){WP.push(["","golden"]);i=WP.length-1;wi=i;wface();$('[data-w="'+i+'"]',wfs).focus({preventScroll:true})}else if(+i===wi)return;wpick(+i)};
 wfs.addEventListener("focusin",function(e){if(e.target.matches(":focus-visible")){clearInterval(wtm);wtm=-1}});
 function wtext(){wface();wshow();setOne(one.getAttribute("aria-checked")==="true");$("#one-s").textContent=t(one.getAttribute("aria-checked")==="true"?"m_on":"m_off");devs()}
 wtext();wpick(0,1);document.addEventListener("lang",wtext);
