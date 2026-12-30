@@ -1,6 +1,69 @@
 {
   "android": [
     {
+      "v": "626",
+      "date": "Dec 30, 2026",
+      "title": "Fixed: while scrolling very fast, the app could close by itself in…",
+      "tags": [],
+      "items": [
+        "Fixed: while scrolling very fast, the app could close by itself in rare cases when a list changed at that same moment."
+      ]
+    },
+    {
+      "v": "625",
+      "date": "Dec 29, 2026",
+      "title": "The IMDb score in the search list now appears together with the…",
+      "tags": [],
+      "items": [
+        "The IMDb score in the search list now appears together with the poster for titles the app already knows, and much sooner for new ones. Scores are remembered longer. With your own free OMDb key (Settings) the scores of the titles on the screen are fetched ahead."
+      ]
+    },
+    {
+      "v": "624",
+      "date": "Dec 29, 2026",
+      "title": "The Year filter and Search now also find titles your service sends…",
+      "tags": [],
+      "items": [
+        "The Year filter and Search now also find titles your service sends without a year: the app looks the years up quietly in the background and remembers them. The app's own keyboard opens everywhere you type on the TV, also in Settings, with a cursor you can move. You can switch it off in Settings. The search list no longer has a quality column; the versions stand on the card beside it."
+      ]
+    },
+    {
+      "v": "623",
+      "date": "Dec 29, 2026",
+      "title": "The search list on the TV now also shows the year of titles your…",
+      "tags": [],
+      "items": [
+        "The search list on the TV now also shows the year of titles your service sends without one. The card beside it is shorter: score, year, length, genre and the versions. The quality column is called \"Highest Quality\"."
+      ]
+    },
+    {
+      "v": "622",
+      "date": "Dec 29, 2026",
+      "title": "Searching in Movies and Series on the TV now shows a list instead of…",
+      "tags": [],
+      "items": [
+        "Searching in Movies and Series on the TV now shows a list instead of posters: number, title, year, category and the best quality your service offers. Beside it stands the big poster with the details of the title you are on. Left or Back brings the categories back."
+      ]
+    },
+    {
+      "v": "621",
+      "date": "Dec 29, 2026",
+      "title": "Long channel and category names now slide as smoothly as the movie…",
+      "tags": [],
+      "items": [
+        "Long channel and category names now slide as smoothly as the movie titles. The first search result is no longer cut off at the top."
+      ]
+    },
+    {
+      "v": "620",
+      "date": "Dec 29, 2026",
+      "title": "Back on Who's watching?",
+      "tags": [],
+      "items": [
+        "Back on Who's watching? now asks \"Exit the app?\" first. On the basic themes the service button at the top shows the picture of the person who is watching. The subtitle and sound languages inside a movie are always written in the language of the app."
+      ]
+    },
+    {
       "v": "619",
       "date": "Dec 28, 2026",
       "title": "Always choose who is watching",
