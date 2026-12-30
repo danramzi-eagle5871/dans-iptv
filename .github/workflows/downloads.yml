@@ -1,9 +1,9 @@
-# Counts the downloads of EVERY release, first to newest, once an hour.
+# Counts the downloads of EVERY release, first to newest. Asks for every 15 minutes; GitHub skips many turns (hourly really ran every 4 to 11 hours, Dec 2026).
 # Result: downloads.json on the separate branch "stats" (main is never touched). Both websites read it.
 name: Download numbers
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
