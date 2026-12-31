@@ -9,8 +9,7 @@
 .mo[lang=ar] .w{padding-block:.3em .4em;margin-block:-.3em -.4em}
 .mo .w>span{display:inline-block;transform:translateY(125%) rotate(7deg);transform-origin:0 100%;transition:transform .95s var(--e) calc(var(--i)*75ms)}
 .mo .in .w>span,.mo .in.wsp .w>span{transform:none}
-.mo .au.wsp{background:none;color:inherit}.mo .au .w>span{background:linear-gradient(100deg,var(--gold-7),var(--gold-5) 40%,#fffbe8 50%,var(--gold-3) 60%,var(--gold-5));background-size:260% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;animation:foil 7s 1.2s ease-in-out infinite}
-@keyframes foil{0%,55%{background-position:100% 0}90%,100%{background-position:0 0}}
+.mo .au.wsp{background:none;color:inherit}.mo .au .w>span{color:var(--gold-3)}
 /* blocks that arrive one after the other; the state sits on the container, so lists may be redrawn */
 .mo .rv{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .9s var(--e);transition-delay:calc(var(--i,0)*80ms)}.mo .rv.in{opacity:1;transform:none}
 .mo .hero-s.rv{transition-delay:.45s}
@@ -53,7 +52,6 @@
 /* guide */
 .mo .ep button{transition:clip-path .9s var(--e),background .2s;transition-delay:calc(var(--n,0)*70ms),0s;clip-path:inset(0 0 0 0)}.mo #epg:not(.in) .ep button{clip-path:inset(0 100% 0 0)}.mo[dir=rtl] #epg:not(.in) .ep button{clip-path:inset(0 0 0 100%)}
 .mo .pin3{transform-origin:50% 0;transition:transform 1.1s .7s var(--e)}.mo #epg:not(.in) .pin3{transform:scaleY(0)}.mo .pin3:before{animation:ping 2s infinite}@keyframes ping{0%{box-shadow:0 0 0 0 #ff5548aa}70%,100%{box-shadow:0 0 0 13px #ff554800}}
-.mo .et img{animation:drift 22s ease-in-out infinite alternate}@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.13) translateX(-2%)}}
 /* match */
 .mo .sbg img{transition:opacity 1.6s,filter 1.6s}.mo .sport:not(.lit) .sbg img{opacity:.12;filter:brightness(.5)}.mo .sport.lit .sbg img{animation:flood 1.5s steps(1)}@keyframes flood{0%{opacity:.12}12%{opacity:.5}18%{opacity:.15}30%{opacity:.6}38%{opacity:.25}50%,100%{opacity:.62}}
 .mo .board{transition:clip-path 1.1s var(--e)}.mo .board:not(.in){clip-path:polygon(50% 0,50% 0,50% 100%,50% 100%)}
@@ -61,15 +59,12 @@
 .mo .spl li{transition:color .2s,transform .3s var(--e)}.mo .spl li:hover{color:var(--gold-3);transform:translateY(-4px)}
 /* devices */
 .mo .devs figure{transition:transform 1s var(--e),opacity .7s}.mo .devs:not(.in) figure{opacity:0;transform:translateY(90px)}.mo .d-pc{transition-delay:.12s!important}.mo .d-ph{transition-delay:.24s!important}
-.fly{position:absolute;z-index:5;border-radius:8px;overflow:hidden;box-shadow:0 0 0 2px var(--gold-3),0 0 50px #dcb058aa;pointer-events:none;transform-origin:0 0}.fly img{width:100%;height:100%;object-fit:cover}
-.mo .got .sc1{animation:got .9s var(--e)}@keyframes got{30%{transform:scale(1.07);box-shadow:0 0 0 2px var(--gold-3),0 0 60px #dcb058}}
+.fly{position:absolute;z-index:5;border-radius:8px;overflow:hidden;box-shadow:0 0 0 2px var(--gold-3);pointer-events:none;transform-origin:0 0}.fly img{width:100%;height:100%;object-fit:cover}
+.mo .got .sc1{animation:got .9s var(--e)}@keyframes got{30%{transform:scale(1.07);box-shadow:0 0 0 2px var(--gold-3)}}
 /* PIN */
-.mo .lp img{animation:bob 6s ease-in-out infinite alternate}.mo .lp img:nth-child(2){animation-duration:7.5s}.mo .lp img:nth-child(3){animation-duration:5.2s}@keyframes bob{from{translate:0 -9px}to{translate:0 9px}}
 .mo .keys button{transition:transform .15s,background .15s}.mo .keys button:active{transform:scale(.9)}
 /* shield */
-.mo .gbg:after{content:"";position:absolute;top:0;width:min(78vw,1300px);aspect-ratio:16/9;background:linear-gradient(108deg,transparent 42%,#fff3c455 50%,transparent 58%);background-size:320% 100%;mix-blend-mode:screen;-webkit-mask:radial-gradient(closest-side,#000 40%,transparent 62%);mask:radial-gradient(closest-side,#000 40%,transparent 62%);animation:sweep 6s ease-in-out infinite}@keyframes sweep{0%,35%{background-position:115% 0}75%,100%{background-position:-15% 0}}
 .mo #copy span{perspective:200px}.mo #copy span.fl1{animation:flap .16s linear}@keyframes flap{from{transform:rotateX(-80deg)}to{transform:none}}
-.mo .ft>img{-webkit-mask:linear-gradient(100deg,#000 40%,#0006 50%,#000 60%) 0 0/300% 100%;mask:linear-gradient(100deg,#000 40%,#0006 50%,#000 60%) 0 0/300% 100%;animation:foot 6s linear infinite}@keyframes foot{from{-webkit-mask-position:150% 0;mask-position:150% 0}to{-webkit-mask-position:-50% 0;mask-position:-50% 0}}
 @supports(animation-timeline:view()){.mo .gbg img{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 45%}@keyframes rise{from{transform:scale(.72);opacity:.25}to{transform:none;opacity:1}}}
 @media(max-width:960px){.mo .mg{grid-template-columns:1fr}.mo .pile{height:52vh}.mo .merge{height:400vh}.big3,.fan{height:76%}}
 @media(max-width:600px){.stamp{right:-14px;padding:7px 20px 7px 13px;bottom:18px}.fan b{top:8px}.fan.l b{left:8px}.fan.r b{right:8px}}
