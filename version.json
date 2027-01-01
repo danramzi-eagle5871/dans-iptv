@@ -7,22 +7,11 @@
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
-    "version": "1.118.2",
+    "version": "1.118.3",
     "updated": "Dec 31, 2026",
     "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe",
     "notes": [
-      "Adding a service with a lot of movies: the app opens as soon as the channels, series and movies are here, and never later than…",
-      "The set-up screen shows what really arrived (MB, pages, number of titles) and says when your provider is busy.",
-      "Home shows the newest movies and series at once while the full page is being made.",
-      "The message shown when you switch to another service is now in the middle of the screen and no longer covers the menu.",
-      "Platforms is now in the side menu too (Live TV, Catch Up, Movies, Series, Settings), above My List.",
-      "Seven new languages: Italian, Portuguese (Brazil), Dutch, Polish, Turkish, Russian and Persian.",
-      "Everything follows the language: menus, settings, messages, the player, sports, dates and times, and the stories of movies and…",
-      "Persian is written from right to left, so the whole app is mirrored, like in Arabic.",
-      "Fixed in every language: the statistics of a game, the messages about a saved backup and a wrong PIN, and the sound details in…",
-      "Fixed: one movie, one series and one game no longer show the word for many.",
-      "Fixed in Arabic: the MAC address of your device in Settings could be shown in the wrong order (when it starts with two…",
-      "The hints in the typing boxes of Settings are no longer cut off."
+      "Sports > My teams: every sport and every league with teams can be picked now."
     ]
   }
 }
