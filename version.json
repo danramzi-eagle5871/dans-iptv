@@ -9,6 +9,14 @@
   "windows": {
     "version": "1.125.0",
     "updated": "Jan 1, 2027",
-    "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe"
+    "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe",
+    "notes": [
+      "Platform Hub: two new groups, \"Movie studios\" (28 cards) and \"TV channels\" (9 cards).",
+      "Platform Hub: new cards FX, History, Viu, OSN+, Yango Play and TOD, and many series that were missing are there now.",
+      "Fixed: different movies or series with the same name no longer stand on one card.",
+      "Fixed: \"Choose a version\" no longer lists another film that only has the same name.",
+      "The year stands next to \"Movie\" or \"Series\" on the cards, checked with the movie database.",
+      "Fixed: since January 1 the Premiere home could stop with a message and show the classic home."
+    ]
   }
 }

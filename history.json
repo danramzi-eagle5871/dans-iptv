@@ -4859,8 +4859,10 @@
     {
       "v": "1.125.0",
       "date": "Jan 1, 2027",
-      "title": "Platform Hub: two new groups",
-      "tags": [],
+      "title": "Movie studios and TV channels",
+      "tags": [
+        "new"
+      ],
       "items": [
         "Platform Hub: two new groups. \"Movie studios\" has Marvel, DC, Pixar, DreamWorks, Disney, Lucasfilm (Star Wars), Universal, Paramount, Warner Bros., Studio Ghibli and more; \"TV channels\" has BBC, ABC, NBC, CBS, FOX, ITV, Disney Channel, National Geographic and Nickelodeon. The cards appear one after the other the first time you open the page.",
         "A studio shows the movies and series it is named for as a maker in the movie database, so one movie can stand on two cards. A channel shows the series that started there; one that moved to it later stays on its first channel.",
@@ -4870,8 +4872,10 @@
     {
       "v": "1.124.1",
       "date": "Jan 1, 2027",
-      "title": "The year now stands next to \"Movie\" or \"Series\" on the ca…",
-      "tags": [],
+      "title": "The year on every card",
+      "tags": [
+        "new"
+      ],
       "items": [
         "The year now stands next to \"Movie\" or \"Series\" on the cards in Search, My List and your own Home rows, and after the name in Movies and Series, also when your service did not write it. It comes from the movie database, and the title is checked first (name, year, length, seasons). A recording the database does not know, like a match or a race, has no year.",
         "In Movies and Series a long name is shortened, never its year, and a year is no longer written twice.",
@@ -4881,8 +4885,10 @@
     {
       "v": "1.124.0",
       "date": "Jan 1, 2027",
-      "title": "Series are checked too: when several series have the same…",
-      "tags": [],
+      "title": "Series with the same name are checked",
+      "tags": [
+        "fix"
+      ],
       "items": [
         "Series are checked too: when several series have the same name, the app compares the seasons, the number of episodes and their lengths. A series that showed the wrong story, actors and poster now shows its own, and stands with its other copies.",
         "Movies with a year in their name: a movie that showed the details of a film of another year now shows its own.",
@@ -4892,8 +4898,10 @@
     {
       "v": "1.123.1",
       "date": "Jan 1, 2027",
-      "title": "Fixed: a movie could still have a different film with the…",
-      "tags": [],
+      "title": "The right film in \"Choose a version\"",
+      "tags": [
+        "fix"
+      ],
       "items": [
         "Fixed: a movie could still have a different film with the same name in \"Choose a version\". Many services only copy the length of a film, so it always looked right. When you press Watch now, the app reads the real length from the video itself (about 3 seconds, once for each such copy). If it is another film, it leaves the list."
       ]
@@ -4901,8 +4909,11 @@
     {
       "v": "1.123.0",
       "date": "Jan 1, 2027",
-      "title": "Fixed: different movies with the same name could stand on…",
-      "tags": [],
+      "title": "Movies with the same name no longer mix",
+      "tags": [
+        "fix",
+        "new"
+      ],
       "items": [
         "Fixed: different movies with the same name could stand on one card, so another film started than the one you chose. The app now compares the length of the file with the length of the film. A file that is another film leaves the card.",
         "Fixed: \"Choose a version\" listed movies that only had the same name.",
@@ -4912,8 +4923,10 @@
     {
       "v": "1.122.0",
       "date": "Jan 1, 2027",
-      "title": "Platform Hub: many series that were missing from their pl…",
-      "tags": [],
+      "title": "Platform cards: missing series found",
+      "tags": [
+        "fix"
+      ],
       "items": [
         "Platform Hub: many series that were missing from their platform card are there now. A series that two platforms brought out together is on both cards, and so are Arabic series that TV channels and platforms share."
       ]
@@ -4921,8 +4934,10 @@
     {
       "v": "1.121.0",
       "date": "Jan 1, 2027",
-      "title": "Platform Hub: four new cards, Viu, OSN+, Yango Play and TOD",
-      "tags": [],
+      "title": "Viu, OSN+, Yango Play and TOD",
+      "tags": [
+        "new"
+      ],
       "items": [
         "Platform Hub: four new cards, Viu, OSN+, Yango Play and TOD. Each one shows the series and films that platform made and that your own service has.",
         "Platform Hub: series that could be missing from the platform cards and from Arabic Shows are found now."
@@ -4931,8 +4946,10 @@
     {
       "v": "1.120.2",
       "date": "Jan 1, 2027",
-      "title": "Fixed: since January 1 the Premiere home could stop with …",
-      "tags": [],
+      "title": "Premiere home fixed for 2027",
+      "tags": [
+        "fix"
+      ],
       "items": [
         "Fixed: since January 1 the Premiere home could stop with a message and show the classic home instead. Your Premiere home comes back by itself after this update."
       ]
