@@ -4781,8 +4781,10 @@
     {
       "v": "1.120.1",
       "date": "Dec 31, 2026",
-      "title": "Sports: the rows glide softly when you turn the mouse whe…",
-      "tags": [],
+      "title": "Sports: soft, gliding rows",
+      "tags": [
+          "look"
+        ],
       "items": [
         "Sports: the rows glide softly when you turn the mouse wheel, press the arrows or use the keyboard, and stop on a full card."
       ]
@@ -4790,8 +4792,10 @@
     {
       "v": "1.120.0",
       "date": "Dec 31, 2026",
-      "title": "Sports > Soccer: 17 more leagues, among them a new group …",
-      "tags": [],
+      "title": "Arab leagues and top scorers",
+      "tags": [
+          "new"
+        ],
       "items": [
         "Sports > Soccer: 17 more leagues, among them a new group \"Arab leagues\" (Egypt, Morocco, Tunisia, Algeria, UAE, Qatar, Iraq, Jordan, Kuwait, Bahrain, Oman, Syria, Libya, Lebanon), and Russia, Poland and Iran.",
         "Sports > Soccer: a new button \"Top scorers\" in the big leagues (goals, assists, matches).",
@@ -4802,7 +4806,10 @@
       "v": "1.119.0",
       "date": "Dec 31, 2026",
       "title": "Sports has a new look",
-      "tags": [],
+      "tags": [
+          "look",
+          "new"
+        ],
       "items": [
         "Sports has a new look. The page opens with a big arena in the colours of both teams, with the stadium, the players and the score.",
         "Live games are floodlight cards, and the score rolls when a team scores. Click a game and the card opens into the match.",
