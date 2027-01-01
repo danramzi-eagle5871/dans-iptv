@@ -1,6 +1,69 @@
 {
   "android": [
     {
+      "v": "633",
+      "date": "Dec 31, 2026",
+      "title": "The collections on Home (Christmas, Oscar winners and all the…",
+      "tags": [],
+      "items": [
+        "The collections on Home (Christmas, Oscar winners and all the others) can now be sorted and filtered by genre, year and rating, like the genre pages. On the TV, Back in the middle of a long page first goes to its top, and the next Back goes home. Fixed: a double press on Back could ask to exit the app. Genre pages are ready faster when you open them again."
+      ]
+    },
+    {
+      "v": "632",
+      "date": "Dec 31, 2026",
+      "title": "After an update, the movie numbers on the platform and language…",
+      "tags": [],
+      "items": [
+        "After an update, the movie numbers on the platform and language cards appear sooner. On phones, big numbers no longer touch the edge of a card."
+      ]
+    },
+    {
+      "v": "631",
+      "date": "Dec 31, 2026",
+      "title": "Platform Hub: new cards by language (Turkish, German, French, Korean…",
+      "tags": [],
+      "items": [
+        "Platform Hub: new cards by language (Turkish, German, French, Korean and more). They appear by themselves when your library has 100 titles or more in that language."
+      ]
+    },
+    {
+      "v": "630",
+      "date": "Dec 31, 2026",
+      "title": "Platform Hub on the TV: one slim line on top, so more platforms fit…",
+      "tags": [],
+      "items": [
+        "Platform Hub on the TV: one slim line on top, so more platforms fit on the screen."
+      ]
+    },
+    {
+      "v": "629",
+      "date": "Dec 31, 2026",
+      "title": "New: Platform Hub",
+      "tags": [],
+      "items": [
+        "New: Platform Hub. One card per streaming platform with its own movies and series, on Home, in the side menu and in the phone's Library. Platform and genre pages can be sorted and filtered by genre, year and rating."
+      ]
+    },
+    {
+      "v": "628",
+      "date": "Dec 31, 2026",
+      "title": "Live TV: pressing Up in the channel list now always moves one…",
+      "tags": [],
+      "items": [
+        "Live TV: pressing Up in the channel list now always moves one channel at a time. Channels of some services that showed \"Reconnecting\" about once a minute now keep playing."
+      ]
+    },
+    {
+      "v": "627",
+      "date": "Dec 31, 2026",
+      "title": "Adding a new account is much faster: the app opens after about 15 to…",
+      "tags": [],
+      "items": [
+        "Adding a new account is much faster: the app opens after about 15 to 60 seconds, 90 at most, instead of minutes. The percent on the setup screen is now real, with the number of series and movies beside it, and Home shows the newest titles right away while the rest is finished quietly."
+      ]
+    },
+    {
       "v": "626",
       "date": "Dec 30, 2026",
       "title": "No more closing while scrolling fast",
@@ -4783,8 +4846,8 @@
       "date": "Dec 31, 2026",
       "title": "Sports: soft, gliding rows",
       "tags": [
-          "look"
-        ],
+        "look"
+      ],
       "items": [
         "Sports: the rows glide softly when you turn the mouse wheel, press the arrows or use the keyboard, and stop on a full card."
       ]
@@ -4794,8 +4857,8 @@
       "date": "Dec 31, 2026",
       "title": "Arab leagues and top scorers",
       "tags": [
-          "new"
-        ],
+        "new"
+      ],
       "items": [
         "Sports > Soccer: 17 more leagues, among them a new group \"Arab leagues\" (Egypt, Morocco, Tunisia, Algeria, UAE, Qatar, Iraq, Jordan, Kuwait, Bahrain, Oman, Syria, Libya, Lebanon), and Russia, Poland and Iran.",
         "Sports > Soccer: a new button \"Top scorers\" in the big leagues (goals, assists, matches).",
@@ -4807,9 +4870,9 @@
       "date": "Dec 31, 2026",
       "title": "Sports has a new look",
       "tags": [
-          "look",
-          "new"
-        ],
+        "look",
+        "new"
+      ],
       "items": [
         "Sports has a new look. The page opens with a big arena in the colours of both teams, with the stadium, the players and the score.",
         "Live games are floodlight cards, and the score rolls when a team scores. Click a game and the card opens into the match.",

@@ -1,9 +1,9 @@
 {
   "updated": "Dec 31, 2026",
   "android": {
-    "version": 626,
-    "updated": "Dec 30, 2026",
-    "notes": "New full-page search, scores that come with the poster, more movies in the Year filter, and one keyboard everywhere on the TV.",
+    "version": 633,
+    "updated": "Dec 31, 2026",
+    "notes": "New Platform Hub, cards by language, sort and filter on genre and collection pages, and a much faster setup of a new account.",
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
