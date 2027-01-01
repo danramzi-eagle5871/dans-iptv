@@ -3,8 +3,11 @@
     {
       "v": "633",
       "date": "Dec 31, 2026",
-      "title": "The collections on Home (Christmas, Oscar winners and all the…",
-      "tags": [],
+      "title": "Sort and filter the collections",
+      "tags": [
+        "new",
+        "fix"
+      ],
       "items": [
         "The collections on Home (Christmas, Oscar winners and all the others) can now be sorted and filtered by genre, year and rating, like the genre pages. On the TV, Back in the middle of a long page first goes to its top, and the next Back goes home. Fixed: a double press on Back could ask to exit the app. Genre pages are ready faster when you open them again."
       ]
@@ -12,8 +15,10 @@
     {
       "v": "632",
       "date": "Dec 31, 2026",
-      "title": "After an update, the movie numbers on the platform and language…",
-      "tags": [],
+      "title": "Platform numbers appear sooner",
+      "tags": [
+        "fix"
+      ],
       "items": [
         "After an update, the movie numbers on the platform and language cards appear sooner. On phones, big numbers no longer touch the edge of a card."
       ]
@@ -21,8 +26,10 @@
     {
       "v": "631",
       "date": "Dec 31, 2026",
-      "title": "Platform Hub: new cards by language (Turkish, German, French, Korean…",
-      "tags": [],
+      "title": "Cards by language",
+      "tags": [
+        "new"
+      ],
       "items": [
         "Platform Hub: new cards by language (Turkish, German, French, Korean and more). They appear by themselves when your library has 100 titles or more in that language."
       ]
@@ -30,7 +37,7 @@
     {
       "v": "630",
       "date": "Dec 31, 2026",
-      "title": "Platform Hub on the TV: one slim line on top, so more platforms fit…",
+      "title": "Slimmer Platform Hub page",
       "tags": [],
       "items": [
         "Platform Hub on the TV: one slim line on top, so more platforms fit on the screen."
@@ -40,7 +47,9 @@
       "v": "629",
       "date": "Dec 31, 2026",
       "title": "New: Platform Hub",
-      "tags": [],
+      "tags": [
+        "new"
+      ],
       "items": [
         "New: Platform Hub. One card per streaming platform with its own movies and series, on Home, in the side menu and in the phone's Library. Platform and genre pages can be sorted and filtered by genre, year and rating."
       ]
@@ -48,8 +57,10 @@
     {
       "v": "628",
       "date": "Dec 31, 2026",
-      "title": "Live TV: pressing Up in the channel list now always moves one…",
-      "tags": [],
+      "title": "Live TV: one channel at a time",
+      "tags": [
+        "fix"
+      ],
       "items": [
         "Live TV: pressing Up in the channel list now always moves one channel at a time. Channels of some services that showed \"Reconnecting\" about once a minute now keep playing."
       ]
@@ -57,8 +68,10 @@
     {
       "v": "627",
       "date": "Dec 31, 2026",
-      "title": "Adding a new account is much faster: the app opens after about 15 to…",
-      "tags": [],
+      "title": "New accounts open much faster",
+      "tags": [
+        "fast"
+      ],
       "items": [
         "Adding a new account is much faster: the app opens after about 15 to 60 seconds, 90 at most, instead of minutes. The percent on the setup screen is now real, with the number of series and movies beside it, and Home shows the newest titles right away while the rest is finished quietly."
       ]
