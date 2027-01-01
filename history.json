@@ -4779,6 +4779,39 @@
   ],
   "windows": [
     {
+      "v": "1.120.1",
+      "date": "Dec 31, 2026",
+      "title": "Sports: the rows glide softly when you turn the mouse whe…",
+      "tags": [],
+      "items": [
+        "Sports: the rows glide softly when you turn the mouse wheel, press the arrows or use the keyboard, and stop on a full card."
+      ]
+    },
+    {
+      "v": "1.120.0",
+      "date": "Dec 31, 2026",
+      "title": "Sports > Soccer: 17 more leagues, among them a new group …",
+      "tags": [],
+      "items": [
+        "Sports > Soccer: 17 more leagues, among them a new group \"Arab leagues\" (Egypt, Morocco, Tunisia, Algeria, UAE, Qatar, Iraq, Jordan, Kuwait, Bahrain, Oman, Syria, Libya, Lebanon), and Russia, Poland and Iran.",
+        "Sports > Soccer: a new button \"Top scorers\" in the big leagues (goals, assists, matches).",
+        "When the main sports source does not answer, games and tables of the big soccer leagues come from a second one."
+      ]
+    },
+    {
+      "v": "1.119.0",
+      "date": "Dec 31, 2026",
+      "title": "Sports has a new look",
+      "tags": [],
+      "items": [
+        "Sports has a new look. The page opens with a big arena in the colours of both teams, with the stadium, the players and the score.",
+        "Live games are floodlight cards, and the score rolls when a team scores. Click a game and the card opens into the match.",
+        "Match page: watch a shot again in 3D from its real place (soccer, basketball and hockey, where the sports service gives it), see who is winning minute by minute, and read the key moments.",
+        "Your teams have their own room with the last ten games and the next ones. \"This week\" shows the coming games as tickets.",
+        "Platforms in the top bar: the highlight stays on the button you press, and one press on Back goes home."
+      ]
+    },
+    {
       "v": "1.118.3",
       "date": "Dec 31, 2026",
       "title": "My teams: every sport and league",

@@ -7,11 +7,15 @@
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
-    "version": "1.118.3",
+    "version": "1.120.1",
     "updated": "Dec 31, 2026",
     "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe",
     "notes": [
-      "Sports > My teams: every sport and every league with teams can be picked now."
+      "Sports has a new look.",
+      "Live games are floodlight cards, and the score rolls when a team scores.",
+      "Match page: watch a shot again in 3D from its real place (soccer, basketball and hockey, where the sports service gives it),…",
+      "Your teams have their own room with the last ten games and the next ones.",
+      "Platforms in the top bar: the highlight stays on the button you press, and one press on Back goes home."
     ]
   }
 }
