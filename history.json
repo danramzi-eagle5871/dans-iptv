@@ -4781,8 +4781,10 @@
     {
       "v": "1.118.3",
       "date": "Dec 31, 2026",
-      "title": "Sports > My teams: every sport and every league with team…",
-      "tags": [],
+      "title": "My teams: every sport and league",
+      "tags": [
+        "new"
+      ],
       "items": [
         "Sports > My teams: every sport and every league with teams can be picked now. Choose the sport first, then the league. Soccer has \"All leagues\" with 72 leagues and cups, sorted by country."
       ]
