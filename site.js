@@ -145,8 +145,9 @@ function drawH(){var b=$("#hlist");if(hd==="fail"){b.innerHTML="<p>"+t("u_fail")
 seg("#tabs",function(b){app=b.dataset.app;all=5;drawH()});
 var U="https://danramzi-eagle5871.github.io/dans-iptv/";
 fetch(U+"history.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){hd=d;drawH()}).catch(function(){hd="fail";drawH()});
+function w_ok(d){return d.windows&&/^https:\/\/github\.com\/danramzi-eagle5871\/dans-iptv\/releases\//.test(d.windows.download||"")}
 function drawV(){if(!vd)return;var a=vd.android||{},w=vd.windows||{};$("#vnow").innerHTML=[["Android",a],["Windows",w]].filter(function(x){return x[1].version}).map(function(x){return'<span><bdi>'+x[0]+" "+esc(x[1].version)+"</bdi><small>"+esc(fd(x[1].updated||vd.updated))+"</small></span>"}).join("");$("#vbox").hidden=false}
-fetch(U+"version.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){vd=d;if(d.android&&d.android.version)pub.a=d.android.version;if(d.windows&&d.windows.version)pub.w=d.windows.version;feats();drawV()}).catch(function(){});
+fetch(U+"version.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){vd=d;if(d.android&&d.android.version)pub.a=d.android.version;if(d.windows&&d.windows.version)pub.w=d.windows.version;feats();drawV();var x=$("#exe");if(x&&w_ok(d)){x.href=d.windows.download;$("#exev").textContent=d.windows.version}}).catch(function(){});
 /* MUST STAY (owner, Dec 11 2026): the total counts EVERY release from the very first to the newest - it reads all pages */
 var total=0,dA=0,dW=0;function cnt(){if(total>0){[["#s-dl",total],["#s-dla",dA],["#s-dlw",dW]].forEach(function(x){$(x[0]).textContent=x[1].toLocaleString(LOC[lang])});$("#cnt").hidden=false}}
 /* Both websites must show the SAME numbers (owner, Dec 25 + 26 2026): GitHub recounts every release once an hour
