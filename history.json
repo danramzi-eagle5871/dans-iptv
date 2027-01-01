@@ -4781,8 +4781,11 @@
     {
       "v": "1.118.2",
       "date": "Dec 31, 2026",
-      "title": "Adding a service with a lot of movies: the app opens as s…",
-      "tags": [],
+      "title": "A new service is ready much sooner",
+      "tags": [
+        "fast",
+        "look"
+      ],
       "items": [
         "Adding a service with a lot of movies: the app opens as soon as the channels, series and movies are here, and never later than after 90 seconds. The rest is finished quietly in the background.",
         "The set-up screen shows what really arrived (MB, pages, number of titles) and says when your provider is busy.",
@@ -4793,8 +4796,10 @@
     {
       "v": "1.118.1",
       "date": "Dec 31, 2026",
-      "title": "Platforms is now in the side menu too (Live TV, Catch Up,…",
-      "tags": [],
+      "title": "Platforms in the side menu",
+      "tags": [
+        "look"
+      ],
       "items": [
         "Platforms is now in the side menu too (Live TV, Catch Up, Movies, Series, Settings), above My List. Back returns to the section you came from."
       ]
@@ -4802,8 +4807,11 @@
     {
       "v": "1.118.0",
       "date": "Dec 31, 2026",
-      "title": "Seven new languages: Italian, Portuguese (Brazil), Dutch,…",
-      "tags": [],
+      "title": "Seven new languages",
+      "tags": [
+        "new",
+        "fix"
+      ],
       "items": [
         "Seven new languages: Italian, Portuguese (Brazil), Dutch, Polish, Turkish, Russian and Persian. The app now speaks twelve languages. Choose yours in Settings > Home screen > Language, or on the first screen of a new installation.",
         "Everything follows the language: menus, settings, messages, the player, sports, dates and times, and the stories of movies and series when they exist in that language.",
@@ -4817,8 +4825,11 @@
     {
       "v": "1.117.0",
       "date": "Dec 31, 2026",
-      "title": "Closing the app asks first: \"Exit the app?\" with Yes and No",
-      "tags": [],
+      "title": "More than 90 new leagues, and a question before closing",
+      "tags": [
+        "new",
+        "fix"
+      ],
       "items": [
         "Closing the app asks first: \"Exit the app?\" with Yes and No. It comes when you click the X of the window and when you press Esc on Home. No is already chosen, so one wrong key never closes the app.",
         "Sports has more than 90 new leagues and cups, and five new sports: cricket, rugby league, Aussie rules, volleyball and lacrosse. Motorsport now has IndyCar and NASCAR, MMA has a second league, golf and rugby have their other tours and cups.",
@@ -4833,8 +4844,10 @@
     {
       "v": "1.116.0",
       "date": "Dec 31, 2026",
-      "title": "The platform cards are exact now: a card holds only what …",
-      "tags": [],
+      "title": "Platform cards are exact now",
+      "tags": [
+        "fix"
+      ],
       "items": [
         "The platform cards are exact now: a card holds only what the platform made itself. Films that were in cinemas first, films it only bought from another country and series of other channels are gone.",
         "Well-known films a platform made that were missing from its card are there now.",
@@ -4848,8 +4861,10 @@
     {
       "v": "1.115.0",
       "date": "Dec 31, 2026",
-      "title": "Platform Hub has a new group \"By language\": Turkish, Germ…",
-      "tags": [],
+      "title": "Cards by language",
+      "tags": [
+        "new"
+      ],
       "items": [
         "Platform Hub has a new group \"By language\": Turkish, German, French, Spanish, Korean, Hindi and many more. The app looks at what your service offers and makes the cards by itself, the biggest first. A card appears from 100 titles, and the cards change with the service you use.",
         "Open a language and choose \"Sort and filter\" > \"Made by\" to see the series of one channel only.",
@@ -4860,8 +4875,10 @@
     {
       "v": "1.114.2",
       "date": "Dec 31, 2026",
-      "title": "The Arabic Shows card and its page use the same Arabic fo…",
-      "tags": [],
+      "title": "One Arabic font everywhere",
+      "tags": [
+        "look"
+      ],
       "items": [
         "The Arabic Shows card and its page use the same Arabic font as the rest of the app."
       ]
@@ -4869,8 +4886,10 @@
     {
       "v": "1.114.1",
       "date": "Dec 31, 2026",
-      "title": "Faster: going back from a movie or series answers at once…",
-      "tags": [],
+      "title": "Faster and smoother",
+      "tags": [
+        "fast"
+      ],
       "items": [
         "Faster: going back from a movie or series answers at once again, and the pages no longer stop for a moment now and then.",
         "The first seconds after the app opens are smoother, also with very large libraries."
@@ -4879,8 +4898,11 @@
     {
       "v": "1.114.0",
       "date": "Dec 31, 2026",
-      "title": "Platform Hub: a new row on Home and a Platforms button in…",
-      "tags": [],
+      "title": "Platform Hub, sort and filter",
+      "tags": [
+        "new",
+        "look"
+      ],
       "items": [
         "Platform Hub: a new row on Home and a Platforms button in the top menu show your library by streaming platform. Every card tells how many movies and series you have; click a number to open them. There is also a card for Arabic shows.",
         "Sort and filter: put a list in order (most popular, newest, best rated, A to Z) and filter it by genre, year and rating. It is on every genre, collection, actor and platform page. Search has the order and the year.",
@@ -4891,8 +4913,10 @@
     {
       "v": "1.113.0",
       "date": "Dec 31, 2026",
-      "title": "The app opens with a short golden film with sound",
-      "tags": [],
+      "title": "A golden opening film",
+      "tags": [
+        "new"
+      ],
       "items": [
         "The app opens with a short golden film with sound. Any key or a click skips it. To switch it off: Settings > Home screen > Play the intro when the app opens.",
         "Technical Support: the Telegram button and its QR code now open our support group, and the e-mail button writes to our support address."
