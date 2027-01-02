@@ -11,16 +11,16 @@
     "updated": "Jan 1, 2027",
     "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe",
     "notes": [
-      "Sports: a row with the recent games of the last 7 days, and a card for every league you follow: table, next games, last games,…",
-      "Sports: club pages with the whole squad and photos, places in every competition, injuries, past games, the story of the club…",
+      "Sports: recent games of the last 7 days, and a card for every league you follow.",
+      "Sports: club pages with the squad and photos, every competition, injuries and the club story.",
       "Sports: line-ups on the field, all player numbers after a game, past meetings, and a page for every player.",
       "Sports: the page of a league opens with an overview, and a calendar shows the games of any day.",
       "Sports: \"Where to watch\" finds the game on your own channels and lists the networks by country.",
-      "Sports: \"Pin score\" keeps a small score over every screen.",
+      "Sports: \"Pin score\" keeps a small score over every screen. It is off until you press it.",
       "Sports: two to four games on one screen, when your account allows more than one connection.",
-      "Mini window: a movie or an episode that you make small now takes you back to the place where you opened it (the genre,…",
-      "Episodes of a series that has no picture of its own now show a clean card with the name of the series, in the same design as…",
-      "Arabic and Persian: the arrow on every Back and Home button now points to the right, also with the mouse on it."
+      "Mini window: a movie you make small now takes you back to the place where you opened it.",
+      "Episodes without a picture of their own now show a clean card with the name of the series.",
+      "Arabic and Persian: the arrow on every Back and Home button now points to the right."
     ]
   }
 }

@@ -4859,8 +4859,10 @@
     {
       "v": "1.127.0",
       "date": "Jan 1, 2027",
-      "title": "Sports: a row with the recent games of the last 7 days, a…",
-      "tags": [],
+      "title": "A much richer Sports section",
+      "tags": [
+        "new"
+      ],
       "items": [
         "Sports: a row with the recent games of the last 7 days, and a card for every league you follow: table, next games, last games, best players.",
         "Sports: club pages with the whole squad and photos, places in every competition, injuries, past games, the story of the club and its stadium.",
@@ -4874,8 +4876,11 @@
     {
       "v": "1.126.0",
       "date": "Jan 1, 2027",
-      "title": "Mini window: a movie or an episode that you make small no…",
-      "tags": [],
+      "title": "Back to where you were, and clean episode cards",
+      "tags": [
+        "new",
+        "fix"
+      ],
       "items": [
         "Mini window: a movie or an episode that you make small now takes you back to the place where you opened it (the genre, platform, actor, My List, Search, Movies, Series or Home), at the same spot, and no longer always to Home.",
         "Episodes of a series that has no picture of its own now show a clean card with the name of the series, in the same design as the app's own posters. As soon as a real picture is available it takes the card's place.",
