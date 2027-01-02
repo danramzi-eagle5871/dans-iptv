@@ -7,16 +7,20 @@
     "apk": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV.apk"
   },
   "windows": {
-    "version": "1.125.0",
+    "version": "1.127.0",
     "updated": "Jan 1, 2027",
     "download": "https://github.com/danramzi-eagle5871/dans-iptv/releases/latest/download/Cinema-Premiere-IPTV-Setup.exe",
     "notes": [
-      "Platform Hub: two new groups, \"Movie studios\" (28 cards) and \"TV channels\" (9 cards).",
-      "Platform Hub: new cards FX, History, Viu, OSN+, Yango Play and TOD, and many series that were missing are there now.",
-      "Fixed: different movies or series with the same name no longer stand on one card.",
-      "Fixed: \"Choose a version\" no longer lists another film that only has the same name.",
-      "The year stands next to \"Movie\" or \"Series\" on the cards, checked with the movie database.",
-      "Fixed: since January 1 the Premiere home could stop with a message and show the classic home."
+      "Sports: a row with the recent games of the last 7 days, and a card for every league you follow: table, next games, last games,…",
+      "Sports: club pages with the whole squad and photos, places in every competition, injuries, past games, the story of the club…",
+      "Sports: line-ups on the field, all player numbers after a game, past meetings, and a page for every player.",
+      "Sports: the page of a league opens with an overview, and a calendar shows the games of any day.",
+      "Sports: \"Where to watch\" finds the game on your own channels and lists the networks by country.",
+      "Sports: \"Pin score\" keeps a small score over every screen.",
+      "Sports: two to four games on one screen, when your account allows more than one connection.",
+      "Mini window: a movie or an episode that you make small now takes you back to the place where you opened it (the genre,…",
+      "Episodes of a series that has no picture of its own now show a clean card with the name of the series, in the same design as…",
+      "Arabic and Persian: the arrow on every Back and Home button now points to the right, also with the mouse on it."
     ]
   }
 }

@@ -4857,6 +4857,32 @@
   ],
   "windows": [
     {
+      "v": "1.127.0",
+      "date": "Jan 1, 2027",
+      "title": "Sports: a row with the recent games of the last 7 days, a…",
+      "tags": [],
+      "items": [
+        "Sports: a row with the recent games of the last 7 days, and a card for every league you follow: table, next games, last games, best players.",
+        "Sports: club pages with the whole squad and photos, places in every competition, injuries, past games, the story of the club and its stadium.",
+        "Sports: line-ups on the field, all player numbers after a game, past meetings, and a page for every player.",
+        "Sports: the page of a league opens with an overview, and a calendar shows the games of any day.",
+        "Sports: \"Where to watch\" finds the game on your own channels and lists the networks by country.",
+        "Sports: \"Pin score\" keeps a small score over every screen. It is off until you press it.",
+        "Sports: two to four games on one screen, when your account allows more than one connection."
+      ]
+    },
+    {
+      "v": "1.126.0",
+      "date": "Jan 1, 2027",
+      "title": "Mini window: a movie or an episode that you make small no…",
+      "tags": [],
+      "items": [
+        "Mini window: a movie or an episode that you make small now takes you back to the place where you opened it (the genre, platform, actor, My List, Search, Movies, Series or Home), at the same spot, and no longer always to Home.",
+        "Episodes of a series that has no picture of its own now show a clean card with the name of the series, in the same design as the app's own posters. As soon as a real picture is available it takes the card's place.",
+        "Arabic and Persian: the arrow on every Back and Home button now points to the right, also with the mouse on it."
+      ]
+    },
+    {
       "v": "1.125.0",
       "date": "Jan 1, 2027",
       "title": "Movie studios and TV channels",
